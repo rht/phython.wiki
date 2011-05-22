@@ -5,3 +5,4 @@ Welcome to the phython wiki!
 
 [[hmm]]
 [[la]]
+[[showcase]]
