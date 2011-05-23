@@ -4,3 +4,5 @@
 [[Links]]
 
 [[wiki]]
+
+[[Scratch paper]]
