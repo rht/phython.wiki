@@ -1,5 +1,7 @@
 
-Equations:
+More detailed documentation: [[https://github.com/github/gollum/blob/master/README.md]]
+
+Equation:
 
 \[\psi({\skew0\vec r}) = \psi_0({\skew0\vec r}) - \frac{m}{2\pi\hbar^2} \int_{{\rm all\ }{\skew0\vec r}^{\,\prime}}
     \frac{e^{{\rm i}k |{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|}}{|{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|} V({\skew0\vec r}^{\,\prime}) \psi({\skew0\vec r}^{\,\prime}) {\,\rm d}^3{\skew0\vec r}^{\,\prime}\]
@@ -27,10 +29,11 @@ rc = 6.414 #in kpc
 
 def gdisk(r):
     y = r / (2 * RD)
-    return 4 * pi * G * Sigma0 * (RD / r) * (y ** 2) * (sp.i0(y) * sp.k0(y) - sp.i1(y) * sp.k1(y))
+    return 4 * pi * G * Sigma0 * (RD / r) * (y ** 2) * \\
+           (sp.i0(y) * sp.k0(y) - sp.i1(y) * sp.k1(y))
 ```
 
-![Weebly Inc](http://cdn1.weebly.com/images/logo_home.gif)
+![xkcd](http://imgs.xkcd.com/comics/headache.png)
 
 # Section
 

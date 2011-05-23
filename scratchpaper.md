@@ -1,3 +1,7 @@
+# The incubator for hackathon ideas
+
+## WKB
+
 Am. J. Physics 78(7) Unruh Radiation WKB
 
 The Thomas rotation John P. Costella,a) Bruce H. J. McKellar,b) and Andrew A. Rawlinsonc) School of Physics, The University of Melbourne, Parkville, Victoria 3052, Australia Gerard J. Stephenson, Jr.d) Department of Physics and Astronomy, University of New Mexico, Albuquerque, New Mexico 87131
@@ -6,7 +10,7 @@ This paper gives a clear explanation of Thomas Precession that is intuitive and 
 
 ## Real Schrodinger
 
-Consider schrodinger equation with \(\psi = \psi_r + i\psi_i\).
+Consider the usual schrodinger equation with \(\psi = \psi_r + i\psi_i\).
 Then, check this out:
 \[\hbar \partial_t\psi_r = \hat{H}\psi_i \]
 \[-\hbar \partial_t\psi_i = \hat{H}\psi_r \]
