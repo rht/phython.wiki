@@ -1,7 +1,7 @@
 [[About]]
 
-[[Links]]
+[[Resources]]
 
 [[wiki]]
 
-[[Scratch paper]]
+[[scratchpaper]]

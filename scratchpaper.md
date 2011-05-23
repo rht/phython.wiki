@@ -8,6 +8,9 @@ The Thomas rotation John P. Costella,a) Bruce H. J. McKellar,b) and Andrew A. Ra
 
 This paper gives a clear explanation of Thomas Precession that is intuitive and approachable.
 
+## Legendre Transform
+[http://arxiv.org/abs/0806.1147](http://arxiv.org/abs/0806.1147)
+
 ## Real Schrodinger
 
 Consider the usual schrodinger equation with \(\psi = \psi_r + i\psi_i\).
@@ -25,3 +28,29 @@ and the real part of the momentum identity:
 
 probability density
 \[ (\psi_r)^2 + (\hat{H}^{-1}\partial_t\psi_r)^2\]
+
+## Quest 3
+Papers:
+1. Negative temperature 
+2. Alternative formulations of classical electrodynamics
+3. Radiation reaction force
+4. antiparticles in classical electrodynamics 
+5. [nonrelativistic maxwell equations](http://arxiv.org/abs/1012.1068)
+6. [Universe = 10e93GHz gaming computer](http://www.nature.com/nature/journal/v406/n6799/full/4061047a0.html)
+7. [Some ideas on temporal asymmetry](http://sydney.edu.au/time/price/preprints/Price2.pdf)
+8. [Why are you here?](http://arxiv.org/PS_cache/math/pdf/0608/0608592v1.pdf)
+9. [Does the electromagnetic field of an accelerated charge satisfy Maxwell equations?](http://adsabs.harvard.edu/abs/1997physics..11009C)
+10. [World's largest schrodinger cat](http://arxiv.org/abs/cond-mat/0004293)
+11. [room](http://ajp.aapt.org/resource/1/ajpias/v79/i1/p74_s1)
+
+Interactive/hackathon
+
+Find a way to calculate/measure foo:
+1. Measure Planck's constant 'geometrically'
+2. discuss about some "left as an exercise" part of a textbook
+3. later
+4. [Seasonal Change of angular velocity of the Earth](http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf)
+5. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, etc
+6. Integrate as much physics as possible into a single system -- an exhaustive analysis. Best way to review stuff.
+7. Perturbation theory on statmech
+

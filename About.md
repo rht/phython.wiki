@@ -1,24 +1,30 @@
-Hello
+## Hello
 
-Here *Shut up and calculate* is a place for a personalized physics exploration.
+a *Shut up and calculate!* is a place for a personalized physics exploration.
 
-We voluntarily bang our head into equations
+Learning the laws of nature is not the whole story yet. We believe that the awesomeness of those laws lies in their predictive power. In order to be aware of this, we need to use them actively.
 
-Physics is not a spectator sport. Sometimes, we just have to "shut up and calculate". We are MIT student group promoting a personalized physics exploration in undergraduate physics. Meeting together weekly, we apply basic physics knowledge in EM, Quantum, etc to model cool systems. See link for examples. Sometimes, we try to fill in the gaps of our physics understanding (example).
+ 
 
 For simplicity, this group started as a two state system:
 
-1. We apply basic physics knowledge in EM, QM, Statmech, relativity, etc to model cool systems. e.g. blah
-2. We try to fill the gaps in our physics understanding by discussing some derivations found in textbooks e.g. Making sense of the Legendre Transform.
+1. We apply basic physics knowledge in EM, QM, Statmech, relativity, etc to model cool systems. e.g. blah. Even though they are all established subjects, they are still new to us.
 
- **Getting Involved**:
-Tell us your ideas. We are still to find a sweet spot. Review articles written by students and for students, student-based UROP, exposure projects to, etc
+2. Guided by the thereismorethanonewaytodoit principle, we try to fill the gaps in our physics understanding by looking for alternative derivations of the equations found in the book. e.g. Making sense of the Legendre Transform.
+Bring your own pending questions! If you haven't got the chance to think about them in class, now is the time to work on them.
+Contribute to the wiki
 
-If you have questions, feel free to spam sps-pjc (=at=) mit \(\times\) edu.
+
+All of the forgotten simple but important questions you might have asked when you learned in class, but you chose to gloss them over because  you didn't have enough time back then.
+
+## Getting Involved
+Tell us your ideas. We are still trying to find a sweet spot in the course 8 community.
+Review articles written by students and for students, student-based UROP, exposure projects to, etc
+
+Feel free to spam sps-pjc \(\alpha\) mit \(times\) edu.
 
 Dependency: time.
 
-r = ( 5PM-Fridays , -8-329 )
-i.e. mostly minus.
+coordinate = ( 5PM-Fridays , -8-329 )
 
 <!--'>~<-->
