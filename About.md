@@ -14,10 +14,11 @@ For simplicity, this group started as a two state system:
  **Getting Involved**:
 Tell us your ideas. We are still to find a sweet spot. Review articles written by students and for students, student-based UROP, exposure projects to, etc
 
-If you have questions, feel free to spam sps-pjc (=at=) mit dot edu.
+If you have questions, feel free to spam sps-pjc (=at=) mit \(\times\) edu.
 
 Dependency: time.
 
-r = ( 5PM-Fridays , -8-329 ) (mostly minus).
+r = ( 5PM-Fridays , -8-329 )
+i.e. mostly minus.
 
 <!--'>~<-->
