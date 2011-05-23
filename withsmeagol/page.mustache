@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>{{wiki_title}} - {{page_title}}</title>
+    <link rel="stylesheet" href="/public/css/main.css" type="text/css"/> 
+    <link rel="stylesheet" href="/public/css/pygment.css" type="text/css"/> 
+
+    <!--[if lt IE 9]>
+    <script src="/smeagol/html5.js"></script>
+    <![endif]-->
+
+	{{#tracking_id}}
+    <script type="text/javascript">
+      var _gaq = _gaq || [];
+      _gaq.push(['_setAccount', '{{{tracking_id}}}']);
+      _gaq.push(['_trackPageview']);
+  
+      (function() {
+        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+      })();
+    </script>
+	{{/tracking_id}}
+
+
+    <!--<script type="text/x-mathjax-config">-->
+        <!--MathJax.Hub.Config({"HTML-CSS": { preferredFont: "TeX", availableFonts: ["STIX","TeX"] },-->
+            <!--tex2jax: { inlineMath: [ ["$","$"], ["\\\\(","\\\\)"] ], displayMath: [ ["$$","$$"], ["\\[", "\\]"] ], processEscapes: true, ignoreClass: "tex2jax_ignore|dno" },-->
+            <!--TeX: { noUndefined: { attributes: { mathcolor: "red", mathbackground: "#FFEEEE", mathsize: "90%" } } },-->
+            <!--messageStyle: "none"-->
+        <!--});-->
+    <!--</script>    -->
+    <!--<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML"></script> -->
+    <!--<script type="text/javascript" src="/javascript/MathJax/MathJax.js"></script>-->
+
+
+
+    <script type="text/javascript" src="http://konami-js.googlecode.com/svn/trunk/konami.js"></script>
+    <script type="text/javascript">
+        konami = new Konami()
+    konami.load("http://www.youtube.com/watch?v=dQw4w9WgXcQ");
+    </script>
+
+
+  </head>
+
+  <body>
+	{{{ribbon_html}}}
+	
+    <div id="container">
+		<header>
+			<h1>{{wiki_title}}</h1>
+		</header>
+		
+		<nav>
+			{{{menu_html}}}
+		</nav>
+		
+		<article>
+			{{#not_home?}}
+			<h1>{{page_title}}</h1>
+			{{/not_home?}}
+    		<div id="content">
+{{{content}}}
+			</div>
+		</article>
+
+   <!--     <footer>-->
+			<!--<small>Last edited by <b>{{author}}</b> on {{date}}.</small>-->
+			<!--<small style="float:right;">-->
+				<!--This site is a <a href="https://github.com/blog/699-making-github-more-open-git-backed-wikis">GitHub Wiki</a>-->
+				<!--mirror powered by <a href="http://smeagolrb.info">Smeagol</a>.-->
+			<!--</small>-->
+		<!--</footer>-->
+    </div>
+
+    <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+  </body>
+</html>
