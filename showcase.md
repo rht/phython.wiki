@@ -1,7 +1,31 @@
-```js
-function cool(param) {
-    alert(param + " dude");
-}
+
+Equations:
+
+\[\psi({\skew0\vec r}) = \psi_0({\skew0\vec r}) - \frac{m}{2\pi\hbar^2} \int_{{\rm all\ }{\skew0\vec r}^{\,\prime}}
+    \frac{e^{{\rm i}k |{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|}}{|{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|} V({\skew0\vec r}^{\,\prime}) \psi({\skew0\vec r}^{\,\prime}) {\,\rm d}^3{\skew0\vec r}^{\,\prime}\]
+
+'\[\psi({\skew0\vec r}) = \psi_0({\skew0\vec r}) - \frac{m}{2\pi\hbar^2} \int_{{\rm all\ }{\skew0\vec r}^{\,\prime}} \frac{e^{{\rm i}k |{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|}}{|{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|} V({\skew0\vec r}^{\,\prime}) \psi({\skew0\vec r}^{\,\prime}) {\,\rm d}^3{\skew0\vec r}^{\,\prime}\]
+
+
+
+
+Code:
+
+```python
+from numpy import *
+import scipy.special as sp
+import matplotlib.pyplot as P
+
+
+G = 4.306e-6
+rho0 =  1.144e7 
+Sigma0 = 6.594e8
+RD = 2.63 #in kpc
+rc = 6.414 #in kpc
+
+def gdisk(r):
+    y = r / (2 * RD)
+    return 4 * pi * G * Sigma0 * (RD / r) * (y ** 2) * (sp.i0(y) * sp.k0(y) - sp.i1(y) * sp.k1(y))
 ```
 
 ![Weebly Inc](http://cdn1.weebly.com/images/logo_home.gif)
