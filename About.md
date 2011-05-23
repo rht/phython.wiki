@@ -9,7 +9,7 @@ Physics is not a spectator sport. Sometimes, we just have to “shut up and calc
 
 _Getting Involved_:
 
-If you are interested in exploring physics beyond the standard curriculum, this is the place to go. Anyone is welcome to meet with us. If you have questions, feel free to spam \(\langle x | sps-pjc \rangle = mit.edu\)
+If you are interested in exploring physics beyond the standard curriculum, this is the place to go. Anyone is welcome to meet with us. If you have questions, feel free to spam sps-pjc
 
 
 Dependencies:
