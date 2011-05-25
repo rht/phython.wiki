@@ -1,3 +1,4 @@
+
 [[tex file|hackathon/earthrotation/Earth_rotation.pdf]]
 
 #Spin Orbit Coupling Applied to Earth's rotation
@@ -8,15 +9,15 @@ We apply spin orbit coupling to the problem.  Let $\textbf{R_{cm}}$ be the radia
 
 The potential energy can be written as:
 
-\begin{equation}
+\[
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
-\end{equation}
+\]
 
 This form of the integral makes it easy to taylor expand the integrand, according to the famous multipole expansion.
 
-\begin{equation}
+\[
     V(R_{cm}, v) =- \int dV' \rho({\bf r'}) \frac{GM}{R_{cm}} \sum_l (\frac{r'}{R_{cm}})^l P_l (\cos(\alpha'))
-\end{equation}
+\]
 
 Where $P_l$ denotes orthonormalized legendre polynomials. We note the integral vanishes for all $l>0$, for a spherical distribution.  Hence, this expansion allows us to put increasing accuracy to corrections from a spherical matter distribution.
 
@@ -27,12 +28,12 @@ Let's extract information by examining successive values of l.
 1. For l = 1, we have an integral over $\rho({\bf r'})\frac{r'}{R} \cos(\alpha')$ which vanishes if we choose the center of mass to be our origin (we can make dipole moment of any charge distribution of single polarity to vanish).
 
 2. For l = 2
-\begin{equation}
+\[
     P_2(x) = \frac{1}{2} (3 x^2 -1) = \frac{1}{2}(2- 3\sin(\alpha')^2)
-\end{equation}
-\begin{equation}
+\]
+\[
     int \rho({\bf r'})dV' r'^2 \frac{1}{2}(2-3\sin(\alpha')^2) = \frac{1}{2}(I_1 + I_2 + I_3 - 3I)
-\end{equation}
+\]
 
 Where $I_i$ represent moments about orthogonal axis and I represent the moment about the axis going through $R_{cm}$.  We can arbitrarily pick the 3 moments to be along principle axis.
 
@@ -51,9 +52,9 @@ Let us break in terms of the free parameters the system can have.  The free para
 
 #Lagrangian:
 
-\begin{equation}
+\[
     L = T- V = \frac{1}{2} \left(MR^2  \dot{\phi}^2 + M \dot{R}^2 + I_2 \dot{\theta}^2 + I_1 \dot{\gamma}^2 \right)+ \frac{GM_sM}{R}+ GM_s \frac{1}{R^3} \left(2I_1 + I_2 - 3I \right)
-\end{equation}
+\]
 
 For an ellipsoid of constant density, $I_1 = M \frac{R_1^2 + R_2^2}{5}$, $I_2 = M \frac{2R_1^2}{5}$  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
 
@@ -61,13 +62,13 @@ For an ellipsoid of constant density, $I_1 = M \frac{R_1^2 + R_2^2}{5}$, $I_2 = 
 
 For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
 
-\begin{equation}
+\[
     frac{1}{2}(M\dot{R}^2 + MR^2 \dot{\phi}^2)+ \frac{(I_2 \dot{\theta})^2}{2 M R^2}  - GM_s M \frac{1}{R}= E
-\end{equation}
+\]
 
-\begin{equation}
+\[
     I_2 \dot{\theta} \cos(\gamma) + MR^2 \dot{\phi} = L
-\end{equation}
+\]
 
 ##Level 1.1:
 
@@ -76,21 +77,21 @@ Then $\dot{R}$ will be 0 at those points.
 
 If we plug the second equation into the first for $\dot{\phi}$ we have:
 
-\begin{equation}
+\[
     \left(\dot{R}^2 + R^2 (\frac{L- I_2 \dot{\theta} \cos{\gamma}}{MR^2})^2+ \frac{(I_2 \dot{\theta})^2}{M^2 R^2}  - \frac{2GM_S}{R}\right) = \frac{2E}{M}
-\end{equation}
+\]
 
 Because E and L does not tell anything about the physics of spin orbit coupling, we do not expect to be able to extract $\omega_s$ maximum and minimum from just assuming ideal elliptical orbital parameters and solving for $\omega$ at $R_{max}$ and $R_{min}$. 
 
 However, we can approach the problem as follows.  
 
-\begin{equation}
+\[
     L_1 + S_1|_{apoapsis} = L_2 + S_2|_{periapsis}
-\end{equation}
+\]
 
-\begin{equation}
+\[
     frac{L_1^2}{2mr_1^2}+ \frac{S_1^2}{2I}- \frac{\alpha}{r_1}= \frac{L_2^2}{2mr_2^2} + \frac{S_2^2}{2I}- \frac{\alpha}{r_2}
-\end{equation}
+\]
 
 We have 6 variables: $L_1, L_2, S_1, S_2, r_1, r_2$, where S is the spin angular momentum, L is
 the orbital angular momentum.  Note $\alpha $ is a constant corresponding to the gravitational energy. We can make the following assumptions:
@@ -103,21 +104,21 @@ the orbital angular momentum.  Note $\alpha $ is a constant corresponding to the
 
 Because the original orbital motion satisfies the following integral of motion:
 
-\begin{equation}
+\[
     \frac{L_0^2}{2 m r^2} - \frac{\alpha}{r} = Constant
-\end{equation}
+\]
 This implies that:
 
-\begin{equation}
+\[
     \frac{L_0^2}{2mr_1^2} - \frac{\alpha}{r_1} = \frac{L_0^2}{2m r_2^2}- \frac{\alpha}{r_2}
-\end{equation}
+\]
 
 because $L_0$ corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz  %%%%%PUT eqn number%%%%% 
 about the spin coupling term, and obtain the following equations:
 
-\begin{equation}
+\[
     = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
-\end{equation}
+\]
 
 This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
 
@@ -132,3 +133,7 @@ We have an unknown variable, R.  If we approximate that the radial coordinate is
 
 
 
+=======
+here
+[[tex file|quantize_string.pdf]]
+>>>>>>> 06e5e02ad29c8e0e6001927df91861a88a6c89f4
