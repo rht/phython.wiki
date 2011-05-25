@@ -10,6 +10,7 @@ We apply spin orbit coupling to the problem.  Let $\textbf{R_{cm}}$ be the radia
 The potential energy can be written as:
 
 \[
+\label{a}
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
 \]
 
