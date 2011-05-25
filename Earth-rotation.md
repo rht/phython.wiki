@@ -1,2 +1,2 @@
 here
-[[tex file|hackathon/earthrotation/Earth_rotation.pdf]]
+[[tex file|quantize_string.pdf]]
