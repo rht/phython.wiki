@@ -1,6 +1,8 @@
 Welcome to the phython wiki!
 
+#Calculations
 
+* [[Earth rotation]]
 
 **Getting Started** 
 
