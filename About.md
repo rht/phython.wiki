@@ -21,7 +21,7 @@ All of the forgotten simple but important questions you might have asked when yo
 Tell us your ideas. We are still trying to find a sweet spot in the course 8 community.
 Review articles written by students and for students, student-based UROP, exposure projects to, etc
 
-Feel free to spam sps-pjc \(\alpha\) mit \(times\) edu.
+Feel free to spam sps-pjc \(\alpha\) mit \(\times\) edu.
 
 Dependency: time.
 
