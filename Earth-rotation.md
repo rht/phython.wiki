@@ -101,7 +101,7 @@ the orbital angular momentum.  Note $\alpha $ is a constant corresponding to the
 
 
 Because the original orbital motion satisfies the following integral of motion:
-
+(**WARNING**, please ignore this equation. It is not true in general)
 \[
     \frac{L_0^2}{2 m r^2} - \frac{\alpha}{r} = Constant
 \]
