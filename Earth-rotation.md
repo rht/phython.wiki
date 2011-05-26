@@ -131,6 +131,4 @@ We have an unknown variable, R.  If we approximate that the radial coordinate is
 
 
 
-\begin{equation}
-1 +2 = 0
-\end{equation}
+
