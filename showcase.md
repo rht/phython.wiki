@@ -1,7 +1,15 @@
-Check the raw version of this page
+(See the raw version of this page)
+
 **bold**, _italic_, `int code = 42;`
+
 * list
 * list
+
+1. numbered list
+1. numbered list
+2. ...
+
+> verbatim
 
 Equation:
 
@@ -11,7 +19,6 @@ Equation:
 ```latex
 \psi({\skew0\vec r}) = \psi_0({\skew0\vec r}) - \frac{m}{2\pi\hbar^2} \int_{{\rm all\ }{\skew0\vec r}^{\,\prime}} \frac{e^{{\rm i}k |{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|}}{|{\skew0\vec r}-{\skew0\vec r}^{\,\prime}|} V({\skew0\vec r}^{\,\prime}) \psi({\skew0\vec r}^{\,\prime}) {\,\rm d}^3{\skew0\vec r}^{\,\prime}
 ```
-
 
 
 
