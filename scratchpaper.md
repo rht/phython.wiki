@@ -62,7 +62,7 @@ Find a way to calculate/measure foo:
 
 
 
-System: ideal gas in a box with volume $L^3$ in a gravitational potential field.
+System: ideal gas in a box with volume \(L^3\) in a gravitational potential field.
 
 At thermal equilibrium.
 
