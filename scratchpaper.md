@@ -1,4 +1,6 @@
-# The incubator for hackathon ideas
+## Legendre
+
+[http://arxiv.org/abs/0806.1147](http://arxiv.org/abs/0806.1147)
 
 ## WKB
 
