@@ -20,11 +20,11 @@ Latex environment:
     i\hbar d_t | \psi \rangle = \hat{H} |\psi \rangle
 \end{equation}
 \]
-\begin{enumerate}
+\[\begin{enumerate}
 \item a
 \item b
 \end{enumerate}
-
+\]
 Code:
 
 ```python
