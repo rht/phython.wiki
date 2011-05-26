@@ -13,7 +13,7 @@ The potential energy can be written as:
 \]
 This form of the integral makes it easy to taylor expand the integrand, according to the famous multipole expansion.
 
-\(\eqref{potentialenergy}\)
+\(\ref{potentialenergy}\)
 \[
     V(R_{cm}, v) =- \int dV' \rho({\bf r'}) \frac{GM}{R_{cm}} \sum_l (\frac{r'}{R_{cm}})^l P_l (\cos(\alpha'))
 \]
