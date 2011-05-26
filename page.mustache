@@ -85,9 +85,12 @@
             showProcessingMessages: true;
             tex2jax: { inlineMath: [ ["$","$"], ["\\(","\\)"] ], displayMath: [ ["$$","$$"],
                 ["\\[", "\\]"] ],
+                skipTags: ["script","noscript","style","textarea","pre","code"],
+                ignoreClass: "tex2jax_ignore",
+                processClass: "tex2jax_process"
                 processEscapes: true,
                 processEnvironments: true,
-                previewTeX: true}});
+                preview: "TeX"}});
     </script>    
     
 
