@@ -77,3 +77,6 @@ For small T/huge field/huge box: $E_{gravity} \approx NkT$
 For huge T: $E_{gravity} \approx 0$
 
 Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times (\frac12NkT)$ (multiplied by 2 because of photon polarization? => NO, this is misconception)
+
+## statmech review
+[A simple derivation of distribution functions for Bose and Fermi statistics](http://ajp.aapt.org/resource/1/ajpias/v57/i12/p1150_s1)
