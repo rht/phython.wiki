@@ -25,7 +25,9 @@ Mechanical analogy (bead on a vertical spinning loop)
    V(\theta) = \frac{\omega^2}4 \cos (2\theta) - \frac{g}R \cos\theta
 \]
 
-$$\theta_{eq} ~ (\omega - \omega_c)^{1/2}$$
+\[
+\theta_{eq} ~ (\omega - \omega_c)^{1/2}
+\]
 
 No latent heat (entropy is continuous).
 Heat Capacity is discontinuous.
