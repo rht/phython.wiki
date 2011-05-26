@@ -30,3 +30,17 @@ example: http://exoplanets.org/table/
 [http://www.iscpif.fr/tiki-index.php?page=mdtschallenge](http://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 [https://secure.wikimedia.org/wikipedia/en/wiki/Open_Notebook_Science](https://secure.wikimedia.org/wikipedia/en/wiki/Open_Notebook_Science)
+
+# Others
+
+* [List of "open source" physics books](http://physics.stackexchange.com/questions/6157/list-of-freely-available-physics-books)
+* [http://web.mit.edu/uwip/resources.htm](http://web.mit.edu/uwip/resources.htm)
+* [mcd's messy but useful website](http://puhep1.princeton.edu/~mcdonald/examples/)
+* [net advance of physics](http://web.mit.edu/redingtn/www/netadv/)
+* [American Journal of Physics resource letters for starters](http://www.kzoo.edu/ajp/letters.html)
+
+  example: [SR-1](http://dx.doi.org/10.1119/1.13594) "Synchrotron Radiation" (G. Margaritondo and J. H. Weaver, 1984)
+
+**Mathematical Methods in Physics**
+
+[http://physics.stackexchange.com/questions/193/best-books-for-mathematical-background](http://physics.stackexchange.com/questions/193/best-books-for-mathematical-background)
