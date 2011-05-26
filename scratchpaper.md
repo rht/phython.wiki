@@ -66,7 +66,7 @@ System: ideal gas in a box with volume $L^3$ in a gravitational potential field.
 
 At thermal equilibrium.
 
-$$Z = \frac{L^2}{\hbar^3}\times(\mbox{momentum integral})\times\int_0^L dz\, \exp\left(-mgz\beta\right)$$
+\[Z = \frac{L^2}{\hbar^3}\times(\mbox{momentum integral})\times\int_0^L dz\, \exp\left(-mgz\beta\right)\]
 $$E = \frac32NkT + ("\mbox{energy contribution from gravity}")$$
 
 where the "energy contribution from gravity" is the equation from my previous email (I've checked the algebra)
