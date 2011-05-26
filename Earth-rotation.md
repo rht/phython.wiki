@@ -1,4 +1,3 @@
-
 [[tex file|hackathon/earthrotation/Earth_rotation.pdf]]
 
 #Spin Orbit Coupling Applied to Earth's rotation
