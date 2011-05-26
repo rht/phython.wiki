@@ -25,7 +25,6 @@ Where $P_l$ denotes orthonormalized legendre polynomials. We note the integral v
 Let's extract information by examining successive values of l.
 
 1. For l = 1, we have an integral over \(\rho({\bf r'})\frac{r'}{R} \cos(\alpha')\) which vanishes if we choose the center of mass to be our origin (we can make dipole moment of any charge distribution of single polarity to vanish).
-
 2. For l = 2
 \[
     P_2(x) = \frac{1}{2} (3 x^2 -1) = \frac{1}{2}(2- 3\sin(\alpha')^2)
