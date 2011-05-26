@@ -33,6 +33,7 @@ probability density
 
 ## Quest 3
 Papers:
+
 1. Negative temperature 
 2. Alternative formulations of classical electrodynamics
 3. Radiation reaction force
@@ -48,6 +49,7 @@ Papers:
 Interactive/hackathon
 
 Find a way to calculate/measure foo:
+
 1. Measure Planck's constant 'geometrically'
 2. discuss about some "left as an exercise" part of a textbook
 3. later
