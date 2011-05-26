@@ -63,7 +63,7 @@ For an ellipsoid of constant density, \( I_1 = M \frac{R_1^2 + R_2^2}{5}\), \( I
 For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
 
 \[
-    frac{1}{2}(M\dot{R}^2 + MR^2 \dot{\phi}^2)+ \frac{(I_2 \dot{\theta})^2}{2 M R^2}  - GM_s M \frac{1}{R}= E
+    \frac{1}{2}(M\dot{R}^2 + MR^2 \dot{\phi}^2)+ \frac{(I_2 \dot{\theta})^2}{2 M R^2}  - GM_s M \frac{1}{R}= E
 \]
 
 \[
@@ -131,9 +131,6 @@ We have an unknown variable, R.  If we approximate that the radial coordinate is
 
 
 
-
-
-=======
-here
-[[tex file|quantize_string.pdf]]
->>>>>>> 06e5e02ad29c8e0e6001927df91861a88a6c89f4
+\begin{equation}
+1 +2 = 0
+\end{equation}
