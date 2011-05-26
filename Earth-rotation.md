@@ -25,7 +25,7 @@ Where $P_l$ denotes orthonormalized legendre polynomials. We note the integral v
 
 Let's extract information by examining successive values of l.
 
-1. For l = 1, we have an integral over $\rho({\bf r'})\frac{r'}{R} \cos(\alpha')$ which vanishes if we choose the center of mass to be our origin (we can make dipole moment of any charge distribution of single polarity to vanish).
+1. For l = 1, we have an integral over \(\rho({\bf r'})\frac{r'}{R} \cos(\alpha')\) which vanishes if we choose the center of mass to be our origin (we can make dipole moment of any charge distribution of single polarity to vanish).
 
 2. For l = 2
 \[
@@ -58,7 +58,7 @@ Let us break in terms of the free parameters the system can have.  The free para
 
 For an ellipsoid of constant density, \( I_1 = M \frac{R_1^2 + R_2^2}{5}\), \( I_2 = M \frac{2R_1^2}{5}\)  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
 
-##Level 1
+###Level 1
 
 For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
 
@@ -70,7 +70,7 @@ For level 1 design, we do not need to use such an elaborate scheme.  We will ins
     I_2 \dot{\theta} \cos(\gamma) + MR^2 \dot{\phi} = L
 \]
 
-##Level 1.1:
+###Level 1.1:
 
 Assume that the repetition of $\omega_s$ will repeat annually at the epogee of the elliptical orbit.  
 Then $\dot{R}$ will be 0 at those points.
@@ -113,7 +113,7 @@ This implies that:
     \frac{L_0^2}{2mr_1^2} - \frac{\alpha}{r_1} = \frac{L_0^2}{2m r_2^2}- \frac{\alpha}{r_2}
 \]
 
-because $L_0$ corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz  %%%%%PUT eqn number%%%%% 
+because \(L_0\) corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz  %%%%%PUT eqn number%%%%% 
 about the spin coupling term, and obtain the following equations:
 
 \[
@@ -124,7 +124,7 @@ This method does not lead to a sensible answer!!  Our approach does not endogeni
 
 **PHYSICS FAIL !!!!!!**
 
-###Level 1.2}:
+###Level 1.2:
 
 We have an unknown variable, R.  If we approximate that the radial coordinate is not very different even when coupling is applied, we can substitute the normal values of R obtained from solving point particle central force motion into the equations. 
 
