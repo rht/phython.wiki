@@ -1,6 +1,6 @@
 ## Hello
 
-a *Shut up and calculate!* is a place for a personalized physics exploration.
+*Shut up and calculate!* is a place for a personalized physics exploration.
 
 Learning the laws of nature is not the whole story yet. We believe that the awesomeness of those laws lies in their predictive power. In order to be aware of this, we need to use them actively.
 
