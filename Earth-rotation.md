@@ -5,12 +5,11 @@
 
 ##Some preliminaries
 
-We apply spin orbit coupling to the problem.  Let $\textbf{R_{cm}}$ be the radial vector from the center of the sun to the center of the earth. Let ${\bf r'}$ be the vector from the center of mass of the earth to element of mass under consideration.  Let $\alpha '$ be the angle between those 2 vectors.  Let $v$ denote the orientation of the earth about a certain axis relative to the earth/sun plane.
+We apply spin orbit coupling to the problem.  Let $R_{cm}$ be the radial vector from the center of the sun to the center of the earth. Let ${\bf r'}$ be the vector from the center of mass of the earth to element of mass under consideration.  Let $\alpha '$ be the angle between those 2 vectors.  Let $v$ denote the orientation of the earth about a certain axis relative to the earth/sun plane.
 
 The potential energy can be written as:
 
 \[
-\label{a}
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
 \]
 
@@ -57,9 +56,9 @@ Let us break in terms of the free parameters the system can have.  The free para
     L = T- V = \frac{1}{2} \left(MR^2  \dot{\phi}^2 + M \dot{R}^2 + I_2 \dot{\theta}^2 + I_1 \dot{\gamma}^2 \right)+ \frac{GM_sM}{R}+ GM_s \frac{1}{R^3} \left(2I_1 + I_2 - 3I \right)
 \]
 
-For an ellipsoid of constant density, $I_1 = M \frac{R_1^2 + R_2^2}{5}$, $I_2 = M \frac{2R_1^2}{5}$  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
+For an ellipsoid of constant density, $ I_1 = M \frac{R_1^2 + R_2^2}{5}$, $ I_2 = M \frac{2R_1^2}{5}$  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
 
-\section{Level 1}
+##Level 1
 
 For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
 
