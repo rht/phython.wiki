@@ -9,7 +9,8 @@
 1. numbered list
 2. ...
 
-> verbatim
+> verbatim yay monospace
+
 
 Equation:
 
