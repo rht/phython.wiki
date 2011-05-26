@@ -38,7 +38,6 @@ example: http://exoplanets.org/table/
 * [mcd's messy but useful website](http://puhep1.princeton.edu/~mcdonald/examples/)
 * [net advance of physics](http://web.mit.edu/redingtn/www/netadv/)
 * [American Journal of Physics resource letters for starters](http://www.kzoo.edu/ajp/letters.html)
-
   example: [SR-1](http://dx.doi.org/10.1119/1.13594) "Synchrotron Radiation" (G. Margaritondo and J. H. Weaver, 1984)
 
 **Mathematical Methods in Physics**
