@@ -4,7 +4,7 @@ Welcome to the phython wiki!
 
 * [[Earth rotation]]
 
-**Getting Started** 
+#Getting Started
 
 * [[About]] please read me
 * [[showcase]] for the feature overview of this wiki
