@@ -1,4 +1,4 @@
-Welcome to the phython wiki!
+Welcome to the shut up and calculate! wiki!
 
 #Calculations
 
