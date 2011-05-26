@@ -11,10 +11,10 @@ The potential energy can be written as:
 \[\label{potentialenergy}
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
 \]
-\eqref{potentialenergy}
 This form of the integral makes it easy to taylor expand the integrand, according to the famous multipole expansion.
 
 \[
+\eqref{potentialenergy}
     V(R_{cm}, v) =- \int dV' \rho({\bf r'}) \frac{GM}{R_{cm}} \sum_l (\frac{r'}{R_{cm}})^l P_l (\cos(\alpha'))
 \]
 
