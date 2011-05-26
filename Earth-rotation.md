@@ -117,6 +117,10 @@ about the spin coupling term, and obtain the following equations:
 \[
  0   = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
 \]
+approximately
+\[
+0 = \frac{2 L_0}{m r^2} + 
+\]
 
 This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
 
