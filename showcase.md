@@ -60,4 +60,4 @@ this is a paragraph
 
 Further reading: [[http://github.github.com/github-flavored-markdown/]]
 
-
+todo: add newcommand feature
