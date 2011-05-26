@@ -58,3 +58,22 @@ Find a way to calculate/measure foo:
 6. Integrate as much physics as possible into a single system -- an exhaustive analysis. Best way to review stuff.
 7. Perturbation theory on statmech
 
+## Huh?
+
+
+
+System: ideal gas in a box with volume $L^3$ in a gravitational potential field.
+
+At thermal equilibrium.
+
+$$Z = \frac{L^2}{\hbar^3}\times(\mbox{momentum integral})\times\int_0^L dz\, \exp\left(-mgz\beta\right)$$
+$$E = \frac32NkT + ("\mbox{energy contribution from gravity}")$$
+
+where the "energy contribution from gravity" is the equation from my previous email (I've checked the algebra)
+$$(\mbox{Energy contribution from gravity}) = NkT - NmgL/(1-\exp(mgL/kT))$$
+
+For small T/huge field/huge box: $E_{gravity} \approx NkT$
+
+For huge T: $E_{gravity} \approx 0$
+
+Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times (\frac12NkT)$ (multiplied by 2 because of photon polarization? => NO, this is misconception)
