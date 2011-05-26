@@ -9,7 +9,7 @@
 1. numbered list
 2. ...
 
-> verbatim yay monospace
+
 
 
 Equation:
@@ -59,5 +59,7 @@ this is a paragraph
 <td>cell2</td>
 </tr>
 </table>
+
+Further reading: [[http://github.github.com/github-flavored-markdown/]]
 
 
