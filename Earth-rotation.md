@@ -56,7 +56,7 @@ Let us break in terms of the free parameters the system can have.  The free para
     L = T- V = \frac{1}{2} \left(MR^2  \dot{\phi}^2 + M \dot{R}^2 + I_2 \dot{\theta}^2 + I_1 \dot{\gamma}^2 \right)+ \frac{GM_sM}{R}+ GM_s \frac{1}{R^3} \left(2I_1 + I_2 - 3I \right)
 \]
 
-For an ellipsoid of constant density, $ I_1 = M \frac{R_1^2 + R_2^2}{5}$, $ I_2 = M \frac{2R_1^2}{5}$  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
+For an ellipsoid of constant density, \( I_1 = M \frac{R_1^2 + R_2^2}{5}\), \( I_2 = M \frac{2R_1^2}{5}\)  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
 
 ##Level 1
 
