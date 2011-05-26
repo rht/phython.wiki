@@ -4,7 +4,6 @@
 
 1. numbered list
 2. numbered list
-3. ...
 
 Equation:
 
