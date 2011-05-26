@@ -4,6 +4,4 @@
 
 [[Resources]]
 
-[[wiki]]
-
 [[scratchpaper]]
