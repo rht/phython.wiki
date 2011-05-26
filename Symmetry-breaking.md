@@ -33,8 +33,8 @@ Heat Capacity is discontinuous.
 1. ferro to para magnetism
 2. superconductivity
 
-$$ H = \frac{t}2 m^2 + um^4 - hm$$
-When $h = 0$
+\[ H = \frac{t}2 m^2 + um^4 - hm\]
+When \(h = 0\)
 $$t \gt 0 , \bar{m} = 0$$
 
 $$ t \lt 0 , \bar{m} = \sqrt{{\frac{-t}{4u}}}$$
