@@ -3,7 +3,7 @@ Welcome to the shut up and calculate! wiki!
 #Calculations
 
 * [[Earth rotation]]
-
+* [[Earth temperature]]
 ##Getting Started
 
 * [[About]] please read me
