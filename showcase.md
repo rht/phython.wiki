@@ -6,12 +6,6 @@
 2. numbered list
 3. ...
 
-
-# section
-## subsection
-### subsubsection
-
-
 Equation:
 
 \[\psi({\skew0\vec r}) = \psi_0({\skew0\vec r}) - \frac{m}{2\pi\hbar^2} \int_{{\rm all\ }{\skew0\vec r}^{\,\prime}}
