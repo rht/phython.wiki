@@ -119,7 +119,7 @@ about the spin coupling term, and obtain the following equations:
 \]
 approximately
 \[
-0 = \frac{2 L_0}{m r^2} + 
+0 = \frac{L_0}{m r^2} + \frac{\Delta A \delta r}{2m r^3} - \omega_0
 \]
 
 This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
