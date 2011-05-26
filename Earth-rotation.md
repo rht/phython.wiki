@@ -31,7 +31,7 @@ Let's extract information by examining successive values of l.
     P_2(x) = \frac{1}{2} (3 x^2 -1) = \frac{1}{2}(2- 3\sin(\alpha')^2)
 \]
 \[
-    int \rho({\bf r'})dV' r'^2 \frac{1}{2}(2-3\sin(\alpha')^2) = \frac{1}{2}(I_1 + I_2 + I_3 - 3I)
+    \int \rho({\bf r'})dV' r'^2 \frac{1}{2}(2-3\sin(\alpha')^2) = \frac{1}{2}(I_1 + I_2 + I_3 - 3I)
 \]
 
 Where $I_i$ represent moments about orthogonal axis and I represent the moment about the axis going through $R_{cm}$.  We can arbitrarily pick the 3 moments to be along principle axis.
@@ -89,7 +89,7 @@ However, we can approach the problem as follows.
 \]
 
 \[
-    frac{L_1^2}{2mr_1^2}+ \frac{S_1^2}{2I}- \frac{\alpha}{r_1}= \frac{L_2^2}{2mr_2^2} + \frac{S_2^2}{2I}- \frac{\alpha}{r_2}
+    \frac{L_1^2}{2mr_1^2}+ \frac{S_1^2}{2I}- \frac{\alpha}{r_1}= \frac{L_2^2}{2mr_2^2} + \frac{S_2^2}{2I}- \frac{\alpha}{r_2}
 \]
 
 We have 6 variables: $L_1, L_2, S_1, S_2, r_1, r_2$, where S is the spin angular momentum, L is
