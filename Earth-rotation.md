@@ -115,7 +115,7 @@ because \(L_0\) corresponds to the orbital angular momentum before any spin-coup
 about the spin coupling term, and obtain the following equations:
 
 \[
-    = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
+ 0   = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
 \]
 
 This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
