@@ -16,9 +16,9 @@ Equation:
 
 Latex environment:
 
-\\begin{equation}
+\[\begin{equation}
     i\hbar d_t | \psi \rangle = \hat{H} |\psi \rangle
-\\end{equation}
+\end{equation}\]
 
 
 Code:
