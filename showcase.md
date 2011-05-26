@@ -2,9 +2,6 @@
 
 **bold**, _italic_, `int code = 42;`
 
-* list
-* list
-
 1. numbered list
 2. numbered list
 3. ...
