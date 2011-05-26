@@ -13,15 +13,11 @@
 dig NIST (in progress..)
 [http://www.nist.gov/pml/data/index.cfm](http://www.nist.gov/pml/data/index.cfm)
 
-***
-
 From astrobetter.com (in progress..)
 
 [http://www.astrobetter.com/wiki/tiki-index.php?page=Astronomical+Databases](http://www.astrobetter.com/wiki/tiki-index.php?page=Astronomical+Databases)
 
 example: http://exoplanets.org/table/
-
-***
 
 [bldg 32...](http://creativecommons.org/science)
 
@@ -31,7 +27,6 @@ example: http://exoplanets.org/table/
 
 [Handbook of course 5 & 8](http://www.hbcpnetbase.com/)
 
-***
 [http://www.iscpif.fr/tiki-index.php?page=mdtschallenge](http://www.youtube.com/watch?v=dQw4w9WgXcQ)
-***
+
 [https://secure.wikimedia.org/wikipedia/en/wiki/Open_Notebook_Science](https://secure.wikimedia.org/wikipedia/en/wiki/Open_Notebook_Science)
