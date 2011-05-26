@@ -7,9 +7,7 @@ Learning the laws of nature is not the whole story yet. We believe that the awes
  
 
 For simplicity, this group started as a two state system:
-
 1. Hackathon (because we have no better name): We apply basic physics knowledge in EM, QM, Statmech, relativity, etc to model cool systems. e.g. blah. Even though they are all established subjects, they are still new to us.
-
 2. Guided by the thereismorethanonewaytodoit principle, we try to fill the gaps in our physics understanding by looking for alternative derivations of the equations found in the book. e.g. Making sense of the Legendre Transform.
 Bring your own pending questions! If you haven't got the chance to think about them in class, now is the time to work on them.
 Contribute to the wiki
