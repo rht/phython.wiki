@@ -2,6 +2,10 @@
 
 #Spin Orbit Coupling Applied to Earth's rotation
 
+## Notations
+
+1. later
+
 ##Some preliminaries
 
 We apply spin orbit coupling to the problem.  Let $R_{cm}$ be the radial vector from the center of the sun to the center of the earth. Let ${\bf r'}$ be the vector from the center of mass of the earth to element of mass under consideration.  Let $\alpha '$ be the angle between those 2 vectors.  Let $v$ denote the orientation of the earth about a certain axis relative to the earth/sun plane.
@@ -134,6 +138,6 @@ We have an unknown variable, R.  If we approximate that the radial coordinate is
 
 1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]], we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
 2. The earth eccentricity is about 0.0167
-3. The geometric systematic error \(r/L \Omega / \omega \approx 10^{-10}\) 
+3. The geometric systematic error \((r\Omega) / (L\omega) \approx 10^{-10}\) 
 
 
