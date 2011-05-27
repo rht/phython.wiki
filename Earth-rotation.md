@@ -7,7 +7,7 @@
 * \(R_{cm}\): the radial vector from the center of the sun to the center of the earth
 * ${\bf r'}$: the vector from the center of mass of the earth to element of mass under consideration
 * $\alpha '$: the angle between the previous 2 vectors
-* $v$ denote the orientation of the earth about a certain axis relative to the earth/sun plane.
+* $v$: the orientation of the earth about a certain axis relative to the earth/sun plane.
 
 ##Some preliminaries
 
