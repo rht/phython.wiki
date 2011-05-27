@@ -134,6 +134,6 @@ We have an unknown variable, R.  If we approximate that the radial coordinate is
 
 1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]], we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
 2. The earth eccentricity is about 0.0167
-
+3. The geometric systematic error \(r/L \Omega / \omega \approx 10^{-10}\) 
 
 
