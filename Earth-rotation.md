@@ -72,8 +72,6 @@ For level 1 design, we do not need to use such an elaborate scheme.  We will ins
     I_2 \dot{\theta} \cos(\gamma) + MR^2 \dot{\phi} = L
 \]
 
-###Level 1.1:
-
 Assume that the repetition of $\omega_s$ will repeat annually at the epogee of the elliptical orbit.  
 Then $\dot{R}$ will be 0 at those points.
 
@@ -130,7 +128,6 @@ This method does not lead to a sensible answer!!  Our approach does not endogeni
 
 **PHYSICS FAIL !!!!!!**
 
-###Level 1.2:
 
 We have an unknown variable, R.  If we approximate that the radial coordinate is not very different even when coupling is applied, we can substitute the normal values of R obtained from solving point particle central force motion into the equations. 
 
