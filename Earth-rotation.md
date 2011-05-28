@@ -1,5 +1,3 @@
-[[tex file|files/Earth_rotation.pdf]]
-
 # Annual Earth Rotation Rate
 
 ## Notations
@@ -21,7 +19,7 @@ we see that the change in the period of rotation of the earth is about \(0.12s /
 
 # Possible explanations
 ## 1. Spin-orbit coupling
-
+###Ansatz by using conservation of energy and angular momentum
 The potential energy can be written as:
 \[
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
@@ -110,11 +108,6 @@ the orbital angular momentum.  Note $\alpha $ is a constant corresponding to the
 
 
 Because the original orbital motion satisfies the following integral of motion:
-(**WARNING**, please ignore this equation. It is not true in general. this is "equation 11")
-\[
-    \frac{L_0^2}{2 m r^2} - \frac{\alpha}{r} = Constant
-\]
-This implies that:
 
 \[
     \frac{L_0^2}{2mr_1^2} - \frac{\alpha}{r_1} = \frac{L_0^2}{2m r_2^2}- \frac{\alpha}{r_2}
