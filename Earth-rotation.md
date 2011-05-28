@@ -26,6 +26,8 @@
     * moon (27.555 days): 21.33 mm
     * semi-diurnal sun (0.5 yr): 18.79 mm (\(\approx 10^{-11}\))
     * diurnal sun (1.0 yr): 2.97 mm
+1. ""Note that every year, the rate of rotation slows for (the greater) part of the year and speeds up for a lesser part of the year. Why do you think this is? It is due to differential behaviour of the north and south poles during the year, as they alternatively enter winter and summer and the (more rigid) mass of sea ice replaces the surface of Arctic or Antarctic oceans. There is a differential torque between the poles, and differently behaving ocean tides. Winds and polar jet streams move north and south and encounter different mountain ranges at different velocities during different seasons, and the angular momentum of the atmosphere is transferred to the solid earth. Weather and climate patterns shift, creating fears of global warming or cooling, and the earth responds by minutely changing it's rate of rotation. Even the thickness of the denser parts of the polar atmosphere draws in to lower altitudes, bringing the stratosphere closer to the surface at some times.""
+
 
 ## 1. Spin-orbit coupling (irrelevant)
 ###1.1 Ansatz by using conservation of energy and angular momentum
