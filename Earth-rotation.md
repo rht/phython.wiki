@@ -10,9 +10,10 @@
 ## Numerical Facts
 
 1. Best data source: International Earth Rotations and Reference Systems Service [[IERS|http://www.iers.org/nn_10964/sid_64234FCF908C6F766CBC4823E8D8633C/nsc_true/IERS/EN/DataProducts/data__cont.html?__nnn=true]]
-1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.shtml]]
+1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.shtml]] (suspicious)
 [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]]
 we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
+Even though the current trend in the rate of rotation is speeding up, the rate is actually decreasing for a longer period of time.
 1. The earth's orbital eccentricity: 0.0167
 1. Equatorial radius: 6378136.6 m , polar radius: 6356751.9 m
 1. perihelion: January 3-5, aphelion: July 3-7
@@ -76,8 +77,7 @@ Because the original orbital motion satisfies the conservation of energy (note: 
     \frac{L_0^2}{2mr_1^2} - \frac{\alpha}{r_1} = \frac{L_0^2}{2m r_2^2}- \frac{\alpha}{r_2}
 \]
 
-because \(L_0\) corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz  %%%%%PUT eqn number%%%%% 
-about the spin coupling term, and obtain the following equations:
+because \(L_0\) corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz about the spin coupling term, and obtain the following equations:
 
 \[
  0   = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
@@ -88,9 +88,6 @@ approximately
 \]
 
 This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
-
-**PHYSICS FAIL !!!!!!**
-
 
 We have an unknown variable, R.  If we approximate that the radial coordinate is not very different even when coupling is applied, we can substitute the normal values of R obtained from solving point particle central force motion into the equations. 
 
