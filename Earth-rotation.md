@@ -23,7 +23,7 @@ we see that the change in the period of rotation of the earth is about \(0.12s /
 1. Atmospheric and Oceanic circulation (\(10^-8\) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
 1. [[Tidal bulge|http://en.wikipedia.org/wiki/Earth_tide]]:
     * moon (27.555 days): 21.33 mm
-    * semi-diurnal sun (0.5 yr): 18.79 mm (\(1.9e-4 / 6e6 \approx 10^{-11}\))
+    * semi-diurnal sun (0.5 yr): 18.79 mm (\(\approx 10^{-11}\))
     * diurnal sun (1.0 yr): 2.97 mm
 
 ## 1. Spin-orbit coupling (irrelevant)
