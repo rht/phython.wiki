@@ -9,7 +9,7 @@
 
 ## Numerical Facts
 
-1. Best data source: International Earth Rotations and Reference Systems Service [[IERS|http://www.iers.org/nn_10964/sid_64234FCF908C6F766CBC4823E8D8633C/nsc_true/IERS/EN/DataProducts/data__cont.html?__nnn=true]]
+1. Best data source: International Earth Rotations and Reference Systems Service [[IERS|http://www.iers.org/nn_10964/sid_64234FCF908C6F766CBC4823E8D8633C/nsc_true/IERS/EN/DataProducts/data__cont.html?__nnn=true]] [[http://www.iers.org/SharedDocs/Bilder/EN/Variations__in__the__duration__of__the__day,property=default.png]]
 1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.shtml]] (suspicious)
 [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]] we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\). Even though the current trend in the rate of rotation is speeding up, the rate is actually decreasing for a longer period of time.
 
