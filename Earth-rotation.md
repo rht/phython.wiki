@@ -18,7 +18,7 @@ we see that the change in the period of rotation of the earth is about \(0.12s /
 5. Tidal bulge, possibly \(10^{-6}\)?
 
 # Possible explanations
-## 1. Spin-orbit coupling
+## 1. Spin-orbit coupling (irrelevant)
 ###1.1 Ansatz by using conservation of energy and angular momentum
 
 We will consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
