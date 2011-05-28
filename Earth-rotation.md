@@ -88,7 +88,7 @@ We have an unknown variable, R.  If we approximate that the radial coordinate is
 
 
 
-###Lagrangian approach
+###1.2 Lagrangian approach
 The potential energy can be written as:
 \[
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
@@ -126,7 +126,7 @@ The precession time for the earth's axis is 23000 years (see Kleppner), hence we
 
 Let us break in terms of the free parameters the system can have.  The free parameters are:$R_{cm} = R$ because the distance to the sun varies, $\phi$ because the angular variable about the sun of the earth's CM varies, $\gamma$ because the axis of spin of the earth varies, and $\gamma$ because the spin rotation angle also varies.  Note we have reduced the number of free parameters of the rigid body of 6 to 4.
 
-#Lagrangian:
+###Lagrangian:
 
 \[
     L = T- V = \frac{1}{2} \left(MR^2  \dot{\phi}^2 + M \dot{R}^2 + I_2 \dot{\theta}^2 + I_1 \dot{\gamma}^2 \right)+ \frac{GM_sM}{R}+ GM_s \frac{1}{R^3} \left(2I_1 + I_2 - 3I \right)
