@@ -19,7 +19,76 @@ we see that the change in the period of rotation of the earth is about \(0.12s /
 
 # Possible explanations
 ## 1. Spin-orbit coupling
-###Ansatz by using conservation of energy and angular momentum
+###1.1 Ansatz by using conservation of energy and angular momentum
+
+For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
+
+\[
+    \frac{1}{2}(M\dot{R}^2 + MR^2 \dot{\phi}^2)+ \frac{(I_2 \dot{\theta})^2}{2 M R^2}  - GM_s M \frac{1}{R}= E
+\]
+
+\[
+    I_2 \dot{\theta} \cos(\gamma) + MR^2 \dot{\phi} = L
+\]
+
+Assume that the repetition of \(\omega_s\) will repeat annually at the epogee of the elliptical orbit.  
+Then \(\dot{R}\) will be 0 at those points.
+
+If we plug the second equation into the first for $\dot{\phi}$ we have:
+
+\[
+    \left(\dot{R}^2 + R^2 (\frac{L- I_2 \dot{\theta} \cos{\gamma}}{MR^2})^2+ \frac{(I_2 \dot{\theta})^2}{M^2 R^2}  - \frac{2GM_S}{R}\right) = \frac{2E}{M}
+\]
+
+Because E and L does not tell anything about the physics of spin orbit coupling, we do not expect to be able to extract \(\omega_s\) maximum and minimum from just assuming ideal elliptical orbital parameters and solving for \(\omega\) at \(R_{max}\) and \(R_{min}\). 
+
+However, we can approach the problem as follows.  
+
+\[
+    L_1 + S_1|_{apoapsis} = L_2 + S_2|_{periapsis}
+\]
+
+\[
+    \frac{L_1^2}{2mr_1^2}+ \frac{S_1^2}{2I}- \frac{\alpha}{r_1}= \frac{L_2^2}{2mr_2^2} + \frac{S_2^2}{2I}- \frac{\alpha}{r_2}
+\]
+
+We have 6 variables: $L_1, L_2, S_1, S_2, r_1, r_2$, where S is the spin angular momentum, L is
+the orbital angular momentum.  Note $\alpha $ is a constant corresponding to the gravitational energy. We can make the following assumptions:
+
+* The orbit-coupling is annually periodic
+* The times of maximum and minimum spin occur at the apoapsis and periapsis, where $\dot{R}= 0$
+* The spin is larger when it is at the apoapsis (experimental data), i. e. at 1
+* $S_1 = S_0 + \Delta S$, $S_2 = S_0 - \Delta S$ and trivially: $L_1 = L_0 + \Delta S$, $L_2 = L_0 - \Delta S$, where $S_0$ and $L_0$ denote the average spin and orbital angular momenta respectively
+
+
+Because the original orbital motion satisfies the conservation of energy (note: \(\dot{r}\) is zero at apo/perigee):
+
+\[
+    \frac{L_0^2}{2mr_1^2} - \frac{\alpha}{r_1} = \frac{L_0^2}{2m r_2^2}- \frac{\alpha}{r_2}
+\]
+
+because \(L_0\) corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz  %%%%%PUT eqn number%%%%% 
+about the spin coupling term, and obtain the following equations:
+
+\[
+ 0   = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
+\]
+approximately
+\[
+0 = \frac{L_0}{m r^2} + \frac{\Delta S }{2m r^3}\delta r - \omega_0
+\]
+
+This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
+
+**PHYSICS FAIL !!!!!!**
+
+
+We have an unknown variable, R.  If we approximate that the radial coordinate is not very different even when coupling is applied, we can substitute the normal values of R obtained from solving point particle central force motion into the equations. 
+
+
+
+
+###Lagrangian approach
 The potential energy can be written as:
 \[
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
@@ -64,70 +133,4 @@ Let us break in terms of the free parameters the system can have.  The free para
 \]
 
 For an ellipsoid of constant density, \( I_1 = M \frac{R_1^2 + R_2^2}{5}\), \( I_2 = M \frac{2R_1^2}{5}\)  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
-
-###Level 1
-
-For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
-
-\[
-    \frac{1}{2}(M\dot{R}^2 + MR^2 \dot{\phi}^2)+ \frac{(I_2 \dot{\theta})^2}{2 M R^2}  - GM_s M \frac{1}{R}= E
-\]
-
-\[
-    I_2 \dot{\theta} \cos(\gamma) + MR^2 \dot{\phi} = L
-\]
-
-Assume that the repetition of $\omega_s$ will repeat annually at the epogee of the elliptical orbit.  
-Then $\dot{R}$ will be 0 at those points.
-
-If we plug the second equation into the first for $\dot{\phi}$ we have:
-
-\[
-    \left(\dot{R}^2 + R^2 (\frac{L- I_2 \dot{\theta} \cos{\gamma}}{MR^2})^2+ \frac{(I_2 \dot{\theta})^2}{M^2 R^2}  - \frac{2GM_S}{R}\right) = \frac{2E}{M}
-\]
-
-Because E and L does not tell anything about the physics of spin orbit coupling, we do not expect to be able to extract $\omega_s$ maximum and minimum from just assuming ideal elliptical orbital parameters and solving for $\omega$ at $R_{max}$ and $R_{min}$. 
-
-However, we can approach the problem as follows.  
-
-\[
-    L_1 + S_1|_{apoapsis} = L_2 + S_2|_{periapsis}
-\]
-
-\[
-    \frac{L_1^2}{2mr_1^2}+ \frac{S_1^2}{2I}- \frac{\alpha}{r_1}= \frac{L_2^2}{2mr_2^2} + \frac{S_2^2}{2I}- \frac{\alpha}{r_2}
-\]
-
-We have 6 variables: $L_1, L_2, S_1, S_2, r_1, r_2$, where S is the spin angular momentum, L is
-the orbital angular momentum.  Note $\alpha $ is a constant corresponding to the gravitational energy. We can make the following assumptions:
-
-* The orbit-coupling is annually periodic
-* The times of maximum and minimum spin occur at the apoapsis and periapsis, where $\dot{R}= 0$
-* The spin is larger when it is at the apoapsis (experimental data), i. e. at 1
-* $S_1 = S_0 + \Delta S$, $S_2 = S_0 - \Delta S$ and trivially: $L_1 = L_0 + \Delta S$, $L_2 = L_0 - \Delta S$, where $S_0$ and $L_0$ denote the average spin and orbital angular momenta respectively
-
-
-Because the original orbital motion satisfies the following integral of motion:
-
-\[
-    \frac{L_0^2}{2mr_1^2} - \frac{\alpha}{r_1} = \frac{L_0^2}{2m r_2^2}- \frac{\alpha}{r_2}
-\]
-
-because \(L_0\) corresponds to the orbital angular momentum before any spin-coupling was applied.  We plug in our ansatz  %%%%%PUT eqn number%%%%% 
-about the spin coupling term, and obtain the following equations:
-
-\[
- 0   = \frac{L_0}{m}  \left(\frac{1}{r_1^2}+ \frac{1}{r_2^2} \right) + \frac{\Delta S}{2m} (\frac{1}{r_2^2}- \frac{1}{r_1^2}) - 2 \frac{S_0}{I}
-\]
-approximately
-\[
-0 = \frac{L_0}{m r^2} + \frac{\Delta S }{2m r^3}\delta r - \omega_0
-\]
-
-This method does not lead to a sensible answer!!  Our approach does not endogenize $\Delta I$, the seasonal change in moment of inertia.
-
-**PHYSICS FAIL !!!!!!**
-
-
-We have an unknown variable, R.  If we approximate that the radial coordinate is not very different even when coupling is applied, we can substitute the normal values of R obtained from solving point particle central force motion into the equations. 
 
