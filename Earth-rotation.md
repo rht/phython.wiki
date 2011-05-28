@@ -1,4 +1,4 @@
-# Annual Earth Rotation Rate
+## Annual Earth Rotation Rate
 
 ## Notations
 
