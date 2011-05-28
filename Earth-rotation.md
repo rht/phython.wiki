@@ -15,13 +15,13 @@ we see that the change in the period of rotation of the earth is about \(0.12s /
 2. The earth's orbital eccentricity: 0.0167
 3. Systematic error in the definition of "1 day": solar day (\(10^-4\)) vs sidereal day vs stellar day
 4. Atmospheric and Oceanic circulation (\(10^-8\) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
-5. Tidal bulge, possibly \(10^-6\)?
+5. Tidal bulge, possibly \(10^{-6}\)?
 
 # Possible explanations
 ## 1. Spin-orbit coupling
 ###1.1 Ansatz by using conservation of energy and angular momentum
 
-For level 1 design, we do not need to use such an elaborate scheme.  We will instead consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
+We will consider conservation of angular momentum in the direction perpendicular to the motion, call it z.  Call $L_s$ the spin angular momentum magnitude, equal to $I_2 \dot{\theta}$.  The orbital angular momentum, on the other hand, can be $ MR^2 \dot{\phi}$.  We apply conservation of energy and momentum, ignoring the sun's contribution (E, L are constants of motion):
 
 \[
     \frac{1}{2}(M\dot{R}^2 + MR^2 \dot{\phi}^2)+ \frac{(I_2 \dot{\theta})^2}{2 M R^2}  - GM_s M \frac{1}{R}= E
