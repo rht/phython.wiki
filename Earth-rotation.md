@@ -21,7 +21,7 @@
 
 1. Spin-orbit coupling (irrelevant)
 1. Systematic error in the definition of "1 day": solar day (\(10^{-4}\)) vs sidereal day vs stellar day
-1. Atmospheric and Oceanic circulation (\(10^{-8}\) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
+1. Atmospheric and Oceanic circulation (\(10^{-8}\)) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
 1. [[Tidal bulge|http://en.wikipedia.org/wiki/Earth_tide]]:
     * moon (27.555 days): 21.33 mm
     * semi-diurnal sun (0.5 yr): 18.79 mm (\(\approx 10^{-11}\))
