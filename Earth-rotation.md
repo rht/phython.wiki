@@ -1,36 +1,4 @@
-===Long term===
-|-
-|bgcolor="lightblue"|'''Tidal constituent'''
-|bgcolor="lightblue"|'''Period'''
-|bgcolor="lightblue"|'''Vertical amplitude (mm)'''
-|bgcolor="lightblue"|'''Horizontal amplitude(mm)'''
-|-
-|''M''<sub>f</sub>
-|13.661 days
-|40.36
-|5.59
-|-
-|''M''<sub>m</sub> (Moon Monthly)
-|27.555 days
-|21.33
-|2.96
-|-
-|''S''<sub>sa</sub> (Solar semi-Annual)
-|0.50000 yr
-|18.79
-|2.60
-|-
-|lunar node
-|18.613 yr
-|16.92
-|2.34
-|-
-|''S''<sub>a</sub> (Solar Annual)
-|1.0000 yr
-|2.97
-|0.41
-|}
-
+Annual Earth Rotation Rate
 
 ## Notations
 
