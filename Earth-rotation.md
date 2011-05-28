@@ -9,6 +9,17 @@
 * $\alpha '$: the angle between the previous 2 vectors
 * $v$: the orientation of the earth about a certain axis relative to the earth/sun plane.
 
+## Numerical Facts
+
+1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]], we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
+2. The earth eccentricity is about 0.0167
+3. The geometric systematic error \(\Omega / \omega \approx 10^{-3}\) . But it is still possible to have a fixed spin, yet we still observe the change in the length of the day. \(\frac{\delta \Omega}{\Omega} \approx 4 \epsilon \)
+4. The "ice-skater" (fluctuation in earth's moment of inertia, due to atmosphere/ocean dynamics) explanation has been ruled out:[[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], which is about 10^-8 : 2 order of magnitude smaller than the previous plot.
+
+More references:
+[[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
+
+
 # Possible explanations
 ## 1. Spin-orbit coupling
 
@@ -129,14 +140,4 @@ This method does not lead to a sensible answer!!  Our approach does not endogeni
 
 
 We have an unknown variable, R.  If we approximate that the radial coordinate is not very different even when coupling is applied, we can substitute the normal values of R obtained from solving point particle central force motion into the equations. 
-
-# Some calculations
-
-1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]], we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
-2. The earth eccentricity is about 0.0167
-3. The geometric systematic error \(\Omega / \omega \approx 10^{-3}\) . But it is still possible to have a fixed spin, yet we still observe the change in the length of the day. \(\frac{\delta \Omega}{\Omega} \approx 4 \epsilon \)
-4. The "ice-skater" (fluctuation in earth's moment of inertia, due to atmosphere/ocean dynamics) explanation has been ruled out:[[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], which is about 10^-8 : 2 order of magnitude smaller than the previous plot.
-
-More references:
-[[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
 
