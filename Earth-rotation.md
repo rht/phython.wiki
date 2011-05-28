@@ -11,25 +11,22 @@
 
 ## Numerical Facts
 
-1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]], we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
-2. The earth eccentricity is about 0.0167
-3. The geometric systematic error \(\Omega / \omega \approx 10^{-3}\) . But it is still possible to have a fixed spin, yet we still observe the change in the length of the day. \(\frac{\delta \Omega}{\Omega} \approx 4 \epsilon \)
-4. The "ice-skater" (fluctuation in earth's moment of inertia, due to atmosphere/ocean dynamics) explanation has been ruled out:[[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], which is about 10^-8 : 2 order of magnitude smaller than the previous plot.
-
-More references:
-[[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
-
+1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.shtml]]
+[[http://hypertextbook.com/facts/2002/JasonAtkins.gif]]
+we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
+2. The earth's orbital eccentricity: 0.0167
+3. Systematic error in the definition of "1 day": solar day (\(10^-4\)) vs sidereal day vs stellar day
+4. Atmospheric and Oceanic circulation (\(10^-8\) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
+5. Tidal bulge, possibly \(10^-6\)?
 
 # Possible explanations
 ## 1. Spin-orbit coupling
 
 The potential energy can be written as:
-
 \[
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
 \]
 This form of the integral makes it easy to taylor expand the integrand, according to the famous multipole expansion.
-
 \[
     V(R_{cm}, v) =- \int dV' \rho({\bf r'}) \frac{GM}{R_{cm}} \sum_l (\frac{r'}{R_{cm}})^l P_l (\cos(\alpha'))
 \]
