@@ -15,11 +15,16 @@ we see that the change in the period of rotation of the earth is about \(0.12s /
 1. The earth's orbital eccentricity: 0.0167
 1. Equatorial radius: 6378136.6 m , polar radius: 6356751.9 m
 1. perihelion: January 3-5, aphelion: July 3-7
-1. Systematic error in the definition of "1 day": solar day (\(10^-4\)) vs sidereal day vs stellar day
-1. Atmospheric and Oceanic circulation (\(10^-8\) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
-1. Tidal bulge, possibly \(10^{-6}\)?
 
 # Possible explanations
+
+1. Spin-orbit coupling (irrelevant)
+1. Systematic error in the definition of "1 day": solar day (\(10^-4\)) vs sidereal day vs stellar day
+1. Atmospheric and Oceanic circulation (\(10^-8\) [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf]], [[http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1951.tb00787.x/pdf]]
+1. Tidal bulge:
+  * mooon
+  * sun
+
 ## 1. Spin-orbit coupling (irrelevant)
 ###1.1 Ansatz by using conservation of energy and angular momentum
 
