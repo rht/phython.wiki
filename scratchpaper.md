@@ -80,4 +80,5 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 
 ## faraday effect
 
-## vacuum tube diode
+##Zeer
+http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator
