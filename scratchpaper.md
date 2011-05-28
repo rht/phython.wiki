@@ -1,4 +1,3 @@
-
 ## WKB
 
 Am. J. Physics 78(7) Unruh Radiation WKB
@@ -78,7 +77,6 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 ## statmech review
 [A simple derivation of distribution functions for Bose and Fermi statistics](http://ajp.aapt.org/resource/1/ajpias/v57/i12/p1150_s1)
 
-## relation between photon spin and photon polarization
 
 ## faraday effect
 
