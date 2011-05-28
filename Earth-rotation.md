@@ -1,6 +1,6 @@
 [[tex file|files/Earth_rotation.pdf]]
 
-#Spin Orbit Coupling Applied to Earth's rotation
+# Annual Earth Rotation Rate
 
 ## Notations
 
@@ -9,11 +9,12 @@
 * $\alpha '$: the angle between the previous 2 vectors
 * $v$: the orientation of the earth about a certain axis relative to the earth/sun plane.
 
-##Some preliminaries
+# Possible explanations
+## 1. Spin-orbit coupling
 
 The potential energy can be written as:
 
-\[\label{potentialenergy}
+\[
     V(R_{cm}, v) = \int dV' \rho({\bf r'}) \frac{-GM}{\sqrt{R_{cm}^2 + r'^2 - 2r'R_{cm} \cos(\alpha')}}
 \]
 This form of the integral makes it easy to taylor expand the integrand, according to the famous multipole expansion.
@@ -23,8 +24,6 @@ This form of the integral makes it easy to taylor expand the integrand, accordin
 \]
 
 Where $P_l$ denotes orthonormalized legendre polynomials. We note the integral vanishes for all $l>0$, for a spherical distribution.  Hence, this expansion allows us to put increasing accuracy to corrections from a spherical matter distribution.
-
-##Extracting information
 
 Let's extract information by examining successive values of l.
 
@@ -41,7 +40,7 @@ Where $I_i$ represent moments about orthogonal axis and I represent the moment a
 
 For our purposes, expanding along l = 2 is enough.
 
-##Application to Earth's rotation
+###Application to Earth's rotation
 
 Let us now see why the spin of the earth changes.  We can model the earth as an oblate ellipsoid 
 of constant density $\rho_0$ that rotates initially rotates along the principle axis defining rotational symmetry 
