@@ -9,6 +9,7 @@
 
 ## Numerical Facts
 
+1. Best data source: International Earth Rotations and Reference Systems Service [[IERS|http://www.iers.org/nn_10964/sid_64234FCF908C6F766CBC4823E8D8633C/nsc_true/IERS/EN/DataProducts/data__cont.html?__nnn=true]]
 1. From [[http://hypertextbook.com/facts/2002/JasonAtkins.shtml]]
 [[http://hypertextbook.com/facts/2002/JasonAtkins.gif]]
 we see that the change in the period of rotation of the earth is about \(0.12s / 86367.82s \approx 1.4\times10^{-6}\).
