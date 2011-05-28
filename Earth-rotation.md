@@ -143,3 +143,10 @@ Let us break in terms of the free parameters the system can have.  The free para
 
 For an ellipsoid of constant density, \( I_1 = M \frac{R_1^2 + R_2^2}{5}\), \( I_2 = M \frac{2R_1^2}{5}\)  where $R_1$ denotes the radial distance to the equator, $R_2$ denotes the radial distance to  the north pole.
 
+## References
+
+1. [[http://en.wikipedia.org/wiki/Earth%27s_rotation]]
+1. [[http://en.wikipedia.org/wiki/Figure_of_the_Earth]]
+1. [[http://hypertextbook.com/facts/2002/JasonAtkins.shtml]]
+1. [[http://www.physicsforums.com/showthread.php?t=343608]]
+1. [[http://www.iers.org/nn_10964/sid_64234FCF908C6F766CBC4823E8D8633C/nsc_true/IERS/EN/DataProducts/data__cont.html?__nnn=true]]
