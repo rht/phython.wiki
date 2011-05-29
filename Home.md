@@ -1,5 +1,5 @@
 Welcome to the shut up and calculate! wiki!
-
+[[http://disinfo.s3.amazonaws.com/wp-content/uploads/2010/01/DropWaterLeaf.jpg]]
 #Calculations
 
 * [[Earth rotation]]
