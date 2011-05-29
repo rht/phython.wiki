@@ -20,7 +20,7 @@ Cool paper on the relation between the surface tension and bulk modulus
 
 [[http://en.wikipedia.org/wiki/Cahn%E2%80%93Hilliard_equation]]
 
-Unfortunately, a quick dimensional analysis gives us one order of magnitude off:
+A quick dimensional analysis gives us one order of magnitude off (not bad):
 
 1. surface tension of water at melting point: 0.076 N/m
 2. Dimensional analysis: bulk * characteristic length = 2.2e9Pa * 3.1e-10 m = 0.66 N/m
