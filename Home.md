@@ -4,6 +4,7 @@ Welcome to the shut up and calculate! wiki!
 
 * [[Earth rotation]]
 * [[Earth temperature]]
+* [[Water droplet]]
 
 #Review
 
