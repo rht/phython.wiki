@@ -1,4 +1,4 @@
-Welcome to the shut up and calculate! wiki!
+Welcome to the `shut up and calculate!` wiki!
 #Calculations
 
 [[http://disinfo.s3.amazonaws.com/wp-content/uploads/2010/01/DropWaterLeaf.jpg]]
