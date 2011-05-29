@@ -1,4 +1,5 @@
-# Statics approach
+
+## Statics approach
 \[
 \rho g y = 4 \sigma ( 1 - \cos\theta)
 \]
@@ -10,10 +11,10 @@ or
 \]
 where R  is the radius of curvature of the droplet.
 
-# Variational approach
+## Variational approach
 
 
-# Extra stuff
+##Extra stuff
 
 Cool paper on the relation between the surface tension and bulk modulus
 [[http://jcp.aip.org/resource/1/jcpsa6/v68/i4/p1999_s1]]
