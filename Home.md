@@ -8,6 +8,10 @@ Welcome to the shut up and calculate! wiki!
 * [[Water droplet]]
 * [[Zeer (pot-in-pot refrigerator)]]
 
+## Mini Topics
+
+* 
+
 #Review
 
 * [[Symmetry breaking]]
