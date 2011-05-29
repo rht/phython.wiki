@@ -81,4 +81,7 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 ## faraday effect
 
 ##Zeer
-http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator
+[[http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator]]
+
+## Sun glitter
+[[http://en.wikipedia.org/wiki/Sun_glitter]]
