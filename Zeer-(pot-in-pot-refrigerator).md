@@ -1,0 +1,1 @@
+[[http://www.celsias.com/article/a-refrigerator-that-runs-without-electricity/]]
