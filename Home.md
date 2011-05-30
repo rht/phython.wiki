@@ -10,7 +10,7 @@ Welcome to the `shut up and calculate!` wiki!
 
 ## Mini Topics
 
-* [[Why wet spots are dark when seen from above, but bright when seen from below]]
+* [[Why wet spots are dark]]
 
 #Review
 
