@@ -85,3 +85,5 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 
 ## Sun glitter
 [[http://en.wikipedia.org/wiki/Sun_glitter]]
+
+[[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
