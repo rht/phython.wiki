@@ -1,3 +1,4 @@
+[[http://www.aps.org/units/fhp/newsletters/fall2009/images/landau_1.jpg]]
 ## Hello
 
 *Shut up and calculate!* is a place for a personalized physics exploration.
