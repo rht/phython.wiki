@@ -8,3 +8,5 @@ Todo:
 
 * find camera-based spectrometer
 * random scattering matrix 
+
+Tearing papers
