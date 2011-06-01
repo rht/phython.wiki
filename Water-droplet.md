@@ -1,3 +1,5 @@
+[[http://disinfo.s3.amazonaws.com/wp-content/uploads/2010/01/DropWaterLeaf.jpg]]
+
 ## Statics approach
 \[
 \rho g y = 4 \sigma ( 1 - \cos\theta)
