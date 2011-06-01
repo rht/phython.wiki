@@ -8,9 +8,7 @@ Welcome to the `shut up and calculate!` wiki!
 * [[Water droplet]]
 * [[Zeer (pot-in-pot refrigerator)]]
 
-## Mini Topics
-
-* [[Why wet spots are dark]]
+## [[Mini Topics]]
 
 #Review
 
