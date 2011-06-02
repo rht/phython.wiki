@@ -3,7 +3,6 @@ plausible:
 
 1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
 1. rowing (continued)
-1. zeer [[http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator]]
 1. flow of wind across a window of a car (almost a standing wave?). experiment with smoke pattern
 1. why wet spot are dark. the explanation in [[Color and Light in Nature|http://www.amazon.com/Color-Light-Nature-David-Lynch/dp/0521775043]] is still innacurrate.
 1. tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown?
@@ -15,6 +14,7 @@ plausible:
 
 hmmm:
 
+1. zeer [[http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator]]
 1. 'heisenberg picture' of the classical wave equation
 1. diurnal temperature variation
 1. even more realistic classical model of the index of refraction. consider the [[angular momentum|https://secure.wikimedia.org/wikipedia/en/wiki/Einstein-de_Haas_effect]] of the molecules.
