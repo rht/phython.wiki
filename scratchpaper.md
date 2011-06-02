@@ -46,10 +46,10 @@ Interactive/hackathon
 
 Find a way to calculate/measure foo:
 
-1. Measure Planck's constant 'geometrically'
 1. discuss about some "left as an exercise" part of a textbook
 1. Integrate as much physics as possible into a single system -- an exhaustive analysis. Best way to review stuff.
 1. Perturbation theory on statmech
+1. Measure Planck's constant 'geometrically'
 
 ## Huh?
 
@@ -88,10 +88,12 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 ## Jun 3 2011 scratchpaper
 plausible: 
 
+1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
+1. rowing (continued)
 1. zeer
-1. flow of wind across a window on a car (almost standing wave). experiment with smoke pattern
-1. why wet spot are dark
-1. tearing a dry paper/ wet paper
+1. flow of wind across a window of a car (almost a standing wave?). experiment with smoke pattern
+1. why wet spot are dark. the explanation in [[Color and Light in Nature|http://www.amazon.com/Color-Light-Nature-David-Lynch/dp/0521775043]] is still innacurrate.
+1. tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown?
 1. can you deflect photon by using magnetic field?
 1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
 1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
