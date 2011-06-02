@@ -6,9 +6,6 @@ The Thomas rotation John P. Costella,a) Bruce H. J. McKellar,b) and Andrew A. Ra
 
 This paper gives a clear explanation of Thomas Precession that is intuitive and approachable.
 
-## Legendre Transform
-[http://arxiv.org/abs/0806.1147](http://arxiv.org/abs/0806.1147)
-
 ## Real Schrodinger
 
 Consider the usual schrodinger equation with \(\psi = \psi_r + i\psi_i\).
