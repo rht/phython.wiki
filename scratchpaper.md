@@ -96,6 +96,7 @@ plausible:
 1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
 1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
 1. magnetic field is observable in daily life even though it is a relativistic effect, uh, why?
+1. when you drag a stick across the water, it turns out that the angle of elevation of the stick doesn't depend on your walking speed.
 
 hmmm:
 
