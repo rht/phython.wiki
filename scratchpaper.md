@@ -86,11 +86,16 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 [[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
 
 ## Jun 3 2011 scratchpaper
+plausible: 
+
 1. zeer
 1. flow of wind across a window on a car (almost standing wave). experiment with smoke pattern
 1. why wet spot are dark
 1. tearing a dry paper/ wet paper
-1. 'heisenberg picture' of the classical wave equation
-1. can magnetic field deflect a photon?
+1. can you deflect photon by using magnetic field?
 1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
 1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
+
+hmmm:
+1. 'heisenberg picture' of the classical wave equation
+1. diurnal temperature variation
