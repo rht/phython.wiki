@@ -13,6 +13,7 @@ Welcome to the `shut up and calculate!` wiki!
 #Review
 
 * [[Symmetry breaking]]
+* [[Legendre transform|http://arxiv.org/abs/0806.1147](http://arxiv.org/abs/0806.1147]]
 
 ##Getting Started
 
