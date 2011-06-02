@@ -95,7 +95,9 @@ plausible:
 1. can you deflect photon by using magnetic field?
 1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
 1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
+1. magnetic field is observable in daily life even though it is a relativistic effect, uh, why?
 
 hmmm:
+
 1. 'heisenberg picture' of the classical wave equation
 1. diurnal temperature variation
