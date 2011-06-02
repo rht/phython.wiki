@@ -87,3 +87,10 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 [[http://en.wikipedia.org/wiki/Sun_glitter]]
 
 [[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
+
+## Jun 3 scratchpaper
+1. zeer
+1. flow of wind inside a car
+1. why wet spot are dark
+1. tearing a dry paper/ wet paper
+1. 
