@@ -47,12 +47,9 @@ Interactive/hackathon
 Find a way to calculate/measure foo:
 
 1. Measure Planck's constant 'geometrically'
-2. discuss about some "left as an exercise" part of a textbook
-3. later
-4. [Seasonal Change of angular velocity of the Earth](http://onlinelibrary.wiley.com/doi/10.1111/j.2153-3490.1950.tb00318.x/pdf)
-5. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, etc
-6. Integrate as much physics as possible into a single system -- an exhaustive analysis. Best way to review stuff.
-7. Perturbation theory on statmech
+1. discuss about some "left as an exercise" part of a textbook
+1. Integrate as much physics as possible into a single system -- an exhaustive analysis. Best way to review stuff.
+1. Perturbation theory on statmech
 
 ## Huh?
 
@@ -88,10 +85,12 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 
 [[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
 
-## Jun 3 scratchpaper
+## Jun 3 2011 scratchpaper
 1. zeer
-1. flow of wind across a window on a car (almost standing wave). smoke patter
+1. flow of wind across a window on a car (almost standing wave). experiment with smoke pattern
 1. why wet spot are dark
 1. tearing a dry paper/ wet paper
-1. heisenberg picture of a classical wave
-1. deflect photon by using magnetic wave
+1. 'heisenberg picture' of the classical wave equation
+1. can magnetic field deflect a photon?
+1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
+1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
