@@ -1,3 +1,25 @@
+## Jun 3 2011 scratchpaper
+plausible: 
+
+1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
+1. rowing (continued)
+1. zeer [[http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator]]
+1. flow of wind across a window of a car (almost a standing wave?). experiment with smoke pattern
+1. why wet spot are dark. the explanation in [[Color and Light in Nature|http://www.amazon.com/Color-Light-Nature-David-Lynch/dp/0521775043]] is still innacurrate.
+1. tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown?
+1. can you deflect photon by using magnetic field?
+1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
+1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
+1. magnetic field is observable in daily life even though it is a relativistic effect, uh, why?
+1. when you drag a stick across the water, it turns out that the angle of elevation of the stick doesn't depend on your walking speed.
+
+hmmm:
+
+1. 'heisenberg picture' of the classical wave equation
+1. diurnal temperature variation
+1. even more realistic classical model of the index of refraction. consider the [[angular momentum|https://secure.wikimedia.org/wikipedia/en/wiki/Einstein-de_Haas_effect]] of the molecules.
+1. earth rotation (too much googling, less thinking)
+
 ## WKB
 
 Am. J. Physics 78(7) Unruh Radiation WKB
@@ -75,25 +97,3 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 [[http://en.wikipedia.org/wiki/Sun_glitter]]
 
 [[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
-
-## Jun 3 2011 scratchpaper
-plausible: 
-
-1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
-1. rowing (continued)
-1. zeer [[http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator]]
-1. flow of wind across a window of a car (almost a standing wave?). experiment with smoke pattern
-1. why wet spot are dark. the explanation in [[Color and Light in Nature|http://www.amazon.com/Color-Light-Nature-David-Lynch/dp/0521775043]] is still innacurrate.
-1. tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown?
-1. can you deflect photon by using magnetic field?
-1. Intuitions/examples for fourier transform. e.g. your ears = fourier transformer, prism = fourier transformer, diffraction slit, etc
-1. a small correction to ideal gas: coupling with photon (extra specific heat, etc).
-1. magnetic field is observable in daily life even though it is a relativistic effect, uh, why?
-1. when you drag a stick across the water, it turns out that the angle of elevation of the stick doesn't depend on your walking speed.
-
-hmmm:
-
-1. 'heisenberg picture' of the classical wave equation
-1. diurnal temperature variation
-1. even more realistic classical model of the index of refraction. consider the [[angular momentum|https://secure.wikimedia.org/wikipedia/en/wiki/Einstein-de_Haas_effect]] of the molecules.
-1. earth rotation (too much googling, less thinking)
