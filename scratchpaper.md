@@ -2,7 +2,7 @@
 plausible: 
 
 1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
-1. rowing (continued)
+1. walking, running, rowing (continued)
 1. flow of wind across a window of a car (almost a standing wave?). experiment with smoke pattern
 1. why wet spot are dark. the explanation in [[Color and Light in Nature|http://www.amazon.com/Color-Light-Nature-David-Lynch/dp/0521775043]] is still innacurrate.
 1. tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown?
