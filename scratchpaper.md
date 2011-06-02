@@ -1,5 +1,5 @@
 ## Jun 3 2011 scratchpaper
-plausible: 
+shorter: 
 
 1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
 1. walking, running, rowing (continued)
@@ -12,7 +12,7 @@ plausible:
 1. magnetic field is observable in daily life even though it is a relativistic effect, uh, why?
 1. when you drag a stick across the water, it turns out that the angle of elevation of the stick doesn't depend on your walking speed.
 
-hmmm:
+longer:
 
 1. zeer [[http://en.wikipedia.org/wiki/Pot-in-pot_refrigerator]]
 1. 'heisenberg picture' of the classical wave equation
