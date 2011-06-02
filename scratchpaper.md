@@ -95,5 +95,5 @@ hmmm:
 
 1. 'heisenberg picture' of the classical wave equation
 1. diurnal temperature variation
-1. more realistic classical model of the index of refraction. consider the angular momentum of the molecules.
+1. even more realistic classical model of the index of refraction. consider the [[angular momentum|https://secure.wikimedia.org/wikipedia/en/wiki/Einstein-de_Haas_effect]] of the molecules.
 1. earth rotation (too much googling, less thinking)
