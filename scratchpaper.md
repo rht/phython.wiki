@@ -94,3 +94,4 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 1. why wet spot are dark
 1. tearing a dry paper/ wet paper
 1. heisenberg picture of a classical wave
+1. deflect photon by using magnetic wave
