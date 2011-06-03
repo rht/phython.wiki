@@ -1,6 +1,14 @@
 [[http://disinfo.s3.amazonaws.com/wp-content/uploads/2010/01/DropWaterLeaf.jpg]]
 
+## Dimensional Analysis
+We can obtain dimensions of length by combining surface tension \( \gamma \), density \( \rho \), and gravitational acceleration \( g\)
+\[ R = \sqrt{\frac{\gamma}{g \rho}}
+\]
+
 ## Statics approach
+The bubble is in static equilibrium.  This implies that there is a pressure gradient across the bubble of the form, 
+\[ - \nabla p = g \rho \]
+
 \[
 \rho g y = 4 \sigma ( 1 - \cos\theta)
 \]
@@ -10,8 +18,8 @@ or
 \[
 \rho g y = 2 \sigma / R
 \]
-where R  is the radius of curvature of the droplet.
-
+where R  is the radius of curvature of the droplet
+.
 ## Variational approach
 
 
