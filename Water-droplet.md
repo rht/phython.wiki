@@ -5,6 +5,8 @@ We can obtain dimensions of length by combining surface tension \( \gamma \), de
 \[ R = \sqrt{\frac{\gamma}{g \rho}}
 \]
 ## Statics approach
+The bubble is in static equilibrium.  This implies that there is a pressure gradient across the bubble of the form, 
+\[ - \nabla p = g \rho \]
 If we the maximum internal pressure for the stable bubble  is \( \frac{2 \gamma}{R}\).  This can be seen from the following equations:
 \[p dV + \gamma dA = 0 \]
 
@@ -16,10 +18,6 @@ to be \( \frac{2 \gamma}{R}\):
 we obtain the same  result
 \[ R_{max} = \sqrt{\frac{\gamma}{gR}}
 \]
-
-## Statics approach
-The bubble is in static equilibrium.  This implies that there is a pressure gradient across the bubble of the form, 
-\[ - \nabla p = g \rho \]
 
 \[
 \rho g y = 4 \sigma ( 1 - \cos\theta)
