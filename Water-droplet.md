@@ -4,6 +4,7 @@
 We can obtain dimensions of length by combining surface tension \( \gamma \), density \( \rho \), and gravitational acceleration \( g\)
 \[ R = \sqrt{\frac{\gamma}{g \rho}}
 \]
+## Statics approach
 If we the maximum internal pressure for the stable bubble  is \( \frac{2 \gamma}{R}\).  This can be seen from the following equations:
 \[p dV + \gamma dA = 0 \]
 
