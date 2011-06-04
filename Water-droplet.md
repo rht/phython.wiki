@@ -28,7 +28,9 @@ and be 0 at the top of the bubble.  The forces acting on the bubble is the radia
 minus the radial pressure force from the outside (net is \(\rho g y ds\) where ds is a line element length), and 
 the surface tension.
 
-\[\gamma (\sin(\theta)- \sin(\theta + d \theta))= \rho g y ds \cos(\theta) = \rho g y R d\theta  \cos(\theta) \]
+\[\gamma (\sin(\theta- d \theta/2)- \sin(\theta + d \theta/2))= \rho g y ds \cos(\theta) = \rho g y R d\theta  \cos(\theta) \]
+
+\[ \rho g y = \sigma/R ]\
 
 .
 ## Variational approach
