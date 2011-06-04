@@ -30,7 +30,7 @@ the surface tension.
 
 \[\gamma (\sin(\theta- d \theta/2)- \sin(\theta + d \theta/2))= \rho g y ds \cos(\theta) = \rho g y R d\theta  \cos(\theta) \]
 
-\[ \rho g y = \sigma/R ]\
+\[ \rho g y = \sigma/R \]
 
 .
 ## Variational approach
