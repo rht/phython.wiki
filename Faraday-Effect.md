@@ -65,7 +65,7 @@ We note the analysis  is exactly the same, with the extra \( \omega_0, \gamma \)
 
 Here is the expression for the polarization:
 
-\[ \epsilon_0 \chi = N \frac{q^2}{m(- \omega^2 - \omega_0^2 \mp \omega \omega_B - i \omega \frac{\gamma}{m})} \]
+\[ \epsilon_0 \chi = N \frac{q^2}{m( \omega^2 - \omega_0^2 \mp \omega \omega_B - i \omega \frac{\gamma}{m})} \]
 
 ##Level 3: Time Dependent Perturbation Theory
 
