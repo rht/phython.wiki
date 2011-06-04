@@ -58,9 +58,9 @@ see [[http://en.wikipedia.org/wiki/Optical_rotation]]
 
 ##Level 2
 
-Suppose we have now a bound electron, by a harmonic potential.  It is not hard to extend the equations of motion:
+Suppose we have now a bound electron, by a harmonic potential, with some damping force.  It is not hard to extend the equations of motion:
 
-\[ m \ddot{x} = q (E + v\times B) - m \omega_0^2 x\]
+\[ m \ddot{x} = q (E + v\times B) - m \omega_0^2 x + \gamma \dot{x} \]
 We note the analysis  is exactly the same, with the extra \( \omega_0\) term popping up.
 
 ##Level 3: Time Dependent Perturbation Theory
