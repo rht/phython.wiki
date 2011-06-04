@@ -6,7 +6,29 @@ We will here try to build an classical E&M calculation of the faraday effect, th
 
 [[http://upload.wikimedia.org/wikipedia/commons/c/cb/Faraday-effect.svg]]
 
-##Level 0
+##Level 0: Sloppy E&M derivation
 
 The medium is modelled as a free electron gas with a net charge density of $n$.   We will use classical electrodynamics.
-We will work in cgs units.
+We will work in SI units.
+
+##Level 1: slightly less sloppy derivation.
+
+The equation of motion for a single electron is once again:
+
+\[ m \ddot{x} = q (E+ v \times B) \]
+
+We know birefringence is caused by different index of refraction for different polarizations, and also rotates the polariation 
+of a plane wave.  We therefore will guess the same effect as birefringence must be responsible.
+Make the ansatz:
+
+\[ E_{+/-} = (a_x \pm i a_y) E_0 \]
+Where
+\[a_x = \hat{x} e^{i(kz-\omega t)}\]
+and 
+\[a_y = \hat{y} e^{i(kz- \omega t)}\]
+
+If we make the assumption \( x = \alpha E \), we can plug into the equations of motion for the free electron.
+Solving for alpha gives:
+
+\[\alpha = \frac{q}{q \omega B \mp m \omega^2} \]
+\[ x= \frac{qE}{ m\omega (\omega \mg \frac{q B_0}{m})} \]
