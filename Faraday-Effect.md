@@ -55,3 +55,10 @@ and which yield the correct faraday rotation:
 
 \[ \frac{d \theta}{dz} = \frac{q^3 B N \mu_0}{m^2 4 c^3 \pi^2} \lambda^2 \]
 see [[http://en.wikipedia.org/wiki/Optical_rotation]]
+
+##Level 2
+
+Suppose we have now a bound electron, by a harmonic potential.  It is not hard to extend the equations of motion:
+
+\[ m \ddot{x} = q (E + v\times B) - m \omega_0^2 x\]
+We note the analysis  is exactly the same, with the extra \( \omega_0\) term popping up.
