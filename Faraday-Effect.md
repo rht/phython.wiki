@@ -62,3 +62,8 @@ Suppose we have now a bound electron, by a harmonic potential.  It is not hard t
 
 \[ m \ddot{x} = q (E + v\times B) - m \omega_0^2 x\]
 We note the analysis  is exactly the same, with the extra \( \omega_0\) term popping up.
+
+##Level 3: Time Dependent Perturbation Theory
+
+Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
+Can we obtain the faraday rotation via time-dependent perturbation theory?
