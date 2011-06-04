@@ -19,16 +19,16 @@ we obtain the same  result
 \[ R_{max} = \sqrt{\frac{\gamma}{gR}}
 \]
 
-\[
-\rho g y = 4 \sigma ( 1 - \cos\theta)
-\]
+## Non-spherical droplet
+In the previous model we assumed the bubble to be spherical.  We will now derive the shape of the bubble.
+By symmetry, the bubble has cylindrical symmetry around the gravitational axis.
 
-or 
+Consider a small infinitely thin volume element on the surface of the bubble.  Set the y coordinate to be vertical, 
+and be 0 at the top of the bubble.  The forces acting on the bubble is the radial pressure force from the inside
+minus the radial pressure force from the outside (net is \(\rho g y ds\) where ds is a line element length), and 
+the surface tension.
 
-\[
-\rho g y = 2 \sigma / R
-\]
-where R  is the radius of curvature of the droplet
+\[ \gamma (\sin(\theta)- \sin(\theta + d \theta))= \rho g y dx \cos(\theta) \]
 .
 ## Variational approach
 
