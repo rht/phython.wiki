@@ -32,6 +32,10 @@ the surface tension.
 
 \[ \rho g y = \sigma/R \]
 
+The fomula for the radius of curvature is:
+
+\[R = \frac{\left(1+ y'^2 \right)^{\frac32}}{|\frac{d^2 y}{dr^2}|}\]
+
 .
 ## Variational approach
 
