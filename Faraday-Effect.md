@@ -73,6 +73,10 @@ The new
 
 -\frac1{  \omega^2 - \omega_0^2 + \omega \omega_B - i \omega \frac{\gamma}{m}}) \]
 
+We can express the angle rotation rate in terms of the **average** index of refraction:
+
+\[ \frac{d \theta}{dz} = n \frac{\omega \omega_B}{\omega^2 - \omega_0^2 - i \omega \frac{\gamma}{m}} \frac{\pi}{\lambda}\]
+
 ##Level 3: Time Dependent Perturbation Theory
 
 Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
