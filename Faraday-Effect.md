@@ -32,3 +32,13 @@ Solving for alpha gives:
 
 \[\alpha = \frac{q}{q \omega B \mp m \omega^2} \]
 \[ x= \frac{qE}{ m\omega (\omega \mp \frac{q B_0}{m})} \]
+
+call \( \omega_B = \frac{qB_0}{m}\)
+The average dipole moment is proportional to the number of charge per volume (N):
+
+\[ Qx = N q x = \kappa E = \chi \epsilon_0\]
+
+where \( \kappa\) is the polarizability, \(\chi\) the susceptibility. The index of refraction is just the square root of \( (1+ \chi) \epsilon_0 \),
+giving:
+
+\[n \pm (\omega) = \sqrt{(1+ \frac{q^2 N}{ m \omega (\omega \mp \omega_B)})}\]  
