@@ -29,6 +29,7 @@ minus the radial pressure force from the outside (net is \(\rho g y ds\) where d
 the surface tension.
 
 \[ \gamma (\sin(\theta)- \sin(\theta + d \theta))= \rho g y dx \cos(\theta) \]
+\[ ds = dy \sqrt{1 + (\frac{dr}{dy})^2}\]
 .
 ## Variational approach
 
