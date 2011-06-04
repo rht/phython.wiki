@@ -36,9 +36,6 @@ The fomula for the radius of curvature is:
 
 \[R = \frac{\left(1+ y'^2 \right)^{\frac32}}{|\frac{d^2 y}{dr^2}|}\]
 
-We can set y' = x.  Then the equation is :
-
-\[x' = \frac{\rho g y}{\sigma} (1+ x^2)^{\frac32}\]
 
 .
 ## Variational approach
