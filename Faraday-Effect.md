@@ -41,7 +41,7 @@ The average dipole moment is proportional to the number of charge per volume (N)
 where \( \kappa\) is the polarizability, \(\chi\) the susceptibility. The index of refraction is just the square root of \( (1+ \chi) \epsilon_0 \),
 giving:
 
-\[n \pm (\omega) = \sqrt{(1+ \frac{q^2 N}{ m \omega (\omega \mp \omega_B))} \epsilon_0)}\]  
+\[n \pm (\omega) = \sqrt{(1+ \frac{q^2 N}{ m \omega (\omega \mp \omega_B)}) \epsilon_0)}\]  
 
 Now, here comes the birefringence part:
 The difference \( \Delta n\) between n+ and n- leads to a rotation of polarization per unit length of :
