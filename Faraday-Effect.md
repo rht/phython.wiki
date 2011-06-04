@@ -70,7 +70,7 @@ Here is the expression for the polarization:
 The new 
 \[ \Delta n = \frac{1}{2 \epsilon_0} \frac{N q^2}{m}
 (\frac{1}{ \omega^2 - \omega_0^2 - \omega \omega_B - i \omega \frac{\gamma}} 
--  \omega^2 - \omega_0^2 + \omega \omega_B - i \omega \frac{\gamma}}) \]
+-  \frac{1}{\omega^2 - \omega_0^2 + \omega \omega_B - i \omega \frac{\gamma}} ) \]
 
 ##Level 3: Time Dependent Perturbation Theory
 
