@@ -31,4 +31,4 @@ If we make the assumption \( x = \alpha E \), we can plug into the equations of 
 Solving for alpha gives:
 
 \[\alpha = \frac{q}{q \omega B \mp m \omega^2} \]
-\[ x= \frac{qE}{ m\omega (\omega \mg \frac{q B_0}{m})} \]
+\[ x= \frac{qE}{ m\omega (\omega \mp \frac{q B_0}{m})} \]
