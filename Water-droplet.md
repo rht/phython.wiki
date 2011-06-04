@@ -36,6 +36,9 @@ The fomula for the radius of curvature is:
 
 \[R = \frac{\left(1+ y'^2 \right)^{\frac32}}{|\frac{d^2 y}{dr^2}|}\]
 
+We obtain the following shape by numerically integrating the droplet:
+
+[[http://www4a.wolframalpha.com/Calculate/MSP/MSP190919fi32e66d5he0gh000052g5i8dfdb5a3b16?MSPStoreType=image/gif&s=30&w=332&h=224]]
 
 .
 ## Variational approach
