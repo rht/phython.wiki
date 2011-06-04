@@ -60,8 +60,12 @@ see [[http://en.wikipedia.org/wiki/Optical_rotation]]
 
 Suppose we have now a bound electron, by a harmonic potential, with some damping force.  It is not hard to extend the equations of motion:
 
-\[ m \ddot{x} = q (E + v\times B) - m \omega_0^2 x + \gamma \dot{x} \]
-We note the analysis  is exactly the same, with the extra \( \omega_0\) term popping up.
+\[ m \ddot{x} = q (E + v\times B) - m \omega_0^2 x - \gamma \dot{x} \]
+We note the analysis  is exactly the same, with the extra \( \omega_0, \gamma \) terms popping up.
+
+Here is the expression for the polarization:
+
+\[ \epsilon_0 \chi = Nq \frac{q}{m(- \omega^2 - \omega_0^2 \mp \omega \omega_B - i \omega \frac{\gamma}{m})} \]
 
 ##Level 3: Time Dependent Perturbation Theory
 
