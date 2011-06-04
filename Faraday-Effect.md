@@ -41,10 +41,17 @@ The average dipole moment is proportional to the number of charge per volume (N)
 where \( \kappa\) is the polarizability, \(\chi\) the susceptibility. The index of refraction is just the square root of \( (1+ \chi) \epsilon_0 \),
 giving:
 
-\[n \pm (\omega) = \sqrt{(1+ \frac{q^2 N}{ m \omega (\omega \mp \omega_B)}) \epsilon_0)}\]  
+\[n \pm (\omega) = \sqrt{(1+ \frac{q^2 N}{ \epsilon_0 m \omega (\omega \mp \omega_B)})}\]  
 
 Now, here comes the birefringence part:
 The difference \( \Delta n\) between n+ and n- leads to a rotation of polarization per unit length of :
 
 \[\frac{d\theta}{dz} = \frac{\Delta n}{ \pi}\]
+
+We can approximate \(\Delta n\) as:
+
+\[ \Delta n = \frac{q^2 N}{m \omega^2  \epsilon_0} \omega_B \]
+and which yield the correct faraday rotation:
+
+\[ \frac{d \theta}{dz} = \frac{q^3 B N \mu_0}{m^2 4 c^3 \pi^2} \lambda^2 \]
 see [[http://en.wikipedia.org/wiki/Optical_rotation]]
