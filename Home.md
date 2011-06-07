@@ -1,21 +1,20 @@
-Welcome to the `shut up and calculate!` wiki!
-#Calculations
+Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature overview of this wiki.
+
+#\(|\)Calculations\(\rangle\)
 
 
 
 * [[Earth rotation]]
 * [[Earth temperature]]
 * [[Water droplet]]
+* [[Why wet spots are dark]]
+* Tearing papers
+* [[Nutating Wedding Ring]]
 * [[Zeer (pot-in-pot refrigerator)]]
 
-## [[Mini Topics]]
-
-#Review
+#\(|\)Review\(\rangle\)
 
 * [[Symmetry breaking]]
-* [[Legendre transform|http://arxiv.org/abs/0806.1147](http://arxiv.org/abs/0806.1147]]
+* [[Legendre transform]]
 
-##Getting Started
 
-* [[About]] please read me
-* [[showcase]] for the feature overview of this wiki
