@@ -1,0 +1,80 @@
+Here is a cool video showing a nutating wedding ring, and starring professor Peter Fisher.
+[[http://www.youtube.com/watch?v=8TIQ0m01LCo]]
+[[http://i.imgur.com/OGxYi.png]]
+
+##Level 0
+
+Let's try to analyze quickly the dynamics of such a wobbly ring (I'm particularly interested in the motion at the end when the ring starts wobbling)
+Question 1: Given the angle of inclination of the ring with the table is \( \theta \), 
+the radius  that the contact point traces out on the table is R, and the ring size is r, 
+what is the rotation rate of the ring?
+
+Rigid body motion can be terribly complicated, but we know that 
+
+\[ \tau_{CM} = \frac{dL_{CM}}{ dt} \]
+is always true.
+
+Hence we will try to compute everything about the center of mass, and see what happens.
+
+Call \( \Omega \hat{z} \) the angular velocity of the point of contact of the ring with the table with respect to the center
+of the circle traced by that table, in the frame of the table.
+Switch into the frame that rotates at \( \Omega \hat{z} \) centered at the center of mass.
+In that frame, the axis of the ring is stationary, and all it does is spin.  In particular, it has to spin at \( \Omega \frac{R}{r} \)
+to not slip.  The spin angular velocity points along one of the principal axis of the ring, in the negative direction.
+We will call \( \hat{s} \), the spin unit vector axis.
+
+By additiona of angular velocity between frames, the total angular velocity of the ring in the rest frame of the table is,
+the sum of the angular velocity from table to the frame rotating at \( \Omega \hat{z}\) and the spin velocity in that frame:
+
+\[ \omega = \Omega \hat{z} - \hat{s} \frac{\Omega R}{r}=
+ \Omega \left( \hat{s'} \sin(\theta) + \hat{s} (\cos(\theta) - \frac{R}{r})\right) \]
+
+where s' is the axis perpendicular to the spin axis.
+
+The moment of inertia tensor of the ring about its principle axis is:
+
+$$
+\left(\begin{matrix}
+I_{s}&0&0 \\\\
+0&I&0 \\\\
+0&0&I \end{matrix} \right)
+$$
+
+
+Where \(I_s\) is the moment about the spin axis, and I are the moment about the perpendicular axis to the spin axis
+
+\[I_s = Mr^2
+\]
+\[ I = \frac{Mr^2}{2}\]
+
+We can now compute the angular momentum vector:
+
+\[ L = I \omega = I_s \Omega (\cos(\theta)- \frac{R}{r}) \hat{s} + I \Omega \sin(\theta) \hat{s'} \]
+
+Chug into euler's equations of motion:
+\[ \frac{d L_{CM}}{dt} =  \sum \tau_{CM} = \frac{\partial L}{\partial t}|_{about principle axis} + \omega_{CM} \times L_{CM}\]
+
+The first terms is 0, while the second gives:
+
+\[(\hat{s} \times \hat{s'}) \left(  I_s(\cos{\theta} - \frac{R}{r})- I \cos \theta \right) \]
+
+
+How about the total torque?
+  If we take torque about the center of mass, there are torques acting:
+- Torque due to normal force, of magnitude mgr\( \cos \theta \)
+- Torque due to friction, acting inward, and allowing the center of mass of the ring to trace out a circle
+or radius \(R- r \cos(\theta)\), hence of magnitude: 
+\[ m \Omega ^2 r (R- r \cos(\theta)) \sin \theta \]
+
+The total torque about center of mass is:
+
+\[(\hat{s} \times \hat{s'}) \left(m \Omega ^2 r(R- r \cos(\theta)) \sin \theta- mgr \cos \theta \right)\]
+
+Equating the two expressions lead us to a nutation rate of:
+
+
+\[ \Omega = \sqrt{\frac{mgr\cos\theta }{ I \cos \theta+ I_s (R/r - \cos \theta) + mr(R - r \cos \theta) }} \]
+
+Using the specific value of the moments of inertia,
+
+\[ \Omega = 2\sqrt{\frac{g \cos \theta}{r(6 \frac{R}{r}- 5 \cos \theta)}} \]
