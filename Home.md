@@ -8,7 +8,7 @@ Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature o
 * [[Earth temperature]]
 * [[Water droplet]]
 * [[Why wet spots are dark]]
-* Tearing papers
+* [[Tearing paper]]
 * [[Nutating Wedding Ring]]
 * [[Zeer (pot-in-pot refrigerator)]]
 
