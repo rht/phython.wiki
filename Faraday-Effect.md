@@ -1,5 +1,6 @@
 Here is a description of the faraday effect as given by wikipedia:
 
+
 "In physics, the Faraday effect or Faraday rotation is a Magneto-optical phenomenon, that is, an interaction between light and a magnetic field in a medium. The Faraday effect causes a rotation of the plane of polarization which is linearly proportional to the component of the magnetic field in the direction of propagation."
 
 We will here try to build an classical E&M calculation of the faraday effect, then continue with a quantum mechanical model.
@@ -10,6 +11,31 @@ We will here try to build an classical E&M calculation of the faraday effect, th
 
 The medium is modelled as a free electron gas with a net charge density of $n$.   We will use classical electrodynamics.
 We will work in SI units.
+
+\[
+e\dot{y}B=m\ddot{x}
+\]
+\[
+m\ddot{y} + m\omega_0^2 y = e E
+\]
+which has the solution
+\[
+y = \frac{eE}{m(\omega_0^2 -\omega^2)}
+\]
+
+and field radiated by a sheet of thickness \(\Delta x\):
+\[
+\delta E_x = - \frac{ne}{2\epsilon_0c} \dot{x} \delta z
+\]
+
+from (1) and (2)
+\[
+\frac{\delta E}{\delta z} = -\frac{ne^2}{2\epsilon_0 c m} B y = - \frac{ne^3E}{2\epsilon_0 cm^2}\frac1{\omega_0^2 -\omega^2}
+\]
+well in free space \(\omega_0 \rightarrow 0\)
+\[
+\frac{d\theta}{dz} = \frac{ne^3}{8\pi^2m^2\epsilon_0c^3}\lambda^2
+\]
 
 ##Level 1: slightly less sloppy derivation.
 
@@ -36,7 +62,7 @@ Solving for alpha gives:
 call \( \omega_B = \frac{qB_0}{m}\)
 The average dipole moment is proportional to the number of charge per volume (N):
 
-\[ Qx = N q x = \kappa E = \chi \epsilon_0\]
+\[ Qx = N q x = \kappa E = \chi \epsilon_0 E\]
 
 where \( \kappa\) is the polarizability, \(\chi\) the susceptibility. The index of refraction is just the square root of \( (1+ \chi) \epsilon_0 \),
 giving:
@@ -77,7 +103,77 @@ We can express the angle rotation rate in terms of the **average** index of refr
 
 \[ \frac{d \theta}{dz} = n \frac{\omega \omega_B}{\omega^2 - \omega_0^2 - i \omega \frac{\gamma}{m}} \frac{\pi}{\lambda}\]
 
-##Level 3: Time Dependent Perturbation Theory
+##Level 3: Arbitrary direction of Magnetic field
+
+We will now consider the classical electrodynamics of a r"cold" plasma with several ionic species fixed in a harmonic
+lattice, in a strong background Magnetic field.
+
+Here are the equations we will use:
+This equation says that the susceptibility for a free ionized is additive across different species (subscript s)
+\[ \epsilon (\omega, k) = 1 + \sum_s \chi_s(\omega, k) \]
+
+
+This equation describes Newton's law for a particular species s.  \(N_s, \Phi_s \) stands for the number density, and stress
+tensor respectively.  The first equality follows from using the definition of the convective derivative, and the second,
+from newton's law
+
+\[N_s m_s \frac{dv_s}{dt} = N_s m_s \left( \frac{\partial v_s}{\partial t} + v_s \cdot \nabla v_s \right) =
+ N_s q_s (E + v \times B) - \nabla \cdot \Phi_s - m_s N_s \omega_0^2 x_s \] 
+
+Finally, we write maxwell's equations, using the relations \( D = \epsilon E\)
+where \(D \) is the displacement vector, and \( \epsilon \) is the polarization tensor.
+
+\[\nabla \times B =  u_0 \frac{\partial D}{\partial t} \]
+\[ \nabla \times E = -\frac{\partial B}{\partial t} \]
+
+The two maxwell equations can be solved in frequency & time fourier basis to yield:
+
+\[ k \times k \times E + \frac{\omega^2}{c^2} D = 0 \]
+We now must solve for the polarization tensor \(\epsilon \)
+
+As always, we solve Newton's laws in frequency space, using left & right circular polarization
+ansatz as before:
+
+\[E_{\pm} = \frac{1}{2} \left(E_x \pm i E_y \right)\]
+\[r_{\pm} = \frac{1}{2} \left(x \pm iy \right) \]
+\[r_z = z \]
+\[E_z = E_z\]
+
+\({\bf Approximations}\)
+
+For a "cold" plasma , the stress tensor vanishes.  This is heuristically true, if we consider the pressure components
+in the limit T goes to 0 for an ideal gas.
+
+With the approximation, and the new basis of circularly polarized waves, we solve Newton's equations:
+
+\[r_{\pm} = \frac{N_s q_s E_{\pm}}{N_s m_s (\omega_0^2 -\omega^2 \pm \frac{q_s \omega B_0}{m_s})}  = 
+\frac{q_s E_{\pm}}{m_s (\omega_0^2- \omega^2 \pm \omega \Omega_B)} \]
+
+which leads to the polarization tensor:
+
+$$ \epsilon=
+\left(\begin{matrix}
+A&-iC&0 \\\\
+iC&A&0 \\\\
+0&0&C \end{matrix} \right)
+$$
+in the x, y, z basis.
+
+We make a few comments:
+
+1.  The polarization matrix is diagonal in the \(\pm \) basis, but isn't diagonal in the x y z basis. 
+2.  The off diagonal components reflect the \(v \times B \) coupling between x and y components.
+3.  The z component is the normal plasma dielectric without a magnetic field.
+4.  The process of substituting variables show above (\(E_{\pm} = \frac12 (E_x \pm i E_y) \)) is extremely
+similar to the process of changing operators \(v \pm = (v_x \pm i v_y )\) when solving for landau
+levels.
+5. we can add another term to the equations of motion, which we can call damping, in the form of 
+\( F_f = -\gamma \dot{x_s} \).  In the case of plasmas or electron gas, we can make the solutions interesting
+by adding a viscosity factor \(F_v = - \eta \nabla^2 v_s \)
+
+##Level 4: Time Dependent Perturbation Theory
 
 Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
 Can we obtain the faraday rotation via time-dependent perturbation theory?
+
+
