@@ -1,3 +1,13 @@
+### Introduction
+
+Suppose you are a plasma fusion scientist.  You are faced with a turbulent flow of electron and ions embedded in a HUGE magnetic field.
+You can't touch the plasma, you can't probe it, and yet, you want to know its density, its electromagnetic properties.  How do you it?
+
+One way you can probe the behavior of the plasma is to shoot light at it.  But what does that tell you about the plasma?  Well, suppose 
+that a photon going through an electron gas embedded in a magnetic field suffers polarization rotations, or deflection,
+based on the composition of the medium.  This is exactly the effect you need.  This effect is coined "Faraday Rotation".
+
+
 Here is a description of the faraday effect as given by wikipedia:
 
 
