@@ -23,6 +23,8 @@ We will here try to build an classical E&M calculation of the faraday effect, th
 1. How is the rate of rotation affected depending on whether your medium is a solid or a free electron gas/plasma?
 2. Does it matter how your magnetic field is oriented?
 3. Is faraday rotation a second, third etc... order effect? (where 0th order denotes the actual field created by the incident radiation)
+4. Do you think quantum effects matter?  As in spontaneous emission and absorption, will that affect the frequency dependence
+of the dispersion relation?  By how much?
 
 ##Level 0: Sloppy E&M derivation
 
