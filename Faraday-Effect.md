@@ -1,6 +1,6 @@
 ### Introduction
 
-Suppose you are a plasma fusion scientist.  You are faced with a turbulent flow of electron and ions embedded in a HUGE magnetic field.
+Suppose you are a plasma scientist.  You are faced with a turbulent flow of electron and ions embedded in a HUGE magnetic field.
 You can't touch the plasma, you can't probe it, and yet, you want to know its density, its electromagnetic properties.  How do you it?
 
 One way you can probe the behavior of the plasma is to shoot light at it.  But what does that tell you about the plasma?  Well, suppose 
