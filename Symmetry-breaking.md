@@ -16,9 +16,6 @@ RG Wilson Sci. Am. 1979 P.158
 Problems in Physics with many scales of length
 
 
- \[\label{Gaussian}
-    {\int_{-\infty}^\infty e^{-a x^2} d x} = \sqrt{\frac{\pi}{a}}
- \]
 
 Mechanical analogy (bead on a vertical spinning loop)
 \[
