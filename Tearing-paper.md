@@ -1,6 +1,6 @@
-
 "The second interesting aspect of curl is chirality. It turns out that all wood fibres have the same right-handed chirality in their helical structure. When the moisture content of wood fibres changes, all fibres twist in the same direction."
 
 references:
 
-* Crackling noise in paper peeling [[http://arxiv.org/abs/cond-mat/0601238]]
+* _Crackling noise in paper peeling_ [[http://arxiv.org/abs/cond-mat/0601238]]
+* _The physics of paper_ [[http://iopscience.iop.org/0034-4885/69/3/R03]]
