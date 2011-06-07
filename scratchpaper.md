@@ -70,6 +70,16 @@ Find a way to calculate/measure foo:
 1. Perturbation theory on statmech
 1. Measure Planck's constant 'geometrically'
 
+semi-done
+
+* [[Faraday Effect]]
+* [[Earth temperature]]
+* [[Why wet spots are dark]]
+* [[Tearing paper]]
+* [[Zeer (pot-in-pot refrigerator)]]
+
+
+
 ## Huh?
 
 
@@ -98,4 +108,3 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 
 [[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
 
-[[Faraday Effect]]
