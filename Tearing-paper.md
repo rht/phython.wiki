@@ -5,4 +5,5 @@
 references:
 
 * _Crackling noise in paper peeling_ [[http://arxiv.org/abs/cond-mat/0601238]]
+According to this paper, we can use the usual earthquake model to describe the system.
 * _The physics of paper_ [[http://iopscience.iop.org/0034-4885/69/3/R03]]
