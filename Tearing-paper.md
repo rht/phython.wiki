@@ -1,7 +1,16 @@
-references:
+Why do we hear a crackling noise during the process of tearing a paper?
+
+There are two possible explanations:
+
+1. There is a friction between the paper fibers
+1. The fibers snap
+
+We've peeked at the papers and found explanation (2) to be a better one. It turns out that we could use the usual earthquake's empirical model to describe the characteristic of paper-tearing (e.g. Omori's law and Gutenberg-Richter law).
+
+
+We can see a zig-zag trail left on the torn paper
 
 ###  Crackling noise in paper peeling (2006) [[http://arxiv.org/abs/cond-mat/0601238]]
-According to this paper, we can use the usual earthquake model to describe the system. i.e. Omori's law and Gutenberg-Richter law.
 
 ### The physics of paper (2006) [[http://iopscience.iop.org/0034-4885/69/3/R03]]
 "The second interesting aspect of curl is chirality. It turns out that all wood fibres have the same right-handed chirality in their helical structure. When the moisture content of wood fibres changes, all fibres twist in the same direction."
