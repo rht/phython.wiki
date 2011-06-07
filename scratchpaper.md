@@ -1,4 +1,13 @@
 ## Jun 3 2011 scratchpaper
+
+semi-done
+
+* [[Faraday Effect]]
+* [[Earth temperature]]
+* [[Why wet spots are dark]]
+* [[Tearing paper]]
+* [[Zeer (pot-in-pot refrigerator)]]
+
 shorter: 
 
 1. water droplet (continued) -> possible detour: relation between surface tension and bulk modulus
@@ -70,13 +79,6 @@ Find a way to calculate/measure foo:
 1. Perturbation theory on statmech
 1. Measure Planck's constant 'geometrically'
 
-semi-done
-
-* [[Faraday Effect]]
-* [[Earth temperature]]
-* [[Why wet spots are dark]]
-* [[Tearing paper]]
-* [[Zeer (pot-in-pot refrigerator)]]
 
 
 
