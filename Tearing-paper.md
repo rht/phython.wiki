@@ -11,7 +11,7 @@ N = 10^{a-bM}
 \]
 Where N is the number of snaps, a and b are constants, and M is the magnitude of the noise.
 
-We can see a zig-zag trail left on the torn paper
+In fact, we can use the same model to describe any phenomena which features a lot of discrete, impulsive steps (e.g. from the nature paper: crackling noise produced by magnets, candy wrapper).
 
 ###  Crackling noise in paper peeling (2006) [[http://arxiv.org/abs/cond-mat/0601238]]
 
