@@ -3,7 +3,7 @@
 Where $D(X)$ denotes the measure on the path.  The connection to classical mechanics is then manifest. Suppose $\bar{h} \rightarrow 0$.  In that limit, if the classical action term $S(X)$ is not stationary along the given path, varying a little bit the path will cause the phase to switch and exactly cancel our initial path contribution. Therefore, the paths that contribute the most are the ones who have stationary actions.  This approximation,(defined as the saddle point method of method of steepest descent) is a common trick used to evaluate integrals of the form:
 
 \[
-\int e^{-f(x)}dx = \int e^{f(x_0)+ \frac{1}{2} f'(x_0)x^2+...} dx
+\int e^{-f(x)}dx = \int e^{-f(x_0)- \frac{1}{2} f'(x_0)x^2-...} dx
 \]
 
 This integral turns out to be a gaussian integral if we keep only the second order term.
