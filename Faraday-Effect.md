@@ -17,6 +17,13 @@ We will here try to build an classical E&M calculation of the faraday effect, th
 
 [[http://upload.wikimedia.org/wikipedia/commons/c/cb/Faraday-effect.svg]]
 
+
+## Some preliminary questions
+
+1. How is the rate of rotation affected depending on whether your medium is a solid or a free electron gas/plasma?
+2. Does it matter how your magnetic field is oriented?
+3. Is faraday rotation a second, third etc... order effect? (where 0th order denotes the actual field created by the incident radiation)
+
 ##Level 0: Sloppy E&M derivation
 
 The medium is modelled as a free electron gas with a net charge density of $n$.   We will use classical electrodynamics.
