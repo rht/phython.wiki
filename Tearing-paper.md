@@ -7,8 +7,9 @@ There are two possible explanations:
 
 We've peeked at the papers and found explanation (2) to be a better one. It turns out that we could use the usual earthquake's empirical model to describe the characteristic of paper-tearing (e.g. Omori's law and Gutenberg-Richter law).
 \[
-N = 10 ^
+N = 10^{a-bM}
 \]
+Where N is the number of snaps, a and b are constants, and M is the magnitude of the noise.
 
 We can see a zig-zag trail left on the torn paper
 
@@ -20,4 +21,4 @@ We can see a zig-zag trail left on the torn paper
 
 ### Crackling noise (2001) [[http://www.nature.com/nature/journal/v410/n6825/full/410242a0.html]]
 
-### [[http://arxiv.org/abs/1002.0821]] Further experimental results.
+### Further experimental results (2010) [[http://arxiv.org/abs/1002.0821]] 
