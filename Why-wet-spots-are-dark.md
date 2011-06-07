@@ -9,4 +9,23 @@ Todo:
 * find camera-based spectrometer
 * random scattering matrix 
 
-Tearing papers
+```python
+import matplotlib.pyplot as plt
+import matplotlib.image as mpimg
+import numpy as np
+
+img = mpimg.imread('stuffstuff.png')
+lum_img = img[:,:,0]
+
+# thermal map
+#imgplot = plt.imshow(lum_img)
+#imgplot.set_cmap('hot')
+
+wetdrycontour = plt.contour(lum_img,6)
+#plt.clabel(wetdrycontour, inline=1, fontsize=10)
+
+plt.colorbar()
+
+input()
+
+```
