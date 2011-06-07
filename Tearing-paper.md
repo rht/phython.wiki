@@ -1,5 +1,7 @@
 "The second interesting aspect of curl is chirality. It turns out that all wood fibres have the same right-handed chirality in their helical structure. When the moisture content of wood fibres changes, all fibres twist in the same direction."
 
+"A typical paper sheet contains, on average, ten fibres in the thickness direction. The fibre length is more than ten times larger than the sheet thickness. "
+
 references:
 
 * _Crackling noise in paper peeling_ [[http://arxiv.org/abs/cond-mat/0601238]]
