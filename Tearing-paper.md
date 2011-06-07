@@ -6,7 +6,9 @@ There are two possible explanations:
 1. The fibers snap
 
 We've peeked at the papers and found explanation (2) to be a better one. It turns out that we could use the usual earthquake's empirical model to describe the characteristic of paper-tearing (e.g. Omori's law and Gutenberg-Richter law).
-
+\[
+N = 10 ^
+\]
 
 We can see a zig-zag trail left on the torn paper
 
@@ -17,3 +19,5 @@ We can see a zig-zag trail left on the torn paper
 "A typical paper sheet contains, on average, ten fibres in the thickness direction. The fibre length is more than ten times larger than the sheet thickness. "
 
 ### Crackling noise (2001) [[http://www.nature.com/nature/journal/v410/n6825/full/410242a0.html]]
+
+### [[http://arxiv.org/abs/1002.0821]] Further experimental results.
