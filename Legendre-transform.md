@@ -20,9 +20,9 @@ $$
 \frac{d}{dt} \frac{\partial L}{\partial \dot{q}} = \frac{\partial L}{\partial q}
 $$
 
-In the spirit of physics though, we will try to understand this simple concept in a different manner, using idempotent analysis and tropical mathematics.
-First some terminology:
+### Mathy version
 
+The connection between legendre and fourier transforms is a fairly general fact, and can be generalized as follows. 
 A ring is a abelian group (a set with a law of composition blahblah blah..) with respect to 2 operations + and *.   A semiring, is a ring which does not have to have additive inverse.  For example, the positive reals form a semiring \(R^+\).
 Suppose we have the following semirings \(R^+\) characterized by the operations $x+y= max(x,y)$ and $x \cdot y = x+y$.  We can create such a ring from the following semiring R, which is endowed with the "usual" arithmetic rules of + and  *  :
 
