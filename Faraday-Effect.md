@@ -53,11 +53,11 @@ and field radiated by a sheet of thickness \(\Delta x\):
 
 from (1) and (2)
 \[
-\frac{\delta E}{\delta z} = -\frac{ne^2}{2\epsilon_0 c m} B y = - \frac{ne^3E}{2\epsilon_0 cm^2}\frac1{\omega_0^2 -\omega^2}
+\frac{\delta E}{\delta z} = -\frac{ne^2}{2\epsilon_0 c m} B y = - \frac{ne^3E B}{2\epsilon_0 cm^2}\frac1{\omega_0^2 -\omega^2}
 \]
 well in free space \(\omega_0 \rightarrow 0\)
 \[
-\frac{d\theta}{dz} = \frac{ne^3}{8\pi^2m^2\epsilon_0c^3}\lambda^2
+\frac{d\theta}{dz} = \frac{ne^3 B}{8\pi^2m^2\epsilon_0c^3}\lambda^2
 \]
 
 ##Level 1: slightly less sloppy derivation.
