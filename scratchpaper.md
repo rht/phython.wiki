@@ -1,12 +1,13 @@
 ## Jun 3 2011 scratchpaper
 
-semi-done
+in progress:
 
 * can you deflect photon by using magnetic field? aka [[Faraday Effect]]
 * [[Earth temperature]]
 * [[Why wet spots are dark]]
-* [[Tearing paper]]  tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown?
-* [[Zeer (pot-in-pot refrigerator)]]
+* [[Tearing paper]]  tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown? Earthquake
+* [[Zeer (pot-in-pot refrigerator)]] ugh
+* [[Dark matter temperature distribution]]
 
 shorter: 
 
