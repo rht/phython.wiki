@@ -17,8 +17,7 @@ T_{dm} = \left( 1 - \frac23 \beta_{dm} \right) \sigma_r^2
 
 ## Python version of the AJP paper
 ```python
-#! Just a title
-#!---------------
+# todo: more documentation
 from numpy import *
 import scipy.special as sp
 import matplotlib.pyplot as P
@@ -40,7 +39,7 @@ def ghalo(r):
 def vc(r):
     return sqrt(r * (gdisk(r) + ghalo(r)))
 
-#$ This is \LaTeX : $c = 2\cdot(a+b)$
+#todo: add latex support to pycco
 radius = range(1,30)
 speed = [vc(i) for i in radius]
 
