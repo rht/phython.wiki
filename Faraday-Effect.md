@@ -178,7 +178,7 @@ $$ \epsilon=
 \left(\begin{matrix}
 A&-iC&0 \\\\
 iC&A&0 \\\\
-0&0&C \end{matrix} \right)
+0&0&F \end{matrix} \right)
 $$
 in the x, y, z basis.
 
@@ -193,6 +193,21 @@ levels.
 5. we can add another term to the equations of motion, which we can call damping, in the form of 
 \( F_f = -\gamma \dot{x_s} \).  In the case of plasmas or electron gas, we can make the solutions interesting
 by adding a viscosity factor \(F_v = - \eta \nabla^2 v_s \)
+
+F is the normal polarization tensor without a magnetic field.  While A and C are:
+
+\[A = 1 + \frac{\chi_+ + \chi_-}{2}\]
+\[C = \frac{\chi_+- \chi_-}{2}\]
+
+We make the following conclusions:
+1. Based on the above calculation, we can plug in the dielectric tensor into the wave equation.
+2.  Since the index of refraction can be defined as \(\frac{c|k|}{\omega}\), we can rewrite the equation in terms of:
+
+\[\hat{n} \times \hat{n} \times E + \epsilon \cdot E = 0 \]
+
+This in turns implies that the dielectric tensor is only a function of $\hat n \cdot B$ and $\omega$, which in turn implies 
+light wave should not deflect, in the eikonal approximation (in geometrical optics, the light ray should deflect only if
+$\nabla n \neq 0$).
 
 ##Level 4: Time Dependent Perturbation Theory
 
