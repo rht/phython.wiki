@@ -33,6 +33,8 @@ of the dispersion relation?  By how much?
 The medium is modelled as a free electron gas with a net charge density of $n$.   We will use classical electrodynamics.
 We will work in SI units.
 
+Let's consider one special case where the B field is parallel to the direction of the light (z axis, with the polarization in the y direction).
+
 \[
 e\dot{y}B=m\ddot{x}
 \]
