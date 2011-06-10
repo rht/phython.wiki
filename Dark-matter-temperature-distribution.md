@@ -10,3 +10,6 @@ Cold dark matter radial temperature distribution
 where \(\sigma_r^2\) is the radial velocity dispersion.
 
 ### and equation (3) from the first reference
+\[
+T_{dm} = \left( 1 - \frac23 \beta_{dm} \right) \sigma_r^2
+\]
