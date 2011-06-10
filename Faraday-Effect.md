@@ -209,6 +209,9 @@ This in turns implies that the dielectric tensor is only a function of $\hat n \
 light wave should not deflect, in the eikonal approximation (in geometrical optics, the light ray should deflect only if
 $\nabla n \neq 0$).
 
+Now, that doesn't mean you can't deflect light in a magnetic field. The field we considered was uniform.  With a 
+non-uniform field, it is easy how to create gradients in the index of refraction.
+
 ##Level 4: Time Dependent Perturbation Theory
 
 Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
