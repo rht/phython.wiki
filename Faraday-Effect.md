@@ -200,9 +200,13 @@ applied to the $\pm$ subspace only:
 
 $$ \chi_{x,y,z} U \chi_{\pm, z} U^-1$$
 
+We therefore obtain the following susceptibility tensor (for x, y only):
 
-
-
+$$ \chi_{x, y} =
+\left(\begin{matrix}
+\frac{\chi_+ + \chi_-}{2}& i \frac{\chi_+- \chi_-}{2} \\\\
+-i \frac{\chi_+ - \chi_-}{2}& \frac{\chi_+ + \chi_-}{2}\end{matrix} \right)
+$$
 
 $$ \epsilon=
 \left(\begin{matrix}
