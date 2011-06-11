@@ -3,6 +3,7 @@ Cold dark matter radial temperature distribution
 1. More straightforward [[http://www.sciencedirect.com/science/article/pii/S0960077909001015]]
 1. Longer, with simulation and experimental data [[http://arxiv.org/pdf/astro-ph/0106151v2]]
 1. Three ways to obtain flat rotation curves: A problem in undergraduate computational physics [[http://ajp.aapt.org/resource/1/ajpias/v78/i7/p708_s1]]
+1. Dark matter review from Review of Particle Physics [[http://pdg.lbl.gov/2010/reviews/rpp2010-rev-dark-matter.pdf]]
 
 ### Hydrostatic equilibrium
 \[
