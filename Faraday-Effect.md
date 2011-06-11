@@ -208,6 +208,10 @@ $$ \chi_{x, y} =
 -i \frac{\chi_+ - \chi_-}{2}& \frac{\chi_+ + \chi_-}{2}\end{matrix} \right)
 $$
 
+From the definition of the polarizability as
+\[\epsilon = 1 + \epsilon_0 \chi \]
+we finally obtain a polarizability tensor that is hermitian.
+
 $$ \epsilon=
 \left(\begin{matrix}
 A&-iC&0 \\\\
