@@ -181,8 +181,8 @@ In this basis ( the +, - and z basis, where + and - represent different directio
 
 $$ \chi =
 \left(\begin{matrix}
-\chi & 0 & 0 \\\\
-0 & \chi & 0 \\\\
+\chi_a & 0 & 0 \\\\
+0 & \chi_b & 0 \\\\
 0 & 0 & F \end{matrix} \right)
 $$
 
