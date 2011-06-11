@@ -14,5 +14,5 @@ Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature o
 
 * [[Symmetry breaking]]
 * [[Legendre transform]]
-*[[Hard sphere diffusion]]
+* [[Hard sphere diffusion]]
 
