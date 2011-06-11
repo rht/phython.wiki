@@ -179,7 +179,7 @@ This value of r can then let us deduce the susceptibility:
 The susceptibility tensor made of the $\chi$ we just calculated is a tensor in frequency space for circular polarized light.
 In this basis ( the +, - and z basis, where + and - represent different directions of polarizations), 
 
-$$ \chi=
+$$
 \left(\begin{matrix}
 \chi_+&0&0 \\\\
 0&\chi_-&0 \\\\
