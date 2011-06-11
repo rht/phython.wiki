@@ -181,7 +181,7 @@ In this basis ( the +, - and z basis, where + and - represent different directio
 
 $$ \chi =
 \left(\begin{matrix}
-0 & 0 & 0 \\\\
+\chi_{+} & 0 & 0 \\\\
 0 & 0 & 0 \\\\
 0 & 0 & F \end{matrix} \right)
 $$
