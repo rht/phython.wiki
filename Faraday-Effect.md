@@ -181,9 +181,10 @@ In this basis ( the +, - and z basis, where + and - represent different directio
 
 $$ \chi =
 \left(\begin{matrix}
-\chi_+&0&0 \\\\
-0&\chi_-&0 \\\\
-0&0&F \end{matrix} \right)$$
+\chi_+ & 0 & 0 \\\\
+0 & \chi_- & 0 \\\\
+0 & 0 & F \end{matrix} \right)
+$$
 
 To obtain the corresponding susceptibility tensor for linearly polarized light, we need to 
 make a change of basis, applied to the + - subspace.  We note that we made the unitary
