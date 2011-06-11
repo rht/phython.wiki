@@ -35,6 +35,7 @@ example: http://exoplanets.org/table/
 
 # Others
 
+* Back of the envelope problems by Edward Purcell [[http://www.kzoo.edu/ajp/Purcell/purcell.html]]
 * [List of "open source" physics books](http://physics.stackexchange.com/questions/6157/list-of-freely-available-physics-books)
 * [http://web.mit.edu/uwip/resources.htm](http://web.mit.edu/uwip/resources.htm)
 * [mcd's messy but useful website](http://puhep1.princeton.edu/~mcdonald/examples/)
