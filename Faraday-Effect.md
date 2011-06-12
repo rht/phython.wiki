@@ -1,4 +1,11 @@
 ### Introduction
+$$ \chi =
+\left(\begin{matrix}
+\chi_{+} & 0 & 0 \\\\
+0 & \chi_{-} & 0 \\\\
+0 & 0 & F \end{matrix} \right)
+$$
+
 
 Suppose you are a plasma scientist.  You are faced with a turbulent flow of electron and ions embedded in a HUGE magnetic field ***.
 You can't touch the plasma, you can't probe it, and yet, you want to know its density, its electromagnetic properties.  How do you it?
