@@ -8,7 +8,7 @@ Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature o
 * [[Water droplet]]
 * [[Nutating Wedding Ring]]
 * [[Faraday Effect]]
-
+* [[Diodes and their properties]]
 
 #\(|\)Review\(\rangle\)
 
