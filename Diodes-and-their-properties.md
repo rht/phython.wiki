@@ -13,6 +13,8 @@ Diodes have several characteristics of interest:
 2. Reverse breakdown voltage.
 3. Recovery time.
 
+Can you estimate those parameters for a silicon diode?
+
 It is well known that diodes made of p-n silicon 
 have a larger voltage drop than germanium diodes (about .6 V> .3V).
 Why is that so?
