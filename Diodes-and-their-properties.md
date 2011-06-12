@@ -1,5 +1,7 @@
 In this discussion, we are referring to p-n junction diodes (solid state), not the vaccuum tube analog.
 
+[[http://static.howstuffworks.com/gif/diode.gif]]
+
 ###Introduction
 
 Diodes are very interesting objects.  Put a p-doped semiconductor, an n-doped semiconductor, stick them
