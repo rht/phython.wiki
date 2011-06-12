@@ -1,9 +1,9 @@
 ### Introduction
 \[ \chi =
 \left(\begin{matrix}
-\chi_{+} \\& 0 \\& 0 \\\\
-0 \\& \chi_{-} \\& 0 \\\\
-0 \\& 0 \\& F \end{matrix} \right)
+\chi_{+} &amp; 0  0 \\\\
+0  \chi_{-}  0 \\\\
+0  0  F \end{matrix} \right)
 \]
 
 
