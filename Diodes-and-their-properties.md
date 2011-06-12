@@ -17,6 +17,12 @@ Diodes have several characteristics of interest:
 
 Can you estimate those parameters for a silicon diode?
 
+See below for the recovery time (the picture illustrates what happens 
+when you observe the current across a diode when you 
+give a time-dependent voltage jump)
+
+[[http://www.maxim-ic.com/images/appnotes/4266/4266Fig06.gif]]
+
 It is well known that diodes made of p-n silicon 
 have a larger voltage drop than germanium diodes (about .6 V> .3V).
 Why is that so?
