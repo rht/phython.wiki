@@ -237,8 +237,8 @@ by adding a viscosity factor \(F_v = - \eta \nabla^2 v_s \)
 
 F is the normal polarization tensor without a magnetic field.  While A and C are:
 
-\[A = 1 + \frac{\chi_+ + \chi_-}{2}\]
-\[C = \frac{\chi_+- \chi_-}{2}\]
+\[A = 1 + \epsilon_0\frac{\chi_+ + \chi_-}{2}\]
+\[C = \epsilon_0 \frac{\chi_+- \chi_-}{2}\]
 
 We make the following conclusions:
 
