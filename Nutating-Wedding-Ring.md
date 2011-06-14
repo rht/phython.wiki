@@ -78,3 +78,9 @@ Equating the two expressions lead us to a nutation rate of:
 Using the specific value of the moments of inertia,
 
 \[ \Omega = 2\sqrt{\frac{g \cos \theta}{r(6 \frac{R}{r}- 5 \cos \theta)}} \]
+
+### Some more questions to explore
+
+1.  Is there a critical angular velocity of rotation at which the motion is stable with respect to perturbations
+2.  How do you model the dissipative effect? (maybe, there is a surface of contact between the ring and the table that is 
+not just a point)

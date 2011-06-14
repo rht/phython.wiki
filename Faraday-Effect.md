@@ -178,9 +178,50 @@ in the limit T goes to 0 for an ideal gas.
 With the approximation, and the new basis of circularly polarized waves, we solve Newton's equations:
 
 \[r_{\pm} = \frac{N_s q_s E_{\pm}}{N_s m_s (\omega_0^2 -\omega^2 \pm \frac{q_s \omega B_0}{m_s})}  = 
-\frac{q_s E_{\pm}}{m_s (\omega_0^2- \omega^2 \pm \omega \Omega_B)} \]
+\frac{q_s E_{\pm}}{m_s (\omega_0^2- \omega^2 \pm \omega \omega_B)} \]
 
-which leads to the polarization tensor:
+This value of r can then let us deduce the susceptibility:
+
+\[\chi_{\pm} = \frac{N_s q_s^2}{\epsilon_0 m_s (\omega_0^2 - \omega^2 \pm \omega \omega_B)}\]
+
+The susceptibility tensor made of the $\chi$ we just calculated is a tensor in frequency space for circular polarized light.
+In this basis ( the +, - and z basis, where + and - represent different directions of polarizations), 
+\[
+ \chi =
+\left(\begin{matrix}
+\chi_{+}  0  0 \\\\
+0  \chi_{-}  0 \\\\
+0  0  F \end{matrix} \right)
+\]
+
+To obtain the corresponding susceptibility tensor for linearly polarized light, we need to 
+make a change of basis, applied to the + - subspace.  We note that we made the unitary
+transformation:
+
+$$ U=
+\left(\begin{matrix}
+1& i \\\\
+1& -i  \end{matrix} \right)
+$$
+
+to change our basis from linear to circular polarized light.
+
+Hence we will rotate the susceptibility tensor with the following unitary transformation,
+applied to the $\pm$ subspace only:
+
+$$ \chi_{x,y,z} U \chi_{\pm, z} U^-1$$
+
+We therefore obtain the following susceptibility tensor (for x, y only):
+
+$$ \chi_{x, y} =
+\left(\begin{matrix}
+\frac{\chi_+ + \chi_-}{2}& i \frac{\chi_+- \chi_-}{2} \\\\
+-i \frac{\chi_+ - \chi_-}{2}& \frac{\chi_+ + \chi_-}{2}\end{matrix} \right)
+$$
+
+From the definition of the polarizability as
+\[\epsilon = 1 + \epsilon_0 \chi \]
+we finally obtain a polarizability tensor that is hermitian.
 
 $$ \epsilon=
 \left(\begin{matrix}
@@ -204,10 +245,11 @@ by adding a viscosity factor \(F_v = - \eta \nabla^2 v_s \)
 
 F is the normal polarization tensor without a magnetic field.  While A and C are:
 
-\[A = 1 + \frac{\chi_+ + \chi_-}{2}\]
-\[C = \frac{\chi_+- \chi_-}{2}\]
+\[A = 1 + \epsilon_0\frac{\chi_+ + \chi_-}{2}\]
+\[C = \epsilon_0 \frac{\chi_+- \chi_-}{2}\]
 
 We make the following conclusions:
+
 1. Based on the above calculation, we can plug in the dielectric tensor into the wave equation.
 2.  Since the index of refraction can be defined as \(\frac{c|k|}{\omega}\), we can rewrite the equation in terms of:
 
