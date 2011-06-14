@@ -16,6 +16,8 @@ where \(\sigma_r^2\) is the radial velocity dispersion.
 T_{dm} = \left( 1 - \frac23 \beta_{dm} \right) \sigma_r^2
 \]
 
+Those two constraints and together with dark matter density distribution will enable us to plot the radial distribution of the dark matter temperature
+
 ## Python version of the AJP paper
 ```python
 # todo: more documentation
