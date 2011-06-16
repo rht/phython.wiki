@@ -3,4 +3,5 @@ quantum mechanical derivation of the faraday effect.
 
 ### Zeeman Splitting without \(\mu \cdot B\) term.
 
-Basically, our idea is 
+Basically, our idea is to find a nice gauge to work with to get an explicit Zeeman Splitting term
+inside our Hamiltonian.
