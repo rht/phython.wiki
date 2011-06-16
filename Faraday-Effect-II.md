@@ -30,3 +30,7 @@ If you put an electron in a harmonic potential, your Hamiltonian looks like:
 We argue that under a weak pertubative field, only the ground state and the first excited states matter.
 The first excited state is triply degenerate for a spherical oscillator.  If we label the states by 
 the total and z angular momentum \(\mid l, m \rangle\)
+
+Then there are 2 kinds of transitions of importance, by the selection rules \( \Delta l = \pm 1\) and \(\Delta m = \pm 1, 0\)
+
+\[\mid 0 0\rangle \rightarrow \mid 1 1 \rangle\]
