@@ -24,4 +24,4 @@ If we ignore the 3rd term which is \(O((e/c)^2)\), we have an explicit \( \mu \c
 
 If you put an electron in a harmonic potential, your Hamiltonian looks like:
 
-\[H = \frac{p^2}{2m} + \frac12 m \omega_0^2 x^2 + \frac{e}{2mc} B \cdot L\]
+\[H = \frac{p^2}{2m} + \frac12 m \omega_0^2 r^2 + \frac{e}{2mc} B \cdot L\]
