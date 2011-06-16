@@ -265,4 +265,8 @@ Uhm.... It seems the phenomena is not simple as we thought.
 Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
 Can we obtain the faraday rotation via time-dependent perturbation theory?
 
+##References
+
+### The Tiggelen saga
+[[http://pre.aps.org/abstract/PRE/v74/i6/e066610]]
 
