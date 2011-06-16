@@ -9,7 +9,7 @@ where \[A = \frac12 B \times r \]
 
 In that gauge,  the Hamiltonian for a charge is:
 
-\[H = \frac{1}{2m}(p - eA/c)^2 = \frac{p^2}{2m} - \frac{e}{4mc} \left(-(p \times r) \cdot B + B \cdot (r \times p) + \frac{e^2}{8mc^2}(B \times r)^2 \right)\]
+\[H = \frac{1}{2m}(p - eA/c)^2 = \frac{p^2}{2m} - \frac{e}{4mc} \left(-(p \times r) \cdot B + B \cdot (r \times p) \right)+ \frac{e^2}{8mc^2}(B \times r)^2 \]
 
 Noting that 
 \[B \cdot (p \times r) = B_i \epsilon_{ijk} p_j r_k = \epsilon_{ijk} B_i ([p_j, r_k] + r_k p_j)\]
