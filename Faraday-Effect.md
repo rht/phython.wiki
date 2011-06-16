@@ -263,5 +263,10 @@ Uhm.... It seems the phenomena is not simple as we thought.
 ##References
 
 ### The Tiggelen saga
-[[http://pre.aps.org/abstract/PRE/v74/i6/e066610]]
+* tiggelen 2 [[http://prl.aps.org/pdf/PRL/v78/i5/p847_1]]
+* 't hooft 2 [[http://prl.aps.org/pdf/PRL/v80/i5/p1114_1]]
+* tiggelen 3 [[http://prl.aps.org/pdf/PRL/v80/i5/p1115_1]]
+* Yimin [[http://prl.aps.org/pdf/PRL/v90/i9/e099401]]
+* tiggelen 4 [[http://prl.aps.org/pdf/PRL/v90/i9/e099402]]
+* theoretical justification [[http://pre.aps.org/abstract/PRE/v74/i6/e066610]]
 
