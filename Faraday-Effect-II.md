@@ -31,6 +31,12 @@ We argue that under a weak pertubative field, only the ground state and the firs
 The first excited state is triply degenerate for a spherical oscillator.  If we label the states by 
 the total and z angular momentum \(\mid l, m \rangle\)
 
-Then there are 2 kinds of transitions of importance, by the selection rules \( \Delta l = \pm 1\) and \(\Delta m = \pm 1, 0\)
+Then there are 2 kinds of transitions of importance, by the selection rules
+for spherically symmetric potential \( \Delta l = \pm 1\) and \(\Delta m = \pm 1, 0\)
 
-\[\mid 0 0\rangle \rightarrow \mid 1 1 \rangle\]
+\[\mid 0 0\rangle \rightarrow \mid 1 1 \rangle; \omega_+ = \omega_0+ \Delta\]
+\[\mid 0 0 \rangle \rightarrow \mid 1 -1 \rangle ; \omega_0 \] 
+\[\mid 0 0 \rangle \rightarrow \mid 1 0 \rangle; \omega_- = \omega_0 - \Delta \]
+
+Because of Zeeman splitting, they do not have the same energies of transition,
+which leads to the differing frequency of transition \(\omega_{\pm}\)
