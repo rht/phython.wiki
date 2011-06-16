@@ -1,7 +1,7 @@
 ### Introduction
 
 Suppose you are a plasma scientist.  You are faced with a turbulent flow of electron and ions embedded in a HUGE magnetic field ***.
-You can't touch the plasma, you can't probe it, and yet, you want to know its density, its electromagnetic properties.  How do you it?
+You can't touch the plasma, you can't probe it ((citation needed)), and yet, you want to know its density, its electromagnetic properties.  How do you it?
 
 **The huge magnetic field is created by the flow of the plasma itself.  You can't have a static plasma that is confined by itself by static fields.
 
