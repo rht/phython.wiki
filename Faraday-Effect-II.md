@@ -18,3 +18,4 @@ We can simplify our Hamiltonian
 
 \[H = \frac{p^2}{2m} + \frac{e}{2mc} B \cdot L + \frac{e^2}{8 mc^2}(B \times r)^2\]
 
+If we ignore the 3rd term which is \(O((e/c)^2)\), we have an explicit \( \mu \cdot B\)
