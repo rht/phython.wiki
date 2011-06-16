@@ -260,11 +260,6 @@ non-uniform field, it is easy how to create gradients in the index of refraction
 
 Uhm.... It seems the phenomena is not simple as we thought.
 
-##Level 4: Time Dependent Perturbation Theory
-
-Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
-Can we obtain the faraday rotation via time-dependent perturbation theory?
-
 ##References
 
 ### The Tiggelen saga
