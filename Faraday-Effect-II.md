@@ -25,3 +25,8 @@ If we ignore the 3rd term which is \(O((e/c)^2)\), we have an explicit \( \mu \c
 If you put an electron in a harmonic potential, your Hamiltonian looks like:
 
 \[H = \frac{p^2}{2m} + \frac12 m \omega_0^2 r^2 + \frac{e}{2mc} B \cdot L\]
+
+### Incorrect Derivation
+We argue that under a weak pertubative field, only the ground state and the first excited states matter.
+The first excited state is triply degenerate for a spherical oscillator.  If we label the states by 
+the total and z angular momentum \(\mid l, m \rangle\)
