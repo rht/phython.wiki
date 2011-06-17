@@ -263,6 +263,10 @@ Uhm.... It seems the phenomena is not simple as we thought.
 ##References
 
 ### The Tiggelen saga
+This is the various arguments and counterarguments about how you can or cannot deflect light
+with a uniforma magnetic field. 
+
+
 * tiggelen 2 [[http://prl.aps.org/pdf/PRL/v78/i5/p847_1]]
 * 't hooft 2 [[http://prl.aps.org/pdf/PRL/v80/i5/p1114_1]]
 * tiggelen 3 [[http://prl.aps.org/pdf/PRL/v80/i5/p1115_1]]
