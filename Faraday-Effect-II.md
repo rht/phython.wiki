@@ -39,4 +39,10 @@ for spherically symmetric potential \( \Delta l = \pm 1\) and \(\Delta m = \pm 1
 \[\mid 0 0 \rangle \rightarrow \mid 1 0 \rangle; \omega_- = \omega_0 - \Delta \]
 
 Because of Zeeman splitting, they do not have the same energies of transition,
-which leads to the differing frequency of transition \(\omega_{\pm}\)
+which leads to the differing frequency of transition \(\omega_{\pm}\).
+
+Now under a harmonic time-dependent potential of the form: 
+\[V = V_0 \cos(\omega t) \]
+
+1st order perturbation theory gives us the appreciable probability of transition from the ground state 
+(l = 0 , m = 0) only to the first excited states:
