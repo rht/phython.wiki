@@ -8,6 +8,7 @@ Can you deflect light with a uniform magnetic field?
 * [[Faraday Effect II]]
 * Transverse Faraday effect, anyone? aka "optical Hall effect"
 
+stuff:
 
 * [[Earth rotation]]
 * [[Water droplet]]
