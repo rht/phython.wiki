@@ -2,7 +2,7 @@ Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature o
 
 #\(|\)Calculations\(\rangle\)
 
-Can you deflect light with a uniform magnetic field?
+_Can you deflect light with a uniform magnetic field?_  Angular momentum couples the motion of three independent axis together.
 
 * [[Faraday Effect]]
 * [[Faraday Effect II]]
