@@ -10,6 +10,7 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 
 stuff:
 
+* Using magnetic field to create a refrigerator
 * [[Earth rotation]]
 * [[Water droplet]]
 * [[Nutating Wedding Ring]]
