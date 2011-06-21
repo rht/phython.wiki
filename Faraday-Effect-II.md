@@ -78,6 +78,9 @@ We identify the time dependent perturbation as:
 
 Suppose the initial state was the ground state.
 
-Under a harmonic perturbation, the coefficient of the n'th state:
+The coefficient of the n'th state:
 
 \[c_n = \frac{1}{i \hbar} \int_0^t \sum_i V_{ni} e^{i \omega_{ni}t'} dt' \]
+
+For our case, we only have to worry about transitions from ground to l =1  states:
+\[ c_n = \frac{1}{i \hbar} \in V_{n0} e^{i \omega_{n0} t'} dt' \]
