@@ -38,11 +38,17 @@ for spherically symmetric potential \( \Delta l = \pm 1\) and \(\Delta m = \pm 1
 \[\mid 0 0 \rangle \rightarrow \mid 1 -1 \rangle ; \omega_0 \] 
 \[\mid 0 0 \rangle \rightarrow \mid 1 0 \rangle; \omega_- = \omega_0 - \Delta \]
 
-Because of Zeeman splitting, they do not have the same energies of transition,
-which leads to the differing frequency of transition \(\omega_{\pm}\).
+We note the second transition, where \(\Delta m = 0\) is impossible:  since the 
+polar axis of photon is along the z direction, either a +1 or a -1 transition in m must occur.
 
-Now under a harmonic time-dependent potential of the form: 
-\[V = V_0 \cos(\omega t) \]
+Because of Zeeman splitting, the two other transitions do not have the same energies of transition,
+which leads to the differing frequency of transition \(\omega_{\pm}\).
+The amount of splitting of energy is determined from strong field zeeman splitting
+of orbital angular momentum:
+\[\omega_{\pm} = \omega_0  \pm \frac{eB}{2m} \]
+which leads to an erroneous
+
+\[ \Delta n = \frac{\rho e^3 B_0}{n m_o \epsilon_0 (\omega_0^2 -omega^2)^2} \]
 
 1st order perturbation theory gives us the appreciable probability of transition from the ground state 
 (l = 0 , m = 0) only to the first excited states:
