@@ -69,3 +69,7 @@ To first order in the perturbation:
 + \frac{e}{2m} \{p, A_E\} + \frac{e^2}{4m^2} {A_E, A_B}\]
 We recognize the first 3 terms as present in the normal field without perturbation,
 and identify the perturbation as the last two terms.
+
+We identify the time dependent perturbation as:
+
+\[\frac{e}{2m} (2 A_E \cdot p - i \hbar \nabla A_E) + \frac{e^2}{2m^2} A_E \cdot A_B\]
