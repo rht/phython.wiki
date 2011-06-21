@@ -72,5 +72,5 @@ and identify the perturbation as the last two terms.
 
 We identify the time dependent perturbation as:
 
-\[\frac{e}{2m} (2 A_E \cdot p - i \hbar \nabla A_E) + \frac{e^2}{2m^2} A_E \cdot A_B\]
+\[V'(t) = \frac{e}{2m} (2 A_E \cdot p - i \hbar \nabla A_E) + \frac{e^2}{2m^2} A_E \cdot A_B\]
 
