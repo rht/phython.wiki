@@ -50,7 +50,13 @@ which leads to an erroneous
 
 \[ \Delta n = \frac{\rho e^3 B_0}{n m_o \epsilon_0 (\omega_0^2 -\omega^2)^2} \]
 
-### Correct derivation
+### Correct derivation (Heisenberg Picture)
+
+In the heisenberg picture, the derivation is trivial:
+the QM equations of motion for the operators x and p
+are similar to their classical counterpart.
+
+### Correct derivation (Schrodinger Picture)
 
 We write the hamiltonian as a sum of both the perturbating field (\(A_E = A_o e^{i(kz-\omega t)}\))
 and a background uniform magnetic field \(A_B = \frac{B_0}{2} \left(x \hat{y} - y \hat{x} \right)\)
