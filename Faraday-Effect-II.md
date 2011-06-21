@@ -48,17 +48,6 @@ of orbital angular momentum:
 \[\omega_{\pm} = \omega_0  \pm \frac{eB}{2m} \]
 which leads to an erroneous
 
-\[ \Delta n = \frac{\rho e^3 B_0}{n m_o \epsilon_0 (\omega_0^2 -omega^2)^2} \]
-
-1st order perturbation theory gives us the appreciable probability of transition from the ground state 
-(l = 0 , m = 0) only to the first excited states:
+\[ \Delta n = \frac{\rho e^3 B_0}{n m_o \epsilon_0 (\omega_0^2 -\omega^2)^2} \]
 
 
-We claim (NOTE: this is where it goes awry) that + photons only drive transitions of \(\Delta m = +1\),
-and the - photons only drive transitions of \(\Delta m = -1\)
-
-This implies that a circularly polarized light "sees" harmonic oscillators with a differing
-spring constant , i. e., the index of refraction are computed with \(\omega_{\pm} \rightarrow n_{\pm}\)
-
-This leads to 
-\[n_{\pm} = \sqrt{1+ } \] 
