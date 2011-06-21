@@ -68,7 +68,7 @@ The vector potential satisfies the coulomb gauge.  Furthermore, we can arbitrari
 To first order in the perturbation:
 
 \[H = \frac{p^2}{2m} + \frac{e}{2m} + \frac{e^2}{4m^2} A_B^2
-+ \frac{e}{2m} \{p, A_E\} + \frac{e^2}{4m^2} {A_E, A_B}\]
++ \frac{e}{2m} \{p, A_E\} + \frac{e^2}{4m^2} {A_E, A_B} - \frac12 m \omega_0^2 r^2\]
 We recognize the first 3 terms as present in the normal field without perturbation,
 and identify the perturbation as the last two terms.
 
@@ -76,3 +76,8 @@ We identify the time dependent perturbation as:
 
 \[V'(t) = \frac{e}{2m} (2 A_E \cdot p - i \hbar \nabla A_E) + \frac{e^2}{2m^2} A_E \cdot A_B\]
 
+Suppose the initial state was the ground state.
+
+Under a harmonic perturbation, the coefficient of the n'th state:
+
+\[c_n = \frac{1}{i \hbar} \int_0^t \sum_i V_{ni} e^{i \omega_{ni}t'} dt' \]
