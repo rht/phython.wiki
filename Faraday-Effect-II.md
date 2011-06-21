@@ -68,7 +68,7 @@ The vector potential satisfies the coulomb gauge.  Furthermore, we can arbitrari
 To first order in the perturbation:
 
 \[H = \frac{p^2}{2m} + \frac{e}{2m} + \frac{e^2}{4m^2} A_B^2
-+ \frac{e}{2m} \{p, A_E\} + \frac{e^2}{4m^2} {A_E, A_B} - \frac12 m \omega_0^2 r^2\]
++ \frac{e}{2m} \{p, A_E\} + \frac{e^2}{4m^2} \{A_E, A_B\} - \frac12 m \omega_0^2 r^2\]
 We recognize the first 3 terms as present in the normal field without perturbation,
 and identify the perturbation as the last two terms.
 
