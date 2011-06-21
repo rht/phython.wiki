@@ -60,6 +60,8 @@ are similar to their classical counterpart.
 
 We write the hamiltonian as a sum of both the perturbating field (\(A_E = A_o e^{i(kz-\omega t)}\))
 and a background uniform magnetic field \(A_B = \frac{B_0}{2} \left(x \hat{y} - y \hat{x} \right)\)
+The vector potential satisfies the coulomb gauge.  Furthermore, we can arbitrarily choose
+\(\phi = 0\) thanks to gauge freedom.
 
 \[H = \frac{(p- eA)^2}{2m} = \frac{p^2}{2m} + \frac{e}{2m} \{ p , (A_E+ A_B)\} + \frac{e^2}{4m^2} (A_E^2 + A_B^2 + \{A_E, A_B\}) \]
 
