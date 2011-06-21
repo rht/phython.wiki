@@ -95,3 +95,5 @@ Note that
 \[p - eA = \frac{1}{i\hbar} [x,H_0 + V'] =  \frac{1}{i \hbar} [x, H_0] \]
 which allows us to write
 \[V' = \frac{e}{m} i \hbar [x, H_0]+ \frac{e^2}{2m^2} A_E \cdot A_B\]
+
+where \(H_0\) is the unperturbed hamiltonian.
