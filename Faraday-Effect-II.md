@@ -86,3 +86,12 @@ The coefficient of the n'th state:
 
 For our case, we only have to worry about transitions from ground to l =1  states:
 \[ c_n = \frac{1}{i \hbar} \int V_{n0} e^{i \omega_{n0} t'} dt' \]
+
+We need to evaluate:
+
+\[\langle n \mid V' 0 \rangle \]
+
+Note that 
+\[p - eA = \frac{1}{i\hbar} [x,H_0 + V'] =  \frac{1}{i \hbar} [x, H_0] \]
+which allows us to write
+\[V' = \frac{e}{m} i \hbar [x, H_0]+ \frac{e^2}{2m^2} A_E \cdot A_B\]
