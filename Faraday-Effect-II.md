@@ -58,7 +58,7 @@ are similar to their classical counterpart.
 
 ### Correct derivation (Schrodinger Picture)
 
-We write the hamiltonian as a sum of both the perturbating field (\(A_E = A_o e^{i(kz-\omega t)}\))
+We write the hamiltonian as a sum of both the perturbating field (\(A_E = (\hat{x} \pm i \hat{y}) e^{i(kz-\omega t)}\))
 and a background uniform magnetic field \(A_B = \frac{B_0}{2} \left(x \hat{y} - y \hat{x} \right)\)
 The vector potential satisfies the coulomb gauge.  Furthermore, we can arbitrarily choose
 \(\phi = 0\) thanks to gauge freedom.
