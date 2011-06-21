@@ -50,4 +50,4 @@ which leads to an erroneous
 
 \[ \Delta n = \frac{\rho e^3 B_0}{n m_o \epsilon_0 (\omega_0^2 -\omega^2)^2} \]
 
-
+### Correct derivation
