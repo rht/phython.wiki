@@ -84,3 +84,23 @@ Using the specific value of the moments of inertia,
 1.  Is there a critical angular velocity of rotation at which the motion is stable with respect to perturbations
 2.  How do you model the dissipative effect? (maybe, there is a surface of contact between the ring and the table that is 
 not just a point)
+
+### Critical Angular Velocity.
+
+Initially the ring spins REALLY fast and its spin axis is approximately vertical, and its center of mass stationary.
+Let us suppose as it slows down, the center of mass moves along a vertical axis, i. e., the center of mass does not move sideways.
+
+Let us analyze the transition between vertical spinning, and wobbling. When the ring starts to wobble, to a good
+approximation, the center of mass moves only vertically.  Let the tilt angle be \(\theta \) at the beginning of 
+wobbling.  We note the point of contact with the ground traces a small
+circle of radius \(R \sin \theta \).  The angular rate at which that circle is traced is called \( \Omega \)
+The angular velocity of the ring about its instantaneous center of rotation (the point of contact) can be calculated as follows:
+
+1. Go to the frame that rotates about the z axis at \(\Omega \hat{z}\)
+In that frame, the ring only spins about its center, at a rate \(-\Omega \sin \theta \hat{s}\) which
+we remind the read that \(\hat{s}\) is the unit vector pointing about the spin axis of the ring.
+
+2. The total angular velocity about the lab frame is the sum of those two velocities:
+\[ \omega = \Omega \hat{z} - \Omega \sin \theta \hat{s} = \Omega \cos \theta \hat{s'}
+\]
+where \(\hat{s'}\) is the unit vector that joins the point of contact with the ground and the center of the ring.
