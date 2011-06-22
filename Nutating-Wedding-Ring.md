@@ -118,3 +118,7 @@ Assuming steady state rotation (\(\dot{\Omega} = 0 \))
 \[\rightarrow  \frac{dL}{dt} = I_s \Omega \cos \theta  \Omega \sin \theta (\hat{s} \times \hat{s'})  = mg r \sin \theta \]
 
 where \(I_s = \frac12 m r^2 \)
+
+There's two solutions in general, but they match,
+when 
+\[ \Omega = \Omega_{c} = \sqrt{\frac{2g}{r}}\]
