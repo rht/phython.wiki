@@ -123,3 +123,9 @@ There's two solutions in general, but they match,
 when 
 \[ \Omega = \Omega_{c} = \sqrt{\frac{2g}{r}}\]
 Note that dimensional analysis would have gotten us off by a factor of \(\sqrt{2}\)
+
+### Less sketchy derivation
+
+We note we can make the construction less questionable by using effective potentials:
+i.e. move to the rotating frame and add centrifugal potentials, and 
+calculate \(\frac{d^2 V_e}{d\theta^2}|_{\theta = 0}\) to assess the stability
