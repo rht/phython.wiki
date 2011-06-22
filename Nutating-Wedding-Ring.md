@@ -109,7 +109,7 @@ where \(\hat{s'}\) is the unit vector that joins the point of contact with the g
 
 Write a torque equation for small perturbations around the instantaneous center of rotation (ICR) is:
 
-\[\frac{dL}{dt} = \Tau \]
+\[\frac{dL}{dt} = \tau \]
 
 \[L = I \omega = I_s \Omega \cos \theta \hat{s}\]
 
