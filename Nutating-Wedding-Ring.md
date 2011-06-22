@@ -115,4 +115,6 @@ Write a torque equation for small perturbations around the instantaneous center 
 
 Assuming steady state rotation (\(\dot{\Omega} = 0 \))
 
-\[\rightarrow  \frac{dL}{dt} = I_s \Omega \cos \theta  \Omega \sin \theta (\hat{s} \times \hat{s'}) \]
+\[\rightarrow  \frac{dL}{dt} = I_s \Omega \cos \theta  \Omega \sin \theta (\hat{s} \times \hat{s'})  = mg r \sin \theta \]
+
+where \(I_s = \frac12 m r^2 \)
