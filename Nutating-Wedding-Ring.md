@@ -104,3 +104,15 @@ we remind the read that \(\hat{s}\) is the unit vector pointing about the spin a
 \[ \omega = \Omega \hat{z} - \Omega \sin \theta \hat{s} = \Omega \cos \theta \hat{s'}
 \]
 where \(\hat{s'}\) is the unit vector that joins the point of contact with the ground and the center of the ring.
+
+### Sketchy derivation
+
+Write a torque equation for small perturbations around the instantaneous center of rotation (ICR) is:
+
+\[\frac{dL}{dt} = \Tau \]
+
+\[L = I \omega = I_s \Omega \cos \theta \hat{s}\]
+
+Assuming steady state rotation (\(\dot{\Omega} = 0 \))
+
+\[\rightarrow  \frac{dL}{dt} = I_s \Omega \cos \theta  \Omega \sin \theta (\hat{s} \times \hat{s'}) \]
