@@ -122,3 +122,4 @@ where \(I_s = \frac12 m r^2 \)
 There's two solutions in general, but they match,
 when 
 \[ \Omega = \Omega_{c} = \sqrt{\frac{2g}{r}}\]
+Note that dimensional analysis would have gotten us off by a factor of \(\sqrt{2}\)
