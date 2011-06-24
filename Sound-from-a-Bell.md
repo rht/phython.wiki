@@ -37,6 +37,6 @@ d. The pressure difference between inside and outside is obtained by cutting the
 obtaining:
 
 \[\sigma_{\theta \theta} = \frac{\Delta p R}{2t}\]
-\[\sigma_{rr} = O(\Delta p)  \approx 0\] for \[\frac{R}{t} \geq \geq 1\]
+\[\sigma_{rr} = O(\Delta p)  \approx 0\] for \[\frac{R}{t} \gt \gt 1\]
 \[\sigma_{\tau} = 0\]
 where \[\sigma_{\tau}\] represents shear stress.
