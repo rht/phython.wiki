@@ -24,6 +24,8 @@ stress that is spherically symmetric.
 5. The pressure variation effect of the gas is negligible relative
 to the stress of the bell.
 
+6. Density \( \rho \)
+
 Those assumptions lead to the following consequences:
 
 a. Because the shell is thin, we approximate the stress as being uniform across the section of
