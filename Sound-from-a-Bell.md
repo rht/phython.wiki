@@ -21,6 +21,9 @@ where \(\epsilon, \sigma\) are the strain and stress tensor respectively
 4. The lowest frequency mode is the radial tensile & compressive 
 stress that is spherically symmetric.
 
+5. The pressure variation effect of the gas is negligible relative
+to the stress of the bell.
+
 Those assumptions lead to the following consequences:
 
 a. Because the shell is thin, we approximate the stress as being uniform across the section of
