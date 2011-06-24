@@ -30,3 +30,5 @@ a. Because the shell is thin, we approximate the stress as being uniform across 
 of the shell.
 
 b. We can describe the stress state of the shell by specifying the coordinate R(t), the average radius.
+
+c. We do not have to consider the reaction dynamical pressure force on the bell.
