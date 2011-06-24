@@ -4,7 +4,7 @@ By that I mean, suppose you have a bell, made of approximately linear elastic ma
 What is the pitch you hear?  Of course, there are higher modes that are excited, and hopefully,
 we'll progress far enough to even estimate the spectrum distribution...
 
-### Level 0
+### Level 1
 
 Model the bell as a _Thin_  isotrophic elastic shell, with the following parameters/information:
 
