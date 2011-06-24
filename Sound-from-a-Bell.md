@@ -31,7 +31,7 @@ Common sense tells us that higher E, t means larger frequency, larger
 
 A possible dimensionally correct answer is:
 
-\[f \approx \frac{Et}{\rho R^3}\]
+\[f \approx \sqrt{\frac{Et}{\rho R^3}}\]
 
 ### Level 1
 
