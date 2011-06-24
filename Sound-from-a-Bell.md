@@ -41,7 +41,7 @@ Here is data about the pitches of several bells:
 
 [[http://www.hibberts.co.uk/nominals.htm]]
 
-The big ben is 2.2 by 2.9 meters large, and weighs 16 tonnes
+The big ben is 2.2 by 2.9 meters large, and weighs 13.76 tonnes
 ### Level 1
 
 Those assumptions lead to the following consequences:
