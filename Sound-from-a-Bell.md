@@ -64,3 +64,8 @@ where \[\sigma_{\tau}\] represents shear stress.
 We can formulate the problem as a potential energy problem.
 What is the elastic potential energy, when the bell is deformed by
 \[R(t) = R_0 + \Delta R\]
+
+The general formula for the potential energy/volume of an elastic material is:
+\[U = \frac{1}{2} \epsilon_{ij} \sigma_{ij}\]
+For our case, we have \[\sigma_{\theta \theta} = \sigma_{\phi \phi}  = \frac{pR}{2t}, \sigma_{rr} = 0\]
+and \[\epsilon_{\theta \theta} = \frac{1}{E} ( \sigma_{\theta \theta} - \nu (\sigma_rr + \sigma_{\phi \phi}) \]
