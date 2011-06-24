@@ -6,8 +6,8 @@ we'll progress far enough to even estimate the spectrum distribution...
 
 ### Level 0
 
-Model the bell as a _Thin_ isotrophic elastic shell, with the following parameters/information:
-1. Thickness \[ t << R \]
+Model the bell as a _Thin_  isotrophic elastic shell, with the following parameters/information:
+1. Thickness \[ t < R \]
 2. Hook's law: \[ E \epsilon =  \sigma\]
 where \(\epsilon, \sigma\) are the strain and stress tensor respectively
 3. Newton's law is valid
