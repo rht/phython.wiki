@@ -72,4 +72,4 @@ and \[\epsilon_{\theta \theta} = \frac{1}{E} ( \sigma_{\theta \theta} - \nu (\si
 where \(\nu \) is the poisson ratio.
 
 This leads to a simplified:
-\[U = \frac{E \epsilon^2}{1 - \nu}\]
+\[U = \frac{E \epsilon_{\theta \theta}^2}{1 - \nu}\]
