@@ -2,9 +2,9 @@ This calculation stems from a simple question:  can you estimate the pitch of a 
 
 By that I mean, suppose you have a bell, made of approximately linear elastic material. Pluck it.
 What is the pitch you hear?  Of course, there are higher modes that are excited, and hopefully,
-we'll progress far enough to even estimate the spectrum distribution...
+we'll progress far enough to even estimate the spectrum distribution..
 
-### Level 1
+### Level 0
 
 Model the bell as a _Thin_  isotrophic elastic shell, with the following parameters/information:
 
@@ -25,6 +25,15 @@ stress that is spherically symmetric.
 to the stress of the bell.
 
 6. Density \( \rho \)
+
+Common sense tells us that higher E, t means larger frequency, larger
+\(\rho, R \) means lower frequency.
+
+A possible dimensionally correct answer is:
+
+\[f \approx \frac{Et}{\rho R^3}\]
+
+### Level 1
 
 Those assumptions lead to the following consequences:
 
