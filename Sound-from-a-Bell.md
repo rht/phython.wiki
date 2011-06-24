@@ -68,7 +68,7 @@ What is the elastic potential energy, when the bell is deformed by
 The general formula for the potential energy/volume of an elastic material is:
 \[U = \frac{1}{2} \epsilon_{ij} \sigma_{ij}\]
 For our case, we have \[\sigma_{\theta \theta} = \sigma_{\phi \phi}  = \frac{pR}{2t}, \sigma_{rr} = 0\]
-and \[\epsilon_{\theta \theta} = \frac{1}{E} ( \sigma_{\theta \theta} - \nu (\sigma_rr + \sigma_{\phi \phi})) \]
+and \[\epsilon_{\theta \theta} = \frac{1}{E} ( \sigma_{\theta \theta} - \nu (\sigma_{rr} + \sigma_{\phi \phi})) \]
 where \(\nu \) is the poisson ratio.
 
 This leads to a simplified:
