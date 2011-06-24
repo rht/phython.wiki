@@ -3,7 +3,7 @@
 \[
  \chi =
 \left(\begin{matrix}
-\chi_{+}&0&0 \\\\
+\chi_{+} &1 0 &1 0 \\\\
 0  \chi_{-}  0 \\\\
 0  0  F \end{matrix} \right)
 \]
