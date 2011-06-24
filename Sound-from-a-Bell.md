@@ -9,10 +9,10 @@ we'll progress far enough to even estimate the spectrum distribution...
 Model the bell as a _Thin_  isotrophic elastic shell, with the following parameters/information:
 
 \[
-t \lt R
+t \lt R_0
 \]
 
-1. Thickness t is much less than average radius R.
+1. Thickness t is much less than average radius \( R_0\) at equilibrium.
 
 2. Hook's law: \[ E \epsilon =  \sigma\]
 where \(\epsilon, \sigma\) are the strain and stress tensor respectively
