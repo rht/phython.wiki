@@ -36,7 +36,7 @@ c. We do not have to consider the reaction dynamical pressure force on the bell.
 d. The pressure difference between inside and outside is obtained by cutting the sphere in half, 
 obtaining:
 
-\[\sigma_{\theta \theta} = \frac{\Delta p R}{2}\]
+\[\sigma_{\theta \theta} = \frac{\Delta p R}{2t}\]
 \[\sigma_{rr} = O(\delta P^2)\]
 \[\sigma_{\tau} = 0\]
 where \[\sigma_{\tau}\] represents shear stress.
