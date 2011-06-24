@@ -25,4 +25,5 @@ Those assumptions lead to the following consequences:
 
 a. Because the shell is thin, we approximate the stress as being uniform across the section of
 of the shell.
+
 b. We can describe the stress state of the shell by specifying the coordinate R(t), the average radius.
