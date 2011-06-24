@@ -29,10 +29,18 @@ to the stress of the bell.
 Common sense tells us that higher E, t means larger frequency, larger
 \(\rho, R \) means lower frequency.
 
-A possible dimensionally correct answer is:
+Some possible dimensionally correct answer is:
 
 \[f \approx \sqrt{\frac{Et}{\rho R^3}}\]
+\[f \approx \sqrt{\frac{Et^2}{\rho R^4}}\]
 
+
+Now let us calculate this number.
+Here is data about the pitches of several bells:
+
+[[http://www.hibberts.co.uk/nominals.htm]]
+
+The big ben is 2.2 by 2.9 meters large, and weighs 16 tonnes
 ### Level 1
 
 Those assumptions lead to the following consequences:
