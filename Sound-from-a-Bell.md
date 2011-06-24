@@ -31,8 +31,9 @@ Common sense tells us that higher E, t means larger frequency, larger
 
 Some possible dimensionally correct answer is:
 
-\[f \approx \sqrt{\frac{Et}{\rho R^3}}\]
-\[f \approx \sqrt{\frac{Et^2}{\rho R^4}}\]
+\[f_1 \approx \sqrt{\frac{Et}{\rho R^3}}\]
+\[f_2 \approx \sqrt{\frac{Et^2}{\rho R^4}}\]
+\[f_n \approx \sqrt{\frac{Et^n}{\rho R^{n+2}}}\]
 
 
 Now let us calculate this number.
