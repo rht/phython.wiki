@@ -60,3 +60,7 @@ obtaining:
 \[\sigma_{rr} = O(\Delta p)  \approx 0\] for \[\frac{R}{t} \gt \gt 1\]
 \[\sigma_{\tau} = 0\]
 where \[\sigma_{\tau}\] represents shear stress.
+
+We can formulate the problem as a potential energy problem.
+What is the elastic potential energy, when the bell is deformed by
+\[R(t) = R_0 + \Delta R\]
