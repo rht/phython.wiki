@@ -9,7 +9,7 @@ we'll progress far enough to even estimate the spectrum distribution...
 Model the bell as a _Thin_  isotrophic elastic shell, with the following parameters/information:
 
 \[
-t > R
+t ">" R
 \]
 
 1. Thickness t is much less than average radius R.
