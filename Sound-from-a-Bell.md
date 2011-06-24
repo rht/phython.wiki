@@ -32,3 +32,8 @@ of the shell.
 b. We can describe the stress state of the shell by specifying the coordinate R(t), the average radius.
 
 c. We do not have to consider the reaction dynamical pressure force on the bell.
+
+d. The pressure difference between inside and outside is obtained by cutting the sphere in half, 
+obtaining:
+
+\[\sigma_{\theta \theta} = \frac{\Delta p \Delta R}{2}\]
