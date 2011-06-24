@@ -9,13 +9,13 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 * Transverse Faraday effect, anyone? aka "optical Hall effect"
 * Child project: Using magnetic field as a refrigerator
 
-stuff:
+Miscellaneous calculations:
 
 * [[Earth rotation]]
 * [[Water droplet]]
 * [[Nutating Wedding Ring]]
 * [[Diodes and their properties]]
-
+* [[Sound from a Bell]]
 #\(|\)Review\(\rangle\)
 
 * [[Symmetry breaking]]
