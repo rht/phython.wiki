@@ -13,3 +13,7 @@ Model the bell as a _Thin_  isotrophic elastic shell, with the following paramet
 2. Hook's law: \[ E \epsilon =  \sigma\]
 where \(\epsilon, \sigma\) are the strain and stress tensor respectively
 3. Newton's law is valid
+
+Those assumptions lead to the following consequences:
+
+a. Because the shell is thin, we approximate the stress as being uniform across the section of
