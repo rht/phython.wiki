@@ -38,3 +38,5 @@ obtaining:
 
 \[\sigma_{\theta \theta} = \frac{\Delta p R}{2}\]
 \[\sigma_{rr} = O(\delta P^2)\]
+\[\sigma_{\tau} = 0\]
+where \[\sigma_{\tau}\] represents shear stress.
