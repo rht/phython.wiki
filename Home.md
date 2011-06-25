@@ -2,13 +2,20 @@ Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature o
 
 #\(|\)Calculations\(\rangle\)
 
+_Can you deflect light with a uniform magnetic field?_  Angular momentum couples the motion of three independent axis together.
 
+* [[Faraday Effect]]
+* [[Faraday Effect II]]
+* Transverse Faraday effect, anyone? aka "optical Hall effect"
+* Child project: Using magnetic field as a refrigerator
+
+Miscellaneous calculations:
 
 * [[Earth rotation]]
 * [[Water droplet]]
 * [[Nutating Wedding Ring]]
-* [[Faraday Effect]]
 * [[Diodes and their properties]]
+* [[Sound from a Bell]]
 
 #\(|\)Review\(\rangle\)
 

@@ -8,8 +8,9 @@
 \]
 </div>
 
+
 Suppose you are a plasma scientist.  You are faced with a turbulent flow of electron and ions embedded in a HUGE magnetic field ***.
-You can't touch the plasma, you can't probe it, and yet, you want to know its density, its electromagnetic properties.  How do you it?
+You can't touch the plasma, you can't probe it ((citation needed)), and yet, you want to know its density, its electromagnetic properties.  How do you it?
 
 **The huge magnetic field is created by the flow of the plasma itself.  You can't have a static plasma that is confined by itself by static fields.
 
@@ -268,9 +269,17 @@ non-uniform field, it is easy how to create gradients in the index of refraction
 
 Uhm.... It seems the phenomena is not simple as we thought.
 
-##Level 4: Time Dependent Perturbation Theory
+##References
 
-Suppose we model the medium as a solid. Suppose the solid is modelled as an infinite lattice of dirac comb.
-Can we obtain the faraday rotation via time-dependent perturbation theory?
+### The Tiggelen saga
+This is the various arguments and counterarguments about how you can or cannot deflect light
+with a uniforma magnetic field. 
 
+
+* tiggelen 2 [[http://prl.aps.org/pdf/PRL/v78/i5/p847_1]]
+* 't hooft 2 [[http://prl.aps.org/pdf/PRL/v80/i5/p1114_1]]
+* tiggelen 3 [[http://prl.aps.org/pdf/PRL/v80/i5/p1115_1]]
+* Yimin [[http://prl.aps.org/pdf/PRL/v90/i9/e099401]]
+* tiggelen 4 [[http://prl.aps.org/pdf/PRL/v90/i9/e099402]]
+* theoretical justification [[http://pre.aps.org/abstract/PRE/v74/i6/e066610]]
 

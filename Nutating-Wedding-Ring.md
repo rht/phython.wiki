@@ -84,3 +84,48 @@ Using the specific value of the moments of inertia,
 1.  Is there a critical angular velocity of rotation at which the motion is stable with respect to perturbations
 2.  How do you model the dissipative effect? (maybe, there is a surface of contact between the ring and the table that is 
 not just a point)
+
+### Critical Angular Velocity.
+
+Initially the ring spins REALLY fast and its spin axis is approximately vertical, and its center of mass stationary.
+Let us suppose as it slows down, the center of mass moves along a vertical axis, i. e., the center of mass does not move sideways.
+
+Let us analyze the transition between vertical spinning, and wobbling. When the ring starts to wobble, to a good
+approximation, the center of mass moves only vertically.  Let the tilt angle be \(\theta \) at the beginning of 
+wobbling.  We note the point of contact with the ground traces a small
+circle of radius \(R \sin \theta \).  The angular rate at which that circle is traced is called \( \Omega \)
+The angular velocity of the ring about its instantaneous center of rotation (the point of contact) can be calculated as follows:
+
+1. Go to the frame that rotates about the z axis at \(\Omega \hat{z}\)
+In that frame, the ring only spins about its center, at a rate \(-\Omega \sin \theta \hat{s}\) which
+we remind the read that \(\hat{s}\) is the unit vector pointing about the spin axis of the ring.
+
+2. The total angular velocity about the lab frame is the sum of those two velocities:
+\[ \omega = \Omega \hat{z} - \Omega \sin \theta \hat{s} = \Omega \cos \theta \hat{s'}
+\]
+where \(\hat{s'}\) is the unit vector that joins the point of contact with the ground and the center of the ring.
+
+### Sketchy derivation
+
+Write a torque equation for small perturbations around the instantaneous center of rotation (ICR) is:
+
+\[\frac{dL}{dt} = \tau \]
+
+\[L = I \omega = I_s \Omega \cos \theta \hat{s}\]
+
+Assuming steady state rotation (\(\dot{\Omega} = 0 \))
+
+\[\rightarrow  \frac{dL}{dt} = I_s \Omega \cos \theta  \Omega \sin \theta (\hat{s} \times \hat{s'})  = mg r \sin \theta \]
+
+where \(I_s = \frac12 m r^2 \)
+
+There's two solutions in general, but they match,
+when 
+\[ \Omega = \Omega_{c} = \sqrt{\frac{2g}{r}}\]
+Note that dimensional analysis would have gotten us off by a factor of \(\sqrt{2}\)
+
+### Less sketchy derivation
+
+We note we can make the construction less questionable by using effective potentials:
+i.e. move to the rotating frame and add centrifugal potentials, and 
+calculate \(\frac{d^2 V_e}{d\theta^2}|_{\theta = 0}\) to assess the stability
