@@ -4,7 +4,7 @@ By that I mean, suppose you have a bell, made of approximately linear elastic ma
 What is the pitch you hear?  Of course, there are higher modes that are excited, and hopefully,
 we'll progress far enough to even estimate the spectrum distribution..
 
-### Level 0
+### Level 0: Dimensional Analysis
 
 Model the bell as a _Thin_  isotrophic elastic shell, with the following parameters/information:
 
@@ -42,7 +42,8 @@ Here is data about the pitches of several bells:
 [[http://www.hibberts.co.uk/nominals.htm]]
 
 The big ben is 2.2 by 2.9 meters large, and weighs 13.76 tonnes
-### Level 1
+
+### Level 1: very thin bell
 
 Those assumptions lead to the following consequences:
 
@@ -90,6 +91,6 @@ We obtain an oscillation frequency INDEPENDENT of the thickness:
 
 Our analysis says that for low thickness, the bell fundamental pitch should not matter.
 
-Level 2:  How does thickness enter the picture?
+### Level 2:  How does thickness enter the picture?
 
 Suppose we now have a THICK bell, with inner radius \(R_1\) and outer radius \(R_2\)
