@@ -77,4 +77,4 @@ This leads to a simplified:
 The strain due to an expansion by \(\Delta R\) is \(\frac{\Delta R}{R}\)
 Which leads to the total elastic energy:
 
-\[U_t = \int dV \frac{E \Delta R^2}{R^2(1 - \nu)} \]
+\[U_t = \int dV \frac{E (\Delta R)^2}{R^2(1 - \nu)} \]
