@@ -87,3 +87,5 @@ Where we applied the condition of uniform stress and small thickness.
 We obtain an oscillation frequency INDEPENDENT of the thickness:
 
 \[ \omega = \sqrt{\frac{2E}{\rho R_0^2(1- \nu)}} \]
+
+Our analysis says that for low thickness, the bell fundamental pitch should not matter.
