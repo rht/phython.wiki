@@ -86,4 +86,4 @@ Where we applied the condition of uniform stress and small thickness.
 
 We obtain an oscillation frequency INDEPENDENT of the thickness:
 
-\[\omega = \sqrt{\frac{2E}{\rho R_0^2(1- \nu)} \]
+\[ \omega = \sqrt{\frac{2E}{\rho R_0^2(1- \nu)}} \]
