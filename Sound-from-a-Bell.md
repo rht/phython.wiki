@@ -97,6 +97,11 @@ We obtain an oscillation frequency INDEPENDENT of the thickness:
 
 Our analysis says that for low thickness, the bell fundamental pitch should not matter.
 
+Some remarks:
+1. This corresponds to our dimensional analysis result with \(n = 0\)
+2. We see the small thickness condition leads to the thickness being factored out of energy equation
+3. Hence, thickness should enter only as 2nd order parameter.
+
 ### Level 2:  How does thickness enter the picture?
 
 Suppose we now have a THICK bell, with inner radius \(R_1\) and outer radius \(R_2\)
