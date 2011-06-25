@@ -78,3 +78,8 @@ The strain due to an expansion by \(\Delta R\) is \(\frac{\Delta R}{R}\)
 Which leads to the total elastic energy:
 
 \[U_t = \int dV \frac{E (\Delta R)^2}{R^2(1 - \nu)} \]
+
+The total kinetic and potential energy is:
+
+\[U_T = U_t + KE = (4 \pi R_0^2 t)(\frac12 \rho \dot{R}^2+ \frac{E (\Delta R)^2}{R_0^2(1 - \nu)})\]
+Where we applied the condition of uniform stress and small thickness.
