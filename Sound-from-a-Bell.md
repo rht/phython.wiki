@@ -83,3 +83,7 @@ The total kinetic and potential energy is:
 
 \[U_T = U_t + KE = (4 \pi R_0^2 t)(\frac12 \rho \dot{R}^2+ \frac{E (\Delta R)^2}{R_0^2(1 - \nu)})\]
 Where we applied the condition of uniform stress and small thickness.
+
+We obtain an oscillation frequency INDEPENDENT of the thickness:
+
+\[\omega = \sqrt{\frac{2E}{\rho R_0^2(1- \nu)} \]
