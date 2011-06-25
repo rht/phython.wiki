@@ -89,3 +89,7 @@ We obtain an oscillation frequency INDEPENDENT of the thickness:
 \[ \omega = \sqrt{\frac{2E}{\rho R_0^2(1- \nu)}} \]
 
 Our analysis says that for low thickness, the bell fundamental pitch should not matter.
+
+Level 2:  How does thickness enter the picture?
+
+Suppose we now have a THICK bell, with inner radius \(R_1\) and outer radius \(R_2\)
