@@ -16,6 +16,7 @@ Miscellaneous calculations:
 * [[Nutating Wedding Ring]]
 * [[Diodes and their properties]]
 * [[Sound from a Bell]]
+* [[Joule Heating: A toy model]]
 
 #\(|\)Review\(\rangle\)
 
