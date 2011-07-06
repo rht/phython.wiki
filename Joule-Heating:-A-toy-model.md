@@ -22,4 +22,4 @@ Let use calculate T.
 If we pick an electron at random in the solid, the probability it collides 
 at time t after is:
 
-\[ P(t) dt= \lim_{n \rightarrow \infty} (1- \frac{t}{\tau})^n \frac{dt}{\tau} \]
+\[ P(t) dt= \lim_{n \rightarrow \infty} (1- \frac{t}{\tau})^n \frac{dt}{\tau} =dt e^{\frac{-t}{\tau}}/\tau \]
