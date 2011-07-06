@@ -13,3 +13,13 @@ outer conduction electrons forming a free electron gas.
 
 3- The ions are fixed and form a background lattice.
 
+
+### Level 0: What's the mean free travel time
+
+Suppose an electron moves undisturbed for \[T\] on average.
+Let use calculate T.
+
+If we pick an electron at random in the solid, the probability it collides 
+at time t after is:
+
+\[ P(t) dt= \lim_{n \rightarrow \infty} (1- \frac{t}{\tau})^n \frac{dt}{\tau} \]
