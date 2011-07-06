@@ -35,4 +35,14 @@ between 2 collisions:
 The average current density can be written in the independent electron approximation
 as:
 
-\[-ne<v> = <j>\]
+\[-ne \langle v \rangle = \langle j \rangle\]
+
+We can calculate this as follows:
+
+\[\langle v \rangle = \frac{eE T}{2m} = \frac{eE \tau}{m}\]
+
+Note the factor of 2 appears due to uniform accelerated motion between collision,
+and conveniently cancels the other factor of 2.
+
+So 
+\[\sigma = \frac{ne^2 \tau}{m} =\frac{j}{E}\]
