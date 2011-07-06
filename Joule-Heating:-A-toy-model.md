@@ -48,3 +48,7 @@ So
 \[\sigma = \frac{ne^2 \tau}{m} =\frac{j}{E}\]
 
 #### Level 2: Joule Heating
+
+We can imagine that the collision is completely inelastic.  This means
+the loss of energy to the ionic lattice per collision is 
+\[ \Delta E = \frac{1}{2} m v^2 = \frac{(eET)^2}{2m}\]
