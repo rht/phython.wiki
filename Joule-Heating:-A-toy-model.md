@@ -10,5 +10,6 @@ Here's the characteristics of the Drude Model of metals:
 outer conduction electrons forming a free electron gas.
 
 2- The mean time between collision is \(\tau\)
+
 3- The ions are fixed and form a background lattice.
 
