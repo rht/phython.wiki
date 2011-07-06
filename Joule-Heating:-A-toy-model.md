@@ -9,4 +9,4 @@ Here's the characteristics of the Drude Model of metals:
 1. Atoms in a metal have inner electrons being tightly bound, and
 outer conduction electrons forming a free electron gas.
 
-2. The mean time between collision is \(\Tau\)
+2. The mean time between collision is \(\tau\)
