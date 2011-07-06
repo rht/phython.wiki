@@ -46,3 +46,5 @@ and conveniently cancels the other factor of 2.
 
 So 
 \[\sigma = \frac{ne^2 \tau}{m} =\frac{j}{E}\]
+
+#### Joule Heating
