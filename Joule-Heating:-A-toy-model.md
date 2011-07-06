@@ -23,3 +23,9 @@ If we pick an electron at random in the solid, the probability it collides
 at time t after is:
 
 \[ P(t) dt= \lim_{n \rightarrow \infty} (1- \frac{t}{\tau})^n \frac{dt}{\tau} =dt e^{\frac{-t}{\tau}}/\tau \]
+
+Because the distribution is poisson,
+the mean free time until the next collision is therefore \( \tau \).  By time-reversal symmetry, the
+mean free time the past to the PREVIOUS collision is also \(\tau\).  So the average time
+between 2 collisions: 
+\[T = 2 \tau\]
