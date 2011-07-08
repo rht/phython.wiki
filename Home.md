@@ -6,12 +6,13 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 
 * [[Faraday Effect]]
 * [[Faraday Effect II]]
-* [[Macroscopic Properties of Solids]]
+
 * Transverse Faraday effect, anyone? aka "optical Hall effect"
 * Child project: Using magnetic field as a refrigerator
 
 Miscellaneous calculations:
 
+* [[Macroscopic Properties of Solids]]
 * [[Earth rotation]]
 * [[Water droplet]]
 * [[Nutating Wedding Ring]]
