@@ -47,7 +47,7 @@ and we keep \(k_1\) fixed, we can approximate up to 3rd order:
 
 \[2 k_1 r dr + r^3 d(k_2) = 0 \]
 or in other words:
-\[ dr = - \frac{r^2 dk_2}{2k_1} = - \frac{r^2 k_2}{2k_1}\]
+\[ dr/r = - \frac{r dk_2}{2k_1} = - \frac{r k_2}{2k_1}\]
 
 What we just evaluated is the change in r necessary to keep the potential fixed, and needs
 to be evaluated at the "equilibrium" value of r, which satisfies the equality before the symmetry-breaking
@@ -68,7 +68,7 @@ The volumetric expansion coefficient is defined as:
 \[ \epsilon = \frac{dV}{VdT} \]
 
 Up to linear order in expansion \(dr\), 
-\[ \epsilon = 3 \frac{dr}{dT} = 3 \frac{k k_2}{4 {k_1}^2}\]
+\[ \epsilon = 3 \frac{dr}{rdT} = 3 \frac{k k_2}{4 {k_1}^2}\]
 
 Where:
 
