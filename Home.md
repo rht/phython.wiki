@@ -11,7 +11,7 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 
 Miscellaneous calculations:
 
-* [[Macroscopic Properties of Solids]]
+* [[Expansion of Solids]]
 * [[Earth rotation]]
 * [[Water droplet]]
 * [[Nutating Wedding Ring]]
