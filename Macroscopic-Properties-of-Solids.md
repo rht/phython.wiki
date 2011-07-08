@@ -24,7 +24,8 @@ This implies that the average separation between atoms is no longer \(r_0\).
 
 One way to compute the new "average" separation is to average \(r_-, r_+ \)
 Unfortunately, this leads to polynomials that are not solvable analytically in general.
-Instead, we'll use the 3rd order approximation.
+Instead, we'll use the 3rd order approximation.  (what follows is highly approximate and therefore
+erroneous, but will be continued for sake of analytical answers)
 
 This means the potential, centered about the bottom of the well has the form:
 
