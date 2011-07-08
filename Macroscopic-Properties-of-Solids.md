@@ -33,3 +33,9 @@ This means the potential, centered about the bottom of the well has the form:
 
 The third order term breaks parity symmetry: one side of the potential is 
 steeper than the other.
+
+To find the "edges" that bound the motion of the atom, we set:
+
+\[k_1 r^2 + k_2 r^3 = \frac{kT}{2}\]
+or 
+\[d(k_1 r^2 + k_2 r^3) = 0\]
