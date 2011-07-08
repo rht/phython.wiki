@@ -39,3 +39,17 @@ To find the "edges" that bound the motion of the atom, we set:
 \[k_1 r^2 + k_2 r^3 = \frac{kT}{2}\]
 or 
 \[d(k_1 r^2 + k_2 r^3) = 0\]
+
+If we treat $k_2$ as the first order perturbation (the symmetry-breaking arises from \(k_2\) deviating from 0), 
+and we keep \(k_1\) fixed, we can approximate up to 3rd order:
+
+\[2 k_1 r dr + r^3 d(k_2) = 0 \]
+or in other words:
+\[ dr = - \frac{r^2 dk_2}{2k_1} = - \frac{r^2 k_2}{2k_1}\]
+
+What we just evaluated is the change in r necessary to keep the potential fixed, and needs
+to be evaluated at the "equilibrium" value of r, which satisfies the equality before the symmetry-breaking
+term was turnt on.  The "equilibrium" r
+is the point that satisfies 
+\[k_2 r^2 = kT/2 \] 
+\[\rightarrow r_{eq} = \sqrt{\frac{kT}{2k_2}}\]
