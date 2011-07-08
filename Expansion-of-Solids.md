@@ -2,7 +2,7 @@ It seems we can estimate the linear expansion coefficient of a solid with some s
 about the potential energy that keeps the atom in equilibrium.  You are welcome to refine the analysis
 or add possible ideas to extend this calculation
 
-References I found useful for these calculations:
+References that could be useful for these calculations:
 1. Ashcroft & Mermin Solid State Physics.
 2. Grosso Solid State Physics.
 
