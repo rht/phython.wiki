@@ -6,7 +6,6 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 
 * [[Faraday Effect]]
 * [[Faraday Effect II]]
-
 * Transverse Faraday effect, anyone? aka "optical Hall effect"
 * Child project: Using magnetic field as a refrigerator
 
