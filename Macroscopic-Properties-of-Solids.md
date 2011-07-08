@@ -17,12 +17,12 @@ We observe a minimum in the potential at
 
 This distance can be said to be the average distance between the atoms, at 
 0 temperature.   When we turn on a temperature, the atoms will have thermal excitations
-of order \(\frac{kT}{2}\) (by equipartition).  There will be an \(r_{min} = r_- \) and \(r_{max}= r_+\) to the motion.
+of order \(\frac{kT}{2}\) (by equipartition).  There will be an \(r_{min} =r_0+ r_- \) and \(r_{max}=r_0+ r_+\) to the motion.
 
 The third derivative the potential does not vanish.  Up to third order, there is an asymmetry in the potential.
 This implies that the average separation between atoms is no longer \(r_0\).
 
-One way to compute the new "average" separation is to average \(r_-, r_+ \)
+One way to compute the new "average" separation is to average \(\frac{r_+ +r_-}{2} \)
 Unfortunately, this leads to polynomials that are not solvable analytically in general.
 Instead, we'll use the 3rd order approximation.  (what follows is highly approximate and therefore
 erroneous, but will be continued for sake of analytical answers)
