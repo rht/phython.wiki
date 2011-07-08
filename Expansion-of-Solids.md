@@ -1,12 +1,12 @@
-There are several interesting quantities for solids that seems to be derivable with little machinery.  Among them are:  thermal expansion factor, bulk modulus,
-speed of sound, phonon dispersion properties.  Let us consider some simple examples.  Instead of doing "levels", we will instead separate into mini topics.
-You are welcome to refine the analysis, or add calculations.
+It seems we can estimate the linear expansion coefficient of a solid with some simple assumptions
+about the potential energy that keeps the atom in equilibrium.  You are welcome to refine the analysis
+or add possible ideas to extend this calculation
 
 References I found useful for these calculations:
 1. Ashcroft & Mermin Solid State Physics.
 2. Grosso Solid State Physics.
 
-###Topic 1:
+###Level 1
 What is the linear thermal expansion coefficient for a solid modeled by a lennard-jones-shaped interaction potential?
 
 [[http://www.doitpoms.ac.uk/tlplib/stiffness-of-rubber/images/image01.gif]]
