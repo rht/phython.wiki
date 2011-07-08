@@ -69,3 +69,7 @@ The volumetric expansion coefficient is defined as:
 
 Up to linear order in expansion \(dr\), 
 \[ \alpha = 3 \frac{dr}{dT} = 3 \frac{k k_2}{4 {k_1}^2}\]
+
+Where:
+
+\[ k_2 = 2\frac{d^2 V}{dr^2}|_{r_0} = - 2 \left( \alpha (\alpha/ \beta)^{3/n-1} + n(n+1) \beta (\alpha/\beta)^{n+2/n+1} \right) \]
