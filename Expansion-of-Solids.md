@@ -65,10 +65,10 @@ Quick unit check:  dr has units of length since kT has units of energy, \(k_1, k
 units of \( V/r^2, V/r^3 \) respectively
 
 The volumetric expansion coefficient is defined as:
-\[ \alpha = \frac{dV}{VdT} \]
+\[ \epsilon = \frac{dV}{VdT} \]
 
 Up to linear order in expansion \(dr\), 
-\[ \alpha = 3 \frac{dr}{dT} = 3 \frac{k k_2}{4 {k_1}^2}\]
+\[ \epsilon = 3 \frac{dr}{dT} = 3 \frac{k k_2}{4 {k_1}^2}\]
 
 Where:
 
