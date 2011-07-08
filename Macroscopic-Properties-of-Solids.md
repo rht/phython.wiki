@@ -29,3 +29,6 @@ Instead, we'll use the 3rd order approximation.
 This means the potential, centered about the bottom of the well has the form:
 
 \[V(r) = k_1 r^2 + k_2 r^3\]
+
+The third order term breaks parity symmetry: one side of the potential is 
+steeper than the other.
