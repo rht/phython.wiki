@@ -51,5 +51,10 @@ What we just evaluated is the change in r necessary to keep the potential fixed,
 to be evaluated at the "equilibrium" value of r, which satisfies the equality before the symmetry-breaking
 term was turnt on.  The "equilibrium" r
 is the point that satisfies 
-\[k_2 r^2 = kT/2 \] 
-\[\rightarrow r_{eq} = \sqrt{\frac{kT}{2k_2}}\]
+\[k_1 r^2 = kT/2 \] 
+\[\rightarrow r_{eq} = \sqrt{\frac{kT}{2k_1}}\]
+
+We obtain: 
+\[dr = \frac{k k_2 T}{4 {k_1}^2} \] which we claim is the 
+deviation from equilibrium separation between atoms,
+and causes the 3rd order thermal expansion.
