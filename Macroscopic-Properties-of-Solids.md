@@ -58,3 +58,6 @@ We obtain:
 \[dr = \frac{k k_2 T}{4 {k_1}^2} \] which we claim is the 
 deviation from equilibrium separation between atoms,
 and causes the 3rd order thermal expansion.
+
+Quick unit check:  dr has units of length since kT has units of energy, \(k_1, k_2\) have
+units of \( V/r^2, V/r^3 \) respectively
