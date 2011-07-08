@@ -1,6 +1,6 @@
 There are several interesting quantities for solids that seems to be derivable with little machinery.  Among them are:  thermal expansion factor, bulk modulus,
 speed of sound, phonon dispersion properties.  Let us consider some simple examples.  Instead of doing "levels", we will instead separate into mini topics.
-You are welcome to refine the analysis.
+You are welcome to refine the analysis, or add calculations.
 
 References I found useful for these calculations:
 1. Ashcroft & Mermin Solid State Physics.
