@@ -29,6 +29,11 @@ We will here try to build an classical E&M calculation of the faraday effect, th
 4. Do you think quantum effects matter?  As in spontaneous emission and absorption, will that affect the frequency dependence
 of the dispersion relation?  By how much?
 
+References I found useful while working with this:
+
+1. Jackson Classical Electrodynamics (Chapter on Waves Propagation), ed. 2
+2. Landau Lifshitz Electrodynamics in Continuous Media (Vol.8)
+
 ##Level 0: Sloppy E&M derivation
 
 The medium is modelled as a free electron gas with a net charge density of $n$.   We will use classical electrodynamics.
