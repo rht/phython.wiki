@@ -22,7 +22,7 @@ Tell us your ideas. We are still trying to find a sweet spot in the course 8 com
 Review articles written by students and for students, student-based UROP, exposure projects to, etc
 
 Feel free to spam sps-pjc \(\alpha\) mit \(\times\) edu.
-`blance sps-pjc -a kerberos-username`
+`blanche sps-pjc -a kerberos-username`
 
 Dependency: time.
 
