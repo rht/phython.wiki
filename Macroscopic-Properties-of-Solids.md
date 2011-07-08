@@ -72,4 +72,5 @@ Up to linear order in expansion \(dr\),
 
 Where:
 
-\[ k_2 = 2\frac{d^2 V}{dr^2}|_{r_0} = - 2 \left( \alpha (\alpha/ \beta)^{3/n-1} + n(n+1) \beta (\alpha/\beta)^{n+2/n+1} \right) \]
+\[ k_1 = \frac12 \frac{d^2 V}{dr^2}|_{r_0} = \frac12 \left( -\alpha (\alpha/ \beta)^{3/n-1} + n(n+1) \beta (\alpha/\beta)^{n+2/n+1} \right) \]
+\[k_2 = \frac16 \frac{d^3 V}{dr^3}|_{r_0} =\frac16 \left( 6 \alpha (\frac{\alpha}{\beta})^{4/n-1} - n(n+1)(n+2) \beta (\alpha/ \beta)^{n+3/n+1} \right)\]
