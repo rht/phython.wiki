@@ -6,7 +6,7 @@ References I found useful for these calculations:
 1. Ashcroft & Mermin Solid State Physics.
 2. Grosso Solid State Physics.
 
-Topic 1:
+###Topic 1:
 What is the linear thermal expansion coefficient for a solid modeled by a lennard-jones-shaped interaction potential?
 
 Suppose you have a interaction potential of the form:
