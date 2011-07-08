@@ -9,6 +9,8 @@ References I found useful for these calculations:
 ###Topic 1:
 What is the linear thermal expansion coefficient for a solid modeled by a lennard-jones-shaped interaction potential?
 
+[http://www.doitpoms.ac.uk/tlplib/stiffness-of-rubber/images/image01.gif]
+
 Suppose you have a interaction potential of the form:
 \[V(r) = - \frac{\alpha}{r} + \frac{\beta}{r^n}\]
 
