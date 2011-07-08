@@ -68,7 +68,7 @@ The volumetric expansion coefficient is defined as:
 \[ \epsilon = \frac{dV}{VdT} \]
 
 Up to linear order in expansion \(dr\), 
-\[ \epsilon = 3 \frac{dr}{rdT} = \frac32 \frac{k_2}{2k_1}\frac{k}{2k_1 T}}\]
+\[ \epsilon = 3 \frac{dr}{rdT} = \frac32 \frac{k_2}{2k_1} \sqrt{\frac{k}{2k_1 T}} \]
 
 Where:
 
