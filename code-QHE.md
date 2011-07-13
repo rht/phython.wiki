@@ -24,7 +24,6 @@ def hamiltonian(ky): #Returns a block sparse matrix that is the tight-binding
     blockB = sin(ky)*sy +(M + cos(ky))*sz #returns the diagonal 2by2 block
     H1 = matrix(ln.kron(diag(ones(N-1),1) , blockA))
     H2 = ln.kron(diag(ones(N)) , blockB)
-    #H2 = apply(ln.block_diag, [blockB(i) for i in ky])
     return H1 + H1.getH() + H2
 
 #### Compute and Plot
