@@ -15,32 +15,33 @@ sz = matrix([[1, 0],[0, -1]])
 ### Parameters:
 
 N = 101  #(mesh length)
-M = -1.5 #magnetic coupling?
+M = -1.5 #magnetic coupling
 K = linspace(-pi, pi, num = 20)
 
 ### Functions
 def hamiltonian(ky): #Returns a block sparse matrix that is the tight-binding
-    #hamiltonian
     blockA = .5*(sz-sx*1j)#returns the 2by2 block
     blockB = sin(ky)*sy +(M + cos(ky))*sz #returns the diagonal 2by2 block
     H1 = matrix(ln.kron(diag(ones(N-1),1) , blockA))
     H2 = ln.kron(diag(ones(N)) , blockB)
+    #H2 = apply(ln.block_diag, [blockB(i) for i in ky])
     return H1 + H1.getH() + H2
 
 #### Compute and Plot
 
 ### Compute band structure (Vary ky)
-spectrum = array([ sort(real(ln.eigvals(hamiltonian(i)))) for i in K])
+spectrum = array([ sort(real(ln.eigvals(hamiltonian(i)))) for i in K]
+                )
 
 for i in range(shape(spectrum)[1]):
     plt.plot(K, spectrum[:,i])
+
 
 plt.ylabel("band energy")
 plt.xlabel("k_y")
 plt.title("tight binding spectrum (cylindrical boundaries)")
 ##plt.title("tight binding eqn 15 in xiao liang qi et al: m = 1, ky = .5 pi ")
 plt.show()
-
 
 ```
 
