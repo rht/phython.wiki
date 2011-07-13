@@ -23,10 +23,8 @@ def hamiltonian(ky): #Returns a block sparse matrix that is the tight-binding
     #hamiltonian
     blockA = .5*(sz-sx*1j)#returns the 2by2 block
     blockB = sin(ky)*sy +(M + cos(ky))*sz #returns the diagonal 2by2 block
-    diagmatrixA = diag(ones(N-1),1)
-    diagmatrixB = diag(ones(N))
-    H1 = matrix(ln.kron(diagmatrixA,blockA))
-    H2 = ln.kron(diagmatrixB,blockB)
+    H1 = matrix(ln.kron(diag(ones(N-1),1) , blockA))
+    H2 = ln.kron(diag(ones(N)) , blockB)
     return H1 + H1.getH() + H2
 
 #### Compute and Plot
