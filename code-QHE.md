@@ -1,3 +1,4 @@
+```python
 import math as m
 import matplotlib.pyplot as plt 
 import numpy as np
@@ -84,4 +85,5 @@ plt.xlabel("k_y")
 plt.title("tight binding spectrum (cylindrical boundaries)")
 plt.show()
 
+```
 
