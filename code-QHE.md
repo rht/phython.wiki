@@ -14,9 +14,9 @@ sz = matrix([[1, 0],[0, -1]])
 
 ### Parameters:
 
-N = 101  #(mesh length)
+N = 50  #(mesh length)
 M = -1.5 #magnetic coupling
-K = linspace(-pi, pi, num = 20)
+K = linspace(-pi, pi, num = 25)
 
 ### Functions
 def hamiltonian(ky): #Returns a block sparse matrix that is the tight-binding
