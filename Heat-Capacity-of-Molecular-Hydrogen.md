@@ -19,3 +19,10 @@ Integrating this expression leads to:
 
 \[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2}) \]
 
+### Level 1
+
+Maybe electronic transitions within molecular orbitals are important.
+
+From a two state system heat capacity, we have:
+
+\[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
