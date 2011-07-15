@@ -10,7 +10,7 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 * Child project: Using magnetic field as a refrigerator
 
 Miscellaneous calculations:
-*[[Heat Capacity of Molecular Hydrogen]]
+* [[Heat Capacity of Molecular Hydrogen]]
 * [[Expansion of Solids]]
 * [[Earth rotation]]
 * [[Water droplet]]
