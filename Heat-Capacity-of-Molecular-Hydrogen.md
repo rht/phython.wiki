@@ -27,3 +27,8 @@ From a two state system heat capacity, we have:
 
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
+
+### Level 2
+
+What about the polarization?  Polarization of the hydrogen molecule leads to an additional
+degree of freedom.
