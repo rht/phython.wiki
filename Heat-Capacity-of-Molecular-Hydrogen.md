@@ -26,4 +26,4 @@ Maybe electronic transitions within molecular orbitals are important.
 From a two state system heat capacity, we have:
 
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
-\[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta Delta}}{(1+ e^{\beta \Delta})}\]
+\[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
