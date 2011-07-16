@@ -40,3 +40,57 @@ From a two state system heat capacity, we have:
 
 What about the polarization?  Polarization of the hydrogen molecule leads to an additional
 degree of freedom.
+
+### Code
+
+```python
+#http://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Units=SI&Mask=1#Thermo-Gas
+from pylab import *
+from scipy.constants import *
+from scipy.misc import derivative as deriv
+from scipy.integrate import quad
+
+#brute force anharmonic specific heat calculation with partition function
+def anharmoniccp(T):
+    def logZ(T):
+        foo = lambda x: exp(( -0.782*x*x + 34.1*x*x*x - 34.88*(x**4) ) /  T )
+        return log(quad(foo,-Inf,Inf)[0])
+    energy = lambda x: x**2 * deriv(logZ,x,dx=1e-6)
+    return R*( 1/2. + deriv(energy,T,dx=1e-6 )) # 1/2 from kinetic energy
+
+
+def NISTcp(T):
+    param = []
+    if 298 < T < 1001:
+        param += [33.066178, -11.363417, 11.432816, -2.772874, -0.158558]
+    elif 1000 < T < 2501:
+        param += [ 18.563083, 12.257357, -2.859786, 0.268238, 1.977990  ]
+    elif 2500 < T < 6000:
+        param += [ 43.413560, -4.293079, 1.272428, -0.096876, -20.533862 ]
+    t = T/1000.
+    return param[0] + param[1]*t + param[2]*t*t + param[3]*t*t*t + param[4]/(t*t)
+
+def theorycp(T):
+    cHO = lambda x: R * (x**2) * exp(x)/((exp(x)-1)**2)
+    ratiorot = 85./T
+    ratiovib = 6215. /T
+    ratiodipole = 26000. /T
+    A = sum([(2*l+1)* ((l*(l+1))**2) * exp(-l*(l+1)*ratiorot) for l in range(30) ])
+    B = sum([(2*l+1)* (l*(l+1)) * exp(-l*(l+1)*ratiorot) for l in range(30) ])
+    Z = sum([(2*l+1)*  exp(-l*(l+1)*ratiorot) for l in range(30) ])
+    crot = (A/Z- (B/Z)**2) * ratiorot * ratiorot * R
+    cvib = cHO(ratiovib)
+    cdipole = cHO(ratiodipole)
+    return R + 1.5*R + crot + cvib + cdipole #+ anharmoniccp(T) 
+
+xaxis = range(300,6000,20)
+p1= plot(xaxis, [NISTcp(i) for i in xaxis])
+p2= plot(xaxis, [theorycp(i) for i in xaxis])
+xlabel("Temperature (K)")
+ylabel("Specific heat (J/(kg mol))")
+title("Hydrogen molecule specific heat with Ctrans & Crot & Cvib")
+legend([p1, p2], ["exp", "theory"])
+show()
+
+
+```
