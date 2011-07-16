@@ -1,7 +1,7 @@
 It seems like the heat capacity of molecular hydrogen deviates significantly from the theoretical
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
 [[http://oi54.tinypic.com/35iyaua.jpg]]
-### Level 0
+### Anharmonic potential
 
 Maybe the heat capacity deviation can be explained by anharmonicity of the vibrational term.
 We'll compute those using just the additional terms.
@@ -27,7 +27,7 @@ Integrating this expression leads to:
 
 Note: They are calculated by using the pseudopotential (as implemented in the FHI98 code)
 
-### Level 1
+### Or, let's store heat in molecular orbital transition
 
 Maybe electronic transitions within molecular orbitals are important.
 
@@ -35,6 +35,10 @@ From a two state system heat capacity, we have:
 
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
+
+Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
+
+\[  \frac{dm}{dt} = 0 = -\frac{v\exp^{-\Delta E / kT}}l m + \sigma v n^2  \]
 
 ### Level 2
 
