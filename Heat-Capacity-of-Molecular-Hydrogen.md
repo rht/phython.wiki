@@ -20,7 +20,7 @@ Integrating this expression leads to:
 \[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2}) \]
 
 ###Data
-http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf
+[[http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf]]
 \[k_2 = 0.782 eV/amstrong^2\]
 \[k_3 = -34.10 eV/amstrong^3\]
 \[k_4 = 34.88 eV/amstrong^3\]
