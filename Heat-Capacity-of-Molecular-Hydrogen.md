@@ -1,6 +1,6 @@
 It seems like the heat capacity of molecular hydrogen deviates significantly from the theoretical
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
-
+[[http://oi54.tinypic.com/35iyaua.jpg]]
 ### Level 0
 
 Maybe the heat capacity deviation can be explained by anharmonicity of the vibrational term.
