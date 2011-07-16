@@ -42,7 +42,7 @@ What about the polarization?  Polarization of the hydrogen molecule leads to an 
 degree of freedom.
 
 ### Code
-
+[[http://oi52.tinypic.com/ff5vee.jpg]]
 ```python
 #http://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Units=SI&Mask=1#Thermo-Gas
 from pylab import *
