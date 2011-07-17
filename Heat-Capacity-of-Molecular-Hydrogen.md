@@ -21,7 +21,7 @@ This can't be solved analytically (actually you can, up to \(r^4\)), so we will 
 
 Only the terms with even power can survive, so
 
-\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac{15}8 \frac{\sqrt{\pi}}{\beta k_2}^{7/2} ) \]
+\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac{15}8 \frac{k_3^2}{(\beta k_2)^2} ) \]
 
 We are not surprised that the fourth order anharmonicity causes the 
 heat capacity to go down.  It makes the spring stiffer, hence we can 
