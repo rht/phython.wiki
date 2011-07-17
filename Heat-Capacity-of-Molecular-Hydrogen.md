@@ -12,20 +12,20 @@ We'll compute those using just the additional terms.
 Suppose our potential terms for vibration looks like:
 \[V(r) = k_2 r^2 + k_3 r^3 + k_4 r^4 + ...\]
 
-Our relevant part of the partition function will then be:
+You may say that the extra terms will give us the required extra degree of freedom, but things might not be that simple because both the harmonic and the anharmonic potentials share a single parameter. Our relevant part of the partition function will then be:
 
 \[Z(\beta) = \int dr \exp(-\beta(k_2 r^2 + k_3 r^3 + k_4r^4 + ...))\]
 This can't be solved analytically (actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
 
-\[ e^{-\beta k_2 r^2} (1 - k_3 r^3 - k_4 r^4 - (k_3)^2 r^6 - . . .) \]
+\[ e^{-\beta k_2 r^2} (1 - k_3 r^3 - k_4 r^4 - k_3^2 r^6 - . . .) \]
 
-Integrating this expression leads to:
+Only the terms with even power can survive, so
 
-\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2}) \]
+\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac{15}8 \frac{\sqrt{\pi}}{\beta k_2}^{7/2} ) \]
 
-We are note surprised that the fourth order anharmonicity causes the 
+We are not surprised that the fourth order anharmonicity causes the 
 heat capacity to go down.  It makes the spring stiffer, hence we can 
-think of it as "less degree of freedom".
+think of it as 
 
 ###Data
 [[http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf]]
@@ -35,6 +35,8 @@ think of it as "less degree of freedom".
 
 Note: They are calculated by using the pseudopotential (as implemented in the FHI98 code)
 
+
+Maybe we have overlooked some "hidden" degree of freedom:
 ### Or, let's store heat in molecular orbital transition
 
 Maybe electronic transitions within molecular orbitals are important.
