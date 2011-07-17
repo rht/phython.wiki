@@ -14,8 +14,10 @@ Suppose our potential terms for vibration looks like:
 
 Our relevant part of the partition function will then be:
 
-\[Z(\beta) = \int dr \exp(-\beta(k_2 x^2 + k_3 x^3 + k_4x^4 + ...))\]
-This can't be solved analytically (actually you can), so we will expand it around the quadratic term to get
+\[Z(\beta) = \int dr \exp(-\beta(k_2 r^2 + k_3 r^3 + k_4r^4 + ...))\]
+This can't be solved analytically (actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
+
+\[ e^{-\beta k_2 r^2} (1 - k_3 r^3 - k_4 r^4 - (k_3)^2 r^6 - . . .) \]
 
 Integrating this expression leads to:
 
