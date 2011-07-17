@@ -1,21 +1,21 @@
 It seems like the heat capacity of molecular hydrogen deviates significantly from the theoretical
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
 [[http://oi54.tinypic.com/35iyaua.jpg]]
-### Anharmonic potential
 
+There are many things that could "go wrong", so we will try to investigate them one by one, starting from . . .
+## 1. Anharmonic potential
+
+I hope our first this is very plausible bump caused by the rotational energy.
 Maybe the heat capacity deviation can be explained by anharmonicity of the vibrational term.
 We'll compute those using just the additional terms.
 
 Suppose our potential terms for vibration looks like:
-\[V(r) = k_2 r^2 + k_4 r^4 + ...\]
+\[V(r) = k_2 r^2 + k_3 r^3 + k_4 r^4 + ...\]
 
-We note that up to 4th order, the potential energy for the 3rd order does not contribute.
-(the third order term will integrate to zero, unless we expand the exponential in the
-partition function to higher orders \((r^6\) ).
+Our relevant part of the partition function will then be:
 
-Our partition function will then be:
-
-\[Z(\beta) = \int dr \exp(-\beta(k_2 x^2 + k_4x^4 ...))\]
+\[Z(\beta) = \int dr \exp(-\beta(k_2 x^2 + k_3 x^3 + k_4x^4 + ...))\]
+This can't be solved analytically (actually you can), so we will expand it around the quadratic term to get
 
 Integrating this expression leads to:
 
