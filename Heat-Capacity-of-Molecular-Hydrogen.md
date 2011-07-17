@@ -45,7 +45,7 @@ From a two state system heat capacity, we have:
 Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
 
 \[  \frac{dm}{dt} = 0 = -\frac{v\exp^{-\Delta E / kT}}l m + \sigma v n^2  \]
-
+[[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
 ### Level 2
 
 What about the polarization?  Polarization of the hydrogen molecule leads to an additional
