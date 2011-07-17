@@ -17,11 +17,11 @@ You may say that the extra terms will give us the required extra degree of freed
 \[Z(\beta) = \int dr \exp(-\beta(k_2 r^2 + k_3 r^3 + k_4r^4 + ...))\]
 This can't be solved analytically (actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
 
-\[ e^{-\beta k_2 r^2} (1 - k_3 r^3 - k_4 r^4 - k_3^2 r^6 - . . .) \]
+\[ e^{-\beta k_2 r^2} (1 - k_3 r^3 - k_4 r^4 - \frac{k_3^2}2 r^6 - . . .) \]
 
 Only the terms with even power can survive, so
 
-\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac{15}8 \frac{k_3^2}{(\beta k_2)^2} ) \]
+\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac12 \frac{15}8 \frac{(\beta k_3)^2}{(\beta k_2)^4} ) \]
 
 We are not surprised that the fourth order anharmonicity causes the 
 heat capacity to go down.  It makes the spring stiffer, hence we can 
