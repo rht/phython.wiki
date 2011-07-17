@@ -10,6 +10,8 @@ Suppose our potential terms for vibration looks like:
 \[V(r) = k_2 r^2 + k_4 r^4 + ...\]
 
 We note that up to 4th order, the potential energy for the 3rd order does not contribute.
+(the third order term will integrate to zero, unless we expand the exponential in the
+partition function to higher orders \((r^6\) ).
 
 Our partition function will then be:
 
@@ -18,6 +20,10 @@ Our partition function will then be:
 Integrating this expression leads to:
 
 \[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2}) \]
+
+We are note surprised that the fourth order anharmonicity causes the 
+heat capacity to go down.  It makes the spring stiffer, hence we can 
+think of it as "less degree of freedom".
 
 ###Data
 [[http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf]]
