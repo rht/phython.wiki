@@ -19,7 +19,7 @@ This can't be solved analytically (actually you can, up to \(r^4\)), so we will 
 
 \[ e^{-\beta k_2 r^2} (1 - \beta k_3 r^3 - \beta k_4 r^4 - \frac{(\beta k_3)^2}2 r^6 - . . .) \]
 
-Only the terms with even power can survive, so
+Only the terms with even power can survive, so ([[http://www.wolframalpha.com/input/?i=integral%28-infinity%2Cinfinity%29+e^%28-a+x*x%29+x^6|wolfram alpha stuff]])
 
 \[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac12 \frac{15}8 \frac{(\beta k_3)^2}{(\beta k_2)^3} ) - . . . \]
 After a lot of algebra, we get
