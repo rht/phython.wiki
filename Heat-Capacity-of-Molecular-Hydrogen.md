@@ -2,27 +2,28 @@ It seems like the heat capacity of molecular hydrogen deviates significantly fro
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
 [[http://oi54.tinypic.com/35iyaua.jpg]]
 
-There are many things that could "go wrong", so we will try to investigate them one by one, starting from . . .
+There are many things that could "go wrong". Here are some possible explanations for the disparity between experimental and theoretical prediction:
+
 ## 1. Anharmonic potential
 
 I hope our first this is very plausible bump caused by the rotational energy.
 Maybe the heat capacity deviation can be explained by anharmonicity of the vibrational term.
-We'll compute those using just the additional terms.
+Based on our previous experience with QM rotational correction, it seems that anharmonic is a candidate for the 'bump' in our data.
 
+We'll compute those using just the additional terms.
 Suppose our potential terms for vibration looks like:
 \[V(r) = k_2 r^2 + k_3 r^3 + k_4 r^4 + ...\]
 
 You may say that the extra terms will give us the required extra degree of freedom, but things might not be that simple because both the harmonic and the anharmonic potentials share a single parameter. Our relevant part of the partition function will then be:
 
 \[Z(\beta) = \int dr \exp(-\beta(k_2 r^2 + k_3 r^3 + k_4r^4 + ...))\]
-This can't be solved analytically (actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
+This can't be solved analytically (lies. actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
 
 \[ e^{-\beta k_2 r^2} (1 - \beta k_3 r^3 - \beta k_4 r^4 - \frac{(\beta k_3)^2}2 r^6 - . . .) \]
 
 Only the terms with even power can survive, so ([[wolfram alpha stuff|http://www.wolframalpha.com/input/?i=integral%28-infinity%2Cinfinity%29+e^%28-a+x*x%29+x^6]])
 
-\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac12 \frac{15}8 \frac{(\beta k_3)^2}{(\beta k_2)^3}  - . . . )\]
-After a lot of algebra, we get
+After hours of algebra, we get
 \[ \langle E \rangle = \frac12 \left( \frac1\beta - \frac2{\beta^2}(\frac34 \frac{k_4}{k_2^2}+ \frac{15}{16}\frac{k_3^2}{k_2^3}) - . . . \right)\]
 
 We are not surprised that the anharmonicity causes the heat capacity to go down.  It makes the spring stiffer (the gap between energy levels widen), so there are less quantum excitations caused by thermal fluctuation.
@@ -115,7 +116,11 @@ show()
 
 ```
 
-### behind the scene . . .Data
+## Behind the scene
+anharmonic partition function
+\[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac12 \frac{15}8 \frac{(\beta k_3)^2}{(\beta k_2)^3}  - . . . )\]
+
+####Data
 [[http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf]]
 \[k_2 = 0.782 eV/\mathring{A}^2 ; k_3 = -34.10 eV/\mathring{A}^3 ; k_4 = 34.88 eV/\mathring{A}^4\]
 
