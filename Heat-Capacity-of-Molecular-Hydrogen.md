@@ -54,7 +54,7 @@ now we arrive at Saha equation
 Now we can use this technology to find the fraction of H atoms, and our modified equation for specific heat is
 \[C_{total} = C_{H2}(1-f) + C_H f\]
 But wait, we know that \(C_H \lt C_{H2}\), so it will only make the plot 'worse'.
-I should have looked at this plot before I even start to consider dissociation..
+I should have looked at this plot before I even started to consider dissociation..
 
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
 
