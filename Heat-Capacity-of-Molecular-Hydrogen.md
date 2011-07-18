@@ -47,7 +47,7 @@ There are two contributions to the change in m:
 1. Recombination of 2 H atoms, characteristic frequency = (velocity of H atom) / (mean free path)
 
 Mathematically (due to laziness, I opted to equate both velocities),
-\[  \frac{dm}{dt} = 0 = -\frac{v m}l e{-\Delta E / kT} + \sigma v n^2/2  \]
+\[  \frac{dm}{dt} = 0 = -\frac{v m}l e^{-\Delta E / kT} + \sigma v n^2/2  \]
 now we arrive at Saha equation
 \[\frac{n^2}{2m} = \frac1{l\sigma}e^{-\Delta E / kT}  \]
 Now we can use this technology to find the fraction of H atoms, and our modified equation for specific heat is
