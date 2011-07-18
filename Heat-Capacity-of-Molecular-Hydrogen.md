@@ -34,16 +34,28 @@ From a two state system (bonding to anti-bonding) heat capacity, we have:
 Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
 The easiest way to consider this orbital effect is to notice that the motion of the electron can be represented as dipole polarization. This is yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\))
 [[http://oi52.tinypic.com/ff5vee.jpg]]
-Now we finally have our first noticeable improvement to our model.
+Now we finally have our first noticeable improvement to our model. Actually, we didn't expect it at first, because the characteristic temperature of this harmonic oscillator is too high.
+
 TODO: change the unit of the plot (use something like \(k_B /2\)
 
-## 3. Dissociation
+## 3. Dissociation (not that relevant, this is just a detour)
+I mean, this is an excuse to think about the derivation of Saha equation (you should check his wikipedia).
+At equilibrium, the rate of change of H2 number density (m) is zero (and so does H number density, n).
+There are two contributions to the change in m:
+1. Dissociation of H2, which has a characteristic frequency = (velocity of vibration) / (distance between H)
+1. Recombination of 2 H atoms, characteristic frequency = (velocity of H atom) / (mean free path)
+
+Mathematically (due to laziness, I opted to equate both velocities),
 \[  \frac{dm}{dt} = 0 = -\frac{v e{-\Delta E / kT}}l m + \sigma v n^2/2  \]
 now we arrive at Saha equation
 \[\frac{n^2}{2m} = \frac1{l\sigma}e^{-\Delta E / kT}  \]
+Now we can use this technology to find the fraction of H atoms, and our modified equation for specific heat is
+\[C_{total} = C_{H2}(1-f) + C_H f\]
+But wait, we know that \(C_H \lt C_{H2}\), so it will only make the plot 'worse'.
 I should have looked at this plot before I even start to consider dissociation..
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
-TODO: if you want a detour, we can try to calculate the cross section for the to H atom to form H2
+
+TODO: if you want another detour, we can try to calculate the cross section for the to H atom to form H2
 
 ## Appendix
 ### Code
