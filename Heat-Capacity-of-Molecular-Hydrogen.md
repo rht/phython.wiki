@@ -35,8 +35,7 @@ Reproducing the energy for a two state system (bonding to anti-bonding) heat cap
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
 
-By the way, I was kidding, MO transitions definitely don't explain
-the increase in heat capacity. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state. Therefore, the previous
+Sorry, I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state. Therefore, the previous
 calculation is erroneous.
 
 Let us now consider orbital distortion (aka, electron motion), which may be caused by the background photon gas
