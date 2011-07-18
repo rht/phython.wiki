@@ -1,7 +1,9 @@
 Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature overview of this wiki.
 
 #\(|\)Calculations\(\rangle\)
-
+##Current
+* [[Heat Capacity of Molecular Hydrogen]]
+##Past
 _Can you deflect light with a uniform magnetic field?_  Angular momentum couples the motion of three independent axis together.
 
 * [[Faraday Effect]]
@@ -11,7 +13,6 @@ _Can you deflect light with a uniform magnetic field?_  Angular momentum couples
 
 Miscellaneous calculations:
 
-* [[Heat Capacity of Molecular Hydrogen]]
 * [[Expansion of Solids]]
 * [[Earth rotation]]
 * [[Water droplet]]
