@@ -36,12 +36,13 @@ The easiest way to consider this orbital effect is to notice that the motion of 
 [[http://oi52.tinypic.com/ff5vee.jpg]]
 Now we finally have our first noticeable improvement to our model. Actually, we didn't expect it at first, because the characteristic temperature of this harmonic oscillator is too high.
 
-TODO: change the unit of the plot (use something like \(k_B /2\)
+TODO: change the unit of the plot (use something like \(k_B /2\))
 
 ## 3. Dissociation (not that relevant, this is just a detour)
 I mean, this is an excuse to think about the derivation of Saha equation (you should check his wikipedia).
 At equilibrium, the rate of change of H2 number density (m) is zero (and so does H number density, n).
 There are two contributions to the change in m:
+
 1. Dissociation of H2, which has a characteristic frequency = (velocity of vibration) / (distance between H)
 1. Recombination of 2 H atoms, characteristic frequency = (velocity of H atom) / (mean free path)
 
