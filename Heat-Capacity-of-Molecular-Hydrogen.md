@@ -29,12 +29,6 @@ We are not surprised that the anharmonicity causes the
 heat capacity to go down.  It makes the spring stiffer, hence we can 
 think of it as 
 
-###Data
-[[http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf]]
-\[k_2 = 0.782 eV/\mathring{A}^2 ; k_3 = -34.10 eV/\mathring{A}^3 ; k_4 = 34.88 eV/\mathring{A}^4\]
-
-Note: They are calculated by using the pseudopotential (as implemented in the FHI98 code)
-
 
 Maybe we have overlooked some "hidden" degree of freedom:
 ## 2. Or, let's store heat in molecular orbital transition
@@ -111,4 +105,9 @@ show()
 
 
 ```
-behind the scene
+
+### behind the scene . . .Data
+[[http://203.185.69.29/sukit/paper/00PROC/2004X-H-vib-mrs/H3_6_preprt.pdf]]
+\[k_2 = 0.782 eV/\mathring{A}^2 ; k_3 = -34.10 eV/\mathring{A}^3 ; k_4 = 34.88 eV/\mathring{A}^4\]
+
+Note: They are calculated by using the pseudopotential (as implemented in the FHI98 code)
