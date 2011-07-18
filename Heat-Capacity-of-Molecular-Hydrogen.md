@@ -47,8 +47,8 @@ now we arrive at Saha equation
 I should have looked at this plot before I even start to consider dissociation..
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
 
+## Appendix
 ### Code
-
 As final souvenir, here is the code to compute hydrogen's spring constant
 ```python
 from PyQuante.Molecule import Molecule as mol
@@ -58,6 +58,7 @@ def bondpotential(x):
     return rhf(mol('H2', [ (1, (0,0,0)), (1,(x,0,0)) ]))[0]
 plot(*zip(*[ (i,bondpotential(i)) for i in arange(0.3,4,0.1)]))
 ```
+[[http://oi55.tinypic.com/bfj0qg.jpg]]
 ```python
 #http://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Units=SI&Mask=1#Thermo-Gas
 from pylab import *
