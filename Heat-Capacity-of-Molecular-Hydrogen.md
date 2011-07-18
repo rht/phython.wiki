@@ -55,6 +55,7 @@ Now we can use this technology to find the fraction of H atoms, and our modified
 \[C_{total} = C_{H2}(1-f) + C_H f\]
 But wait, we know that \(C_H \lt C_{H2}\), so it will only make the plot 'worse'.
 I should have looked at this plot before I even start to consider dissociation..
+
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
 
 TODO: if you want another detour, we can try to calculate the cross section for the to H atom to form H2
