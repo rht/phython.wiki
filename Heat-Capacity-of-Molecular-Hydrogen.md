@@ -57,6 +57,8 @@ Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it rea
 What about the polarization?  Polarization of the hydrogen molecule leads to an additional
 degree of freedom.
 
+as final souvenir, ...
+
 ### Code
 [[http://oi52.tinypic.com/ff5vee.jpg]]
 ```python
