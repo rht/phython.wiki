@@ -1,9 +1,10 @@
 It seems like the heat capacity of molecular hydrogen deviates significantly from the theoretical
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
+We will try to explain this disparity in the following document.
 
 Important facts: characteristic temperature for rotation (85 K), vibration (6215 K)
 [[http://oi54.tinypic.com/35iyaua.jpg]]
-There are many things that could "go wrong". Here are some possible explanations for the disparity between experimental and theoretical prediction:
+There are many things that could "go wrong".
 
 ## 1. Anharmonic potential
 
@@ -13,35 +14,45 @@ Based on our previous experience with QM rotational correction, it seems that an
 We'll compute those using just the additional terms. Suppose our potential terms for vibration looks like:
 \[V(r) = k_2 r^2 + k_3 r^3 + k_4 r^4 + ...\]
 
-You may say that the extra terms will give us the required extra degree of freedom, but things might not be that simple because both the harmonic and the anharmonic potentials share a single parameter. Our relevant part of the partition function will then be:
+You may say that the extra terms will give us the required extra degree of freedom, but things might not be that simple because both the harmonic and the anharmonic potentials share a single parameter. The relevant part of the partition function will then be:
 
 \[Z(\beta) = \int dr \exp(-\beta(k_2 r^2 + k_3 r^3 + k_4r^4 + ...))\]
-This can't be solved analytically (lies. actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
+$Z(/beta)$ can't be solved analytically (lies. actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
 
 \[ e^{-\beta k_2 r^2} (1 - \beta k_3 r^3 - \beta k_4 r^4 - \frac{(\beta k_3)^2}2 r^6 - . . .) \]
 
-Only the terms with even power can survive, so 
+Only the terms with even power can survive the integration, so 
 
 After hours of algebra, we get
 \[ \langle E \rangle = \frac12 \left( \frac1\beta - \frac2{\beta^2}(\frac34 \frac{k_4}{k_2^2}+ \frac{15}{16}\frac{k_3^2}{k_2^3}) - . . . \right)\]
 
 We are not surprised that the anharmonicity causes the heat capacity to go down.  It makes the spring stiffer (the gap between energy levels widen), so there are less quantum excitations caused by thermal fluctuation. I have calculated the order of magnitude of the anharmonic term, and they are not that significant in our temperature range (300K - 6000K). Maybe we just need more set of harmonic oscillators, which means...
 
-## 2. we can store heat in molecular orbital transition
+## 2. We can store heat in molecular orbital transition
 
-Maybe electronic transitions within molecular orbitals are important.
-From a two state system (bonding to anti-bonding) heat capacity, we have:
+It may be that electronic transitions within molecular orbitals are important.
+Reproducing the energy for a two state system (bonding to anti-bonding) heat capacity, we obtain:
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
-Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
-The easiest way to consider this orbital effect is to notice that the motion of the electron can be represented as dipole polarization. This is yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\))
+
+By the way, I was kidding, MO transitions definitely don't explain
+the increase in heat capacity. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state. Therefore, the previous
+calculation is erroneous.
+
+Let us now consider orbital distortion (aka, electron motion), which may be caused by the background photon gas
+or collisional processes.
+The easiest way to consider this effect is to notice that the motion of the electron can be represented as dipole polarization. We have yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\))
 [[http://oi52.tinypic.com/ff5vee.jpg]]
-Now we finally have our first noticeable improvement to our model. Actually, we didn't expect it at first, because the characteristic temperature of this harmonic oscillator is too high.
+Now we finally have our first noticeable improvement to our model. We didn't expect it at first, because the characteristic temperature of this harmonic oscillator is too high.
 
 TODO: change the unit of the plot (use something like \(k_B /2\))
 
 ## 3. Dissociation (not that relevant, this is just a detour)
-I mean, this is an excuse to think about the derivation of Saha equation (you should check his wikipedia).
+
+Hydrogen molecules can dissociate, as previously mentioned, which makes us think
+that we might have to consider the thermodynamic of a hydrogen atom and molecule mixture
+instead.
+(this is an excuse to think about the derivation of Saha equation, which you should check on wikipedia).
 At equilibrium, the rate of change of H2 number density (m) is zero (and so does H number density, n).
 There are two contributions to the change in m:
 
@@ -52,7 +63,7 @@ Mathematically (due to laziness, I opted to equate both velocities),
 \[  \frac{dm}{dt} = 0 = -\frac{v m}l e^{-\Delta E / kT} + \sigma v n^2/2  \]
 now we arrive at Saha equation
 \[\frac{n^2}{2m} = \frac1{l\sigma}e^{-\Delta E / kT}  \]
-Now we can use this technology to find the fraction of H atoms, and our modified equation for specific heat is
+Now we can use this technology to find the fraction of H atoms. Our modified equation for specific heat is
 \[C_{total} = C_{H2}(1-f) + C_H f\]
 But wait, we know that \(C_H \lt C_{H2}\), so it will only make the plot 'worse'.
 I should have looked at this plot before I even started to consider dissociation..
