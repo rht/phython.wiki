@@ -33,11 +33,9 @@ From a two state system (bonding to anti-bonding) heat capacity, we have:
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
 Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
-
-What about the polarization?  Polarization of the hydrogen molecule leads to an additional
-degree of freedom.
+The easiest way to consider this orbital effect is to notice that the motion of the electron can be represented as dipole polarization. This is yet another harmonic oscillator, without further ado..
 [[http://oi52.tinypic.com/ff5vee.jpg]]
-
+Now we finally have our first noticeable improvement to our model.
 
 
 ## 3. Dissociation
