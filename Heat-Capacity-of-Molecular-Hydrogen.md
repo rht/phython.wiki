@@ -24,9 +24,9 @@ Only the terms with even power can survive, so
 After hours of algebra, we get
 \[ \langle E \rangle = \frac12 \left( \frac1\beta - \frac2{\beta^2}(\frac34 \frac{k_4}{k_2^2}+ \frac{15}{16}\frac{k_3^2}{k_2^3}) - . . . \right)\]
 
-We are not surprised that the anharmonicity causes the heat capacity to go down.  It makes the spring stiffer (the gap between energy levels widen), so there are less quantum excitations caused by thermal fluctuation. Maybe we have overlooked some "hidden" degree of freedom:
+We are not surprised that the anharmonicity causes the heat capacity to go down.  It makes the spring stiffer (the gap between energy levels widen), so there are less quantum excitations caused by thermal fluctuation. I have calculated the order of magnitude of the anharmonic term, and they are not that significant in our temperature range (300K - 6000K). Maybe we just need more set of harmonic oscillators, which means...
 
-## 2. Or, we can store heat in molecular orbital transition
+## 2. we can store heat in molecular orbital transition
 
 Maybe electronic transitions within molecular orbitals are important.
 From a two state system (bonding to anti-bonding) heat capacity, we have:
