@@ -6,12 +6,10 @@ There are many things that could "go wrong". Here are some possible explanations
 
 ## 1. Anharmonic potential
 
-I hope our first this is very plausible bump caused by the rotational energy.
 Maybe the heat capacity deviation can be explained by anharmonicity of the vibrational term.
-Based on our previous experience with QM rotational correction, it seems that anharmonic is a candidate for the 'bump' in our data.
+Based on our previous experience with QM rotational correction, it seems that anharmonic is a good candidate for the 'bump' in our data.
 
-We'll compute those using just the additional terms.
-Suppose our potential terms for vibration looks like:
+We'll compute those using just the additional terms. Suppose our potential terms for vibration looks like:
 \[V(r) = k_2 r^2 + k_3 r^3 + k_4 r^4 + ...\]
 
 You may say that the extra terms will give us the required extra degree of freedom, but things might not be that simple because both the harmonic and the anharmonic potentials share a single parameter. Our relevant part of the partition function will then be:
@@ -26,18 +24,20 @@ Only the terms with even power can survive, so
 After hours of algebra, we get
 \[ \langle E \rangle = \frac12 \left( \frac1\beta - \frac2{\beta^2}(\frac34 \frac{k_4}{k_2^2}+ \frac{15}{16}\frac{k_3^2}{k_2^3}) - . . . \right)\]
 
-We are not surprised that the anharmonicity causes the heat capacity to go down.  It makes the spring stiffer (the gap between energy levels widen), so there are less quantum excitations caused by thermal fluctuation.
+We are not surprised that the anharmonicity causes the heat capacity to go down.  It makes the spring stiffer (the gap between energy levels widen), so there are less quantum excitations caused by thermal fluctuation. Maybe we have overlooked some "hidden" degree of freedom:
 
-
-Maybe we have overlooked some "hidden" degree of freedom:
-## 2. Or, let's store heat in molecular orbital transition
+## 2. Or, we can store heat in molecular orbital transition
 
 Maybe electronic transitions within molecular orbitals are important.
-
-From a two state system heat capacity, we have:
+From a two state system (bonding to anti-bonding) heat capacity, we have:
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
 Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
+
+What about the polarization?  Polarization of the hydrogen molecule leads to an additional
+degree of freedom.
+[[http://oi52.tinypic.com/ff5vee.jpg]]
+
 
 
 ## 3. Dissociation
@@ -46,16 +46,10 @@ now we arrive at Saha equation
 \[\frac{n^2}{2m} = \frac1{l\sigma}e^{-\Delta E / kT}  \]
 I should have looked at this plot before I even start to consider dissociation..
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
-### Level 2
-
-What about the polarization?  Polarization of the hydrogen molecule leads to an additional
-degree of freedom.
-
-
 
 ### Code
-[[http://oi52.tinypic.com/ff5vee.jpg]]
-Finally, as final souvenir, here is the code to compute hydrogen's spring constant
+
+As final souvenir, here is the code to compute hydrogen's spring constant
 ```python
 from PyQuante.Molecule import Molecule as mol
 from PyQuante.hartree_fock import rhf
