@@ -69,10 +69,10 @@ from PyQuante.hartree_fock import rhf
 from pylab import *
 def bondpotential(x):
     return rhf(mol('H2', [ (1, (0,0,0)), (1,(x,0,0)) ]))[0]
-plot(*zip(*[ (i,bondpotential(i)) for i in arange(0.3,4,0.1)]))
+plot(*zip(*[ (i,bondpotential(i)) for i in arange(0.3,8,0.1)]))
 ```
 ### H2 potential energy vs distance between Hydrogen atom
-[[http://oi55.tinypic.com/bfj0qg.jpg]]
+[[http://oi51.tinypic.com/16ixox2.jpg]]
 ```python
 #http://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Units=SI&Mask=1#Thermo-Gas
 from pylab import *
