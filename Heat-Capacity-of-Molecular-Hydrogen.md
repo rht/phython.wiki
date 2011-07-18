@@ -1,7 +1,6 @@
 It seems like the heat capacity of molecular hydrogen deviates significantly from the theoretical
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
 [[http://oi54.tinypic.com/35iyaua.jpg]]
-
 There are many things that could "go wrong". Here are some possible explanations for the disparity between experimental and theoretical prediction:
 
 ## 1. Anharmonic potential
@@ -33,10 +32,10 @@ From a two state system (bonding to anti-bonding) heat capacity, we have:
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
 Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
-The easiest way to consider this orbital effect is to notice that the motion of the electron can be represented as dipole polarization. This is yet another harmonic oscillator, without further ado..
+The easiest way to consider this orbital effect is to notice that the motion of the electron can be represented as dipole polarization. This is yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\))
 [[http://oi52.tinypic.com/ff5vee.jpg]]
 Now we finally have our first noticeable improvement to our model.
-
+TODO: change the unit of the plot (use something like \(k_B /2\)
 
 ## 3. Dissociation
 \[  \frac{dm}{dt} = 0 = -\frac{v e{-\Delta E / kT}}l m + \sigma v n^2/2  \]
