@@ -51,6 +51,7 @@ Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it rea
 
 ## 3. Dissociation
 \[  \frac{dm}{dt} = 0 = -\frac{v\exp^{-\Delta E / kT}}l m + \sigma v n^2  \]
+I should have looked at this plot before I even start to consider dissociation..
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
 ### Level 2
 
