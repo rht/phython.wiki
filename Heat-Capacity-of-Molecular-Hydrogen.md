@@ -42,6 +42,9 @@ calculation is erroneous.
 Let us now consider orbital distortion (aka, electron motion), which may be caused by the background photon gas
 or collisional processes.
 The easiest way to consider this effect is to notice that the motion of the electron can be represented as dipole polarization. We have yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\))
+
+\[\mathbf{p} = e\]
+
 [[http://oi52.tinypic.com/ff5vee.jpg]]
 Now we finally have our first noticeable improvement to our model. We didn't expect it at first, because the characteristic temperature of this harmonic oscillator is too high.
 
