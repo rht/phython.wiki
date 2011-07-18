@@ -21,7 +21,7 @@ This can't be solved analytically (lies. actually you can, up to \(r^4\)), so we
 
 \[ e^{-\beta k_2 r^2} (1 - \beta k_3 r^3 - \beta k_4 r^4 - \frac{(\beta k_3)^2}2 r^6 - . . .) \]
 
-Only the terms with even power can survive, so ([[wolfram alpha stuff|http://www.wolframalpha.com/input/?i=integral%28-infinity%2Cinfinity%29+e^%28-a+x*x%29+x^6]])
+Only the terms with even power can survive, so 
 
 After hours of algebra, we get
 \[ \langle E \rangle = \frac12 \left( \frac1\beta - \frac2{\beta^2}(\frac34 \frac{k_4}{k_2^2}+ \frac{15}{16}\frac{k_3^2}{k_2^3}) - . . . \right)\]
@@ -117,6 +117,7 @@ show()
 ```
 
 ## Behind the scene
+([[wolfram alpha stuff for the partition function|http://www.wolframalpha.com/input/?i=integral%28-infinity%2Cinfinity%29+e^%28-a+x*x%29+x^6]])
 anharmonic partition function
 \[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac12 \frac{15}8 \frac{(\beta k_3)^2}{(\beta k_2)^3}  - . . . )\]
 
