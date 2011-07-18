@@ -39,17 +39,17 @@ Note: They are calculated by using the pseudopotential (as implemented in the FH
 
 
 Maybe we have overlooked some "hidden" degree of freedom:
-### Or, let's store heat in molecular orbital transition
+## 2. Or, let's store heat in molecular orbital transition
 
 Maybe electronic transitions within molecular orbitals are important.
 
 From a two state system heat capacity, we have:
-
 \[E =  \frac{\Delta e^{-\beta \Delta}}{1+ e^{-\beta \Delta}}\]
 \[\frac{dE}{dT} = k_B (\frac{\Delta}{kT})^2 \frac{e^{\beta \Delta}}{(1+ e^{\beta \Delta})}\]
-
 Sorry I was kidding. Actually, the hydrogen molecule will dissociate when it reaches anti-bonding state.
 
+
+## 3. Dissociation
 \[  \frac{dm}{dt} = 0 = -\frac{v\exp^{-\Delta E / kT}}l m + \sigma v n^2  \]
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
 ### Level 2
