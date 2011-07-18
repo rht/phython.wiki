@@ -44,6 +44,7 @@ now we arrive at Saha equation
 \[\frac{n^2}{2m} = \frac1{l\sigma}e^{-\Delta E / kT}  \]
 I should have looked at this plot before I even start to consider dissociation..
 [[http://csep10.phys.utk.edu/astr162/lect/stars/H-ionization.gif]]
+TODO: if you want a detour, we can try to calculate the cross section for the to H atom to form H2
 
 ## Appendix
 ### Code
