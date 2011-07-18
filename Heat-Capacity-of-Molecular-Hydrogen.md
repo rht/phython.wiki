@@ -24,11 +24,8 @@ Only the terms with even power can survive, so
 \[ Z(\beta) = \sqrt{\frac{\pi}{\beta k_2}}(1- \frac34 \frac{\beta k_4}{(\beta k_2)^2} - \frac12 \frac{15}8 \frac{(\beta k_3)^2}{(\beta k_2)^4} ) \]
 After a lot of algebra, we get
 \[ \langle E \rangle = \frac12 \left( \frac1\beta - \frac2{\beta^2}\frac34 - \frac4{\beta^3}\frac{15}{16} \right)\]
-\[ (vibration C_p) = R (1 + \frac94 \frac{k_4 * k_B T}{k_2^2}  + \ldots) \]
 
-\(\frac{k_4}{k_2^2}\) is about 
-
-We are not surprised that the fourth order anharmonicity causes the 
+We are not surprised that the anharmonicity causes the 
 heat capacity to go down.  It makes the spring stiffer, hence we can 
 think of it as 
 
