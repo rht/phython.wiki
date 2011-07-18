@@ -52,10 +52,19 @@ I should have looked at this plot before I even start to consider dissociation..
 What about the polarization?  Polarization of the hydrogen molecule leads to an additional
 degree of freedom.
 
-as final souvenir, ...
+
 
 ### Code
 [[http://oi52.tinypic.com/ff5vee.jpg]]
+Finally, as final souvenir, here is the code to compute hydrogen's spring constant
+```python
+from PyQuante.Molecule import Molecule as mol
+from PyQuante.hartree_fock import rhf
+from pylab import *
+def bondpotential(x):
+    return rhf(mol('H2', [ (1, (0,0,0)), (1,(x,0,0)) ]))[0]
+plot(*zip(*[ (i,bondpotential(i)) for i in arange(0.3,4,0.1)]))
+```
 ```python
 #http://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Units=SI&Mask=1#Thermo-Gas
 from pylab import *
