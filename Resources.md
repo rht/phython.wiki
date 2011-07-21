@@ -11,7 +11,8 @@
 [[http://physics.stackexchange.com/]]
 
 #Scientific package
-Tightbinding.py
+* Tightbinding.py
+* Physics of seawater and its python package [[http://www.imr.no/~bjorn/python/seawater/index.html]]
 
 #Data
 
