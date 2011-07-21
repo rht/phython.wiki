@@ -40,7 +40,7 @@ calculation is erroneous.
 
 Let us now consider orbital distortion (aka, electron motion), which may be caused by the background photon gas
 or collisional processes.
-The easiest way to consider this effect is to notice that the motion of the electron can be represented as dipole polarization. We have yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\))
+The easiest way to consider this effect is to notice that the motion of the electron can be represented as dipole polarization. We have yet another harmonic oscillator, so without further ado (note: \(\hbar \omega_{dipole} / k_B \approx 26000 K\)).
 
 From the relation
 \[\mathbf{p} = e\mathbf{r} = \epsilon_0 \alpha \mathbf{E}\]
@@ -49,6 +49,12 @@ From the relation
 
 [[http://oi52.tinypic.com/ff5vee.jpg]]
 Now we finally have our first noticeable improvement to our model. We didn't expect it at first, because the characteristic temperature of this harmonic oscillator is too high.
+
+
+However, we have several concerns about this  polarizability model:
+1. Does two electrons in a Hydrogen molecules translate into two vibration degree of freedom? It is likely that they only differ by spin sign, and hence share the same spatial orbital.
+1. *If we want a better model, why don't we just throw all the electron orbital states ("n states system" as usual) into the partition function altogether? If we only consider polarizability, we are restricting our orbital transition to be allowed only by interaction with light (dipole transition). Other than direct interaction with thermal photon, our molecules sometimes collide with each others, too.*
+Actually, the reason why we start with dipole transition is because it will make
 
 TODO: change the unit of the plot (use something like \(k_B /2\))
 
