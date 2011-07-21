@@ -13,8 +13,8 @@
 #Scientific package
 * check scipy's blah
 * Tightbinding.py
-* Physics of seawater and its python package [[http://www.imr.no/~bjorn/python/seawater/index.html]]
-* Tidal analysis program in python [[http://sourceforge.net/apps/mediawiki/tappy/index.php?title=HarmonicAnalysis]]
+* Physics of seawater and its python package [[http://www.imr.no/~bjorn/python/seawater/index.html]] a bunch of formulas
+* Tidal analysis program in python [[http://sourceforge.net/apps/mediawiki/tappy/index.php?title=HarmonicAnalysis]] yet another set of formulas
 
 #Data
 
