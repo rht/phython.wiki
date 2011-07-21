@@ -55,10 +55,13 @@ However, we have several concerns about this  polarizability model:
 
 1. **Does two electrons in a Hydrogen molecules translate into two vibration degree of freedom?** It is likely that they only differ by spin sign, and hence share the same spatial orbital.
 1. **If we want a better model, why don't we just throw all the electron orbital states ("n states system" as usual) into the partition function altogether? If we only consider polarizability, we are restricting our orbital transition to be allowed only by interaction with light (dipole transition). Other than direct interaction with thermal photon, our molecules sometimes collide with each others, too.**
-Actually, the reason why we start with dipole transition is because it will make the perturbation hamiltonian look like a harmonic oscillator term -- it's the lowest order approximation to our electronic motion.
-One more point to note: light could excite terms other than dipole, if we allow higher order terms.
+Actually, the reason why we start with dipole transition is because it will make the perturbation hamiltonian look like a harmonic oscillator term -- it's the lowest order approximation to our electronic motion. Furthermore, the lowest order perturbation term in collision process is a harmonic oscillator, too. Which means, the rest of the terms (anharmonic) will only reduce the contribution of electron orbital to Hydrogen specific heat.
+*(One more point to note: light could excite terms other than dipole, if we allow higher order terms.)*
 
-TODO: change the unit of the plot (use something like \(k_B /2\))
+TODO:
+
+1. change the unit of the plot (use something like \(k_B /2\))
+1. 'detour' : implement path integral monte carlo (not sure if it's appropriate) algorithm to calculate the partition function.
 
 ## 3. Dissociation (not that relevant, this is just a detour)
 
