@@ -1,8 +1,10 @@
 ##Smoothed-Particle Hydrodynamics simulation of g15784
-[[http://mugs.mcmaster.ca/g15784.html]]
-[[http://arxiv.org/pdf/1103.3285]]
+[[http://mugs.mcmaster.ca/g15784.html]],
+[[http://arxiv.org/pdf/1103.3285]], [[http://mugs.mcmaster.ca/description.html]]
 
+Plots..(from pynbody python package)
 
+[[http://oi54.tinypic.com/296m2yp.jpg]]
 
 ##Theoretical calculation
 Cold dark matter radial temperature distribution
