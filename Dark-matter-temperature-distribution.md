@@ -1,5 +1,5 @@
-##Smoothed-Particle Hydrodynamics simulation of galaxy g15784
-
+##Smoothed-Particle Hydrodynamics simulation of g15784
+[[http://mugs.mcmaster.ca/g15784.html]]
 [[http://arxiv.org/pdf/1103.3285]]
 
 
