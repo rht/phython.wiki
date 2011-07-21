@@ -53,9 +53,10 @@ Now we finally have our first noticeable improvement to our model. We didn't exp
 
 However, we have several concerns about this  polarizability model:
 
-1. Does two electrons in a Hydrogen molecules translate into two vibration degree of freedom? It is likely that they only differ by spin sign, and hence share the same spatial orbital.
+1. **Does two electrons in a Hydrogen molecules translate into two vibration degree of freedom?** It is likely that they only differ by spin sign, and hence share the same spatial orbital.
 1. **If we want a better model, why don't we just throw all the electron orbital states ("n states system" as usual) into the partition function altogether? If we only consider polarizability, we are restricting our orbital transition to be allowed only by interaction with light (dipole transition). Other than direct interaction with thermal photon, our molecules sometimes collide with each others, too.**
-Actually, the reason why we start with dipole transition is because it will make
+Actually, the reason why we start with dipole transition is because it will make the perturbation hamiltonian look like a harmonic oscillator term -- it's the lowest order approximation to our electronic motion.
+One more point to note: light could excite terms other than dipole, if we allow higher order terms.
 
 TODO: change the unit of the plot (use something like \(k_B /2\))
 
