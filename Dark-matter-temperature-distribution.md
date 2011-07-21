@@ -1,6 +1,10 @@
-##Smoothed-Particle Hydrodynamics simulation of
+##Smoothed-Particle Hydrodynamics simulation of galaxy g15784
+
+[[http://arxiv.org/pdf/1103.3285]]
 
 
+
+##Theoretical calculation
 Cold dark matter radial temperature distribution
 
 1. More straightforward [[http://www.sciencedirect.com/science/article/pii/S0960077909001015]]
