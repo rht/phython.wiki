@@ -8,6 +8,7 @@ Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature o
 
 Miscellaneous calculations:
 
+* [[Dark matter temperature distribution]]
 * [[Expansion of Solids]]
 * [[Earth rotation]]
 * [[Water droplet]]
