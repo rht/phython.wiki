@@ -29,7 +29,7 @@ localized at x = 0.
 
 Newton's laws give for the mass at 0:
 
-\[M \ddot{x_0} = - 2 k x_0 + k(x_-1 + x_1)\]
+\[M \ddot{x_0} = - 2 k x_0 + k(x_{-1} + x_1)\]
 
 For \(x_n \neq 0\):
 
@@ -41,3 +41,14 @@ function potential \(e^{- \kappa |x|}\).
 Inspired by this guess, we make the ansatz, for the classical analog of bound states:
 
 \[x_n = e^{- \kappa(\omega)|n| + i \omega t} \]
+
+For the case n = 0:
+
+\[- \omega^2 M = 2k(e^{- \kappa}-1)\]
+
+For $n \neq 0$:
+
+\[- \omega^2 m = 2k(\cosh \kappa - 1) \]
+
+These 2 equations yield a unique bound state, with:
+\[ \kappa = \ln(1+ \omega^2 / k (M/2 - m)) \]
