@@ -88,6 +88,21 @@ I should have looked at this plot before I even started to consider dissociation
 
 TODO: if you want another detour, we can try to calculate the cross section for the to H atom to form H2
 
+## 4. Stretching of the hydrogen bond length
+The H2 molecule stretches because of the centrifugal force of its rotation, which is then balanced by the spring between the two proton
+\[
+\frac{L^2}{2I} \frac2r= K \delta r
+\]
+This elongation will modify the specific temperature for molecular vibration and dipole polarization (the moment of inertia too, but we don't need to account for this because at high temperature it will contribute \(k_B T\) regardless of the value of I).
+### polarizability
+Here is the classical estimate of the 'spring constant' of the electron polarizability
+\[
+k = 2 e^2 / (r/2)^3 = k_0 (\frac{r_0}{r})^3
+\]
+Hence the specific
+
+[[http://oi53.tinypic.com/qosx2d.jpg]]
+
 ## Appendix
 ### Code
 As final souvenir, here is the code to compute hydrogen's spring constant
