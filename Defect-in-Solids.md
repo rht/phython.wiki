@@ -55,8 +55,8 @@ These 2 equations yield a unique bound state, with:
 
 ### Remarks
 
-In the previous answer, we obtained a dispersion relation \( \kappa(\omega) \].
-There are regimes where there does not exist an answer, especially when \( M \leq m\)
+In the previous answer, we obtained a dispersion relation \( \kappa(\omega) \).
+There are regimes where there does not exist an answer, especially when \( M \leq m \)
 This means that the bound state requires that the mass be larger, hence the idea of "defect".
 
 #### Possible extentions:
