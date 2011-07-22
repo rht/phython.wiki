@@ -10,6 +10,12 @@
 * A hybrid of forum and wiki
 [[http://physics.stackexchange.com/]]
 
+#Scientific package
+* check scipy's blah
+* Tightbinding.py
+* Physics of seawater and its python package [[http://www.imr.no/~bjorn/python/seawater/index.html]] a bunch of formulas
+* Tidal analysis program in python [[http://sourceforge.net/apps/mediawiki/tappy/index.php?title=HarmonicAnalysis]] yet another set of formulas
+
 #Data
 
 dig NIST (in progress..)
@@ -33,8 +39,11 @@ example: http://exoplanets.org/table/
 
 [https://secure.wikimedia.org/wikipedia/en/wiki/Open_Notebook_Science](https://secure.wikimedia.org/wikipedia/en/wiki/Open_Notebook_Science)
 
+[[http://www.nrel.gov/midc/srrl_bms/]]
+
 # Others
 
+* Stanford has better resources [[http://library.stanford.edu/depts/physics/related/moreresources.html]]
 * Back of the envelope problems by Edward Purcell [[http://www.kzoo.edu/ajp/Purcell/purcell.html]]
 * [List of "open source" physics books](http://physics.stackexchange.com/questions/6157/list-of-freely-available-physics-books)
 * [http://web.mit.edu/uwip/resources.htm](http://web.mit.edu/uwip/resources.htm)
@@ -42,7 +51,7 @@ example: http://exoplanets.org/table/
 * [net advance of physics](http://web.mit.edu/redingtn/www/netadv/)
 * [American Journal of Physics resource letters for starters](http://www.kzoo.edu/ajp/letters.html)
   example: [SR-1](http://dx.doi.org/10.1119/1.13594) "Synchrotron Radiation" (G. Margaritondo and J. H. Weaver, 1984)
-
+* Sand [[http://croptechnology.unl.edu/pages/informationmodule.php?idinformationmodule=1130447123&topicorder=3&maxto=73&minto=1]]
 **Mathematical Methods in Physics**
 
 [http://physics.stackexchange.com/questions/193/best-books-for-mathematical-background](http://physics.stackexchange.com/questions/193/best-books-for-mathematical-background)

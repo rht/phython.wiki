@@ -1,4 +1,5 @@
 [[http://disinfo.s3.amazonaws.com/wp-content/uploads/2010/01/DropWaterLeaf.jpg]]
+misleading picture lol
 
 ## Dimensional Analysis
 We can obtain dimensions of length by combining surface tension \( \gamma \), density \( \rho \), and gravitational acceleration \( g\)
