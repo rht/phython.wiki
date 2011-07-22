@@ -17,6 +17,7 @@ Miscellaneous calculations:
 * [[Sound from a Bell]]
 * [[Joule Heating: A toy model]]
 * Phase shift in light scattering = time delay between absorption and re-emission?
+* [[Defect in Solids]]
 
 #\(|\)Review\(\rangle\)
 
