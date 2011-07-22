@@ -50,7 +50,7 @@ example: http://exoplanets.org/table/
 * [net advance of physics](http://web.mit.edu/redingtn/www/netadv/)
 * [American Journal of Physics resource letters for starters](http://www.kzoo.edu/ajp/letters.html)
   example: [SR-1](http://dx.doi.org/10.1119/1.13594) "Synchrotron Radiation" (G. Margaritondo and J. H. Weaver, 1984)
-
+* Sand [[http://croptechnology.unl.edu/pages/informationmodule.php?idinformationmodule=1130447123&topicorder=3&maxto=73&minto=1]]
 **Mathematical Methods in Physics**
 
 [http://physics.stackexchange.com/questions/193/best-books-for-mathematical-background](http://physics.stackexchange.com/questions/193/best-books-for-mathematical-background)
