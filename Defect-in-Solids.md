@@ -51,7 +51,7 @@ For $n \neq 0$:
 \[- \omega^2 m = 2k(\cosh \kappa - 1) \]
 
 These 2 equations yield a unique bound state, with:
-\[ \kappa = \ln(1+ \omega^2 / k (M/2 - m)) \]
+\[ \kappa = \ln(\omega^2 / k (M/2 - m)) \]
 
 ### Remarks
 
