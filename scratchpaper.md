@@ -6,7 +6,7 @@ in progress:
 * [[Earth temperature]]
 * [[Why wet spots are dark]]
 * [[Tearing paper]]  tearing a dry paper/ wet paper. what causes the sound? friction/fibre-breakdown? Earthquake
-* [[Zeer (pot-in-pot refrigerator)]] ugh
+
 * [[Dark matter temperature distribution]]
 
 shorter: 
@@ -109,3 +109,4 @@ Interpretation: 2 extra degree of freedom? Just like in photon gas $E = 6 \times
 
 [[http://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trombe.jpg/800px-Trombe.jpg]]
 
+<!--* [[Zeer (pot-in-pot refrigerator)]] ugh-->
