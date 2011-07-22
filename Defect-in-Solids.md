@@ -34,3 +34,10 @@ Newton's laws give for the mass at 0:
 For \(x_n \neq 0\):
 
 \[m \ddot{x_n} = - 2k x_n + k(x_{n-1}+ x_{n+1})\]
+
+If this were QM, we would be looking for "bound states" to a dirac delta
+function potential \(e^{- \kappa |x|}\).
+
+Inspired by this guess, we make the ansatz, for the classical analog of bound states:
+
+\[x_n = e^{- \kappa(\omega)|n| + i \omega t} \]
