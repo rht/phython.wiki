@@ -52,3 +52,16 @@ For $n \neq 0$:
 
 These 2 equations yield a unique bound state, with:
 \[ \kappa = \ln(1+ \omega^2 / k (M/2 - m)) \]
+
+### Remarks
+
+In the previous answer, we obtained a dispersion relation \( \kappa(\omega) \].
+There are regimes where there does not exist an answer, especially when \( M \leq m\)
+This means that the bound state requires that the mass be larger, hence the idea of "defect".
+
+#### Possible extentions:
+
+1. Can we model an "extended" defect potential instead?
+2. Can the defect allow phonon scattering? By that we mean, supposed you have
+2 independent modes of oscillations (2 phonons).  Can those two modes interfere
+because of the defect?
