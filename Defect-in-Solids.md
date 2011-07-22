@@ -23,3 +23,14 @@ It turns out that this matrix equation can be obtained classically by a 1D chain
  of masses with a "defect"!
 
 ### Construction
+
+Suppose you have masses m connected by springs k, with a mass M
+localized at x = 0.
+
+Newton's laws give for the mass at 0:
+
+\[M \ddot{x_0} = - 2 k x_0 + k(x_-1 + x_1)\]
+
+For \(x_n \neq 0\):
+
+\[m \ddot{x_n} = - 2k x_n + k(x_{n-1}+ x_{n+1})\]
