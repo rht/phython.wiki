@@ -17,7 +17,7 @@ We'll compute those using just the additional terms. Suppose our potential terms
 You may say that the extra terms will give us the required extra degree of freedom, but things might not be that simple because both the harmonic and the anharmonic potentials share a single parameter. The relevant part of the partition function will then be:
 
 \[Z(\beta) = \int dr \exp(-\beta(k_2 r^2 + k_3 r^3 + k_4r^4 + ...))\]
-$Z(/beta)$ can't be solved analytically (lies. actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
+\(Z(\beta)\) can't be solved analytically (lies. actually you can, up to \(r^4\)), so we will expand it around the quadratic term to get
 
 \[ e^{-\beta k_2 r^2} (1 - \beta k_3 r^3 - \beta k_4 r^4 - \frac{(\beta k_3)^2}2 r^6 - . . .) \]
 
