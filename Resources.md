@@ -43,8 +43,9 @@ example: http://exoplanets.org/table/
 
 # Others
 
-* [[http://www.compadre.org/]]
-* Stanford has better resources [[http://library.stanford.edu/depts/physics/related/moreresources.html]]
+* [[Free and Open source Software for Science and Engineering Education|http://fossee.in/]] -- unexplored
+* [[http://www.compadre.org/]] -- unexplored
+* Stanford has a better one [[http://library.stanford.edu/depts/physics/related/moreresources.html]]
 * Back of the envelope problems by Edward Purcell [[http://www.kzoo.edu/ajp/Purcell/purcell.html]]
 * [List of "open source" physics books](http://physics.stackexchange.com/questions/6157/list-of-freely-available-physics-books)
 * [http://web.mit.edu/uwip/resources.htm](http://web.mit.edu/uwip/resources.htm)
