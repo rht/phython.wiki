@@ -7,7 +7,7 @@
 [[http://www.latexsearch.com/]]
 * _"The purpose of this wiki is to be a repository of ideas in physics."_
 [[http://www.physics.thetangentbundle.net/wiki/Main_Page]]
-*  *[[http://physics.stackexchange.com/]]* Physics Q&A
+*  **[[http://physics.stackexchange.com/]]** Physics Q&A
 
 #Scientific package
 * check scipy's blah
