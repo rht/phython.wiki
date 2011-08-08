@@ -29,6 +29,8 @@ coordinate = ( 5PM-Fridays , -8-329 )
 
 note: use centrifugal force to fix the dried markers
 
+note: see [[showcase]] for the feature overview of this wki
+
 <!--'>~<-->
 <!--gollum under passenger-->
 <!--https://github.com/tecnh/gollum/wiki/Gollum-and-Passenger-->
