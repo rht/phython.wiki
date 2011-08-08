@@ -6,9 +6,10 @@
 *  **[[http://physics.stackexchange.com/]]** Physics Q&A
 
 #Scientific package used in SUAC
-* Tightbinding.py
-* pynbody
-* pyqit
+Python
+* [[Tightbinding.py|http://www.physics.rutgers.edu/~sinisa/tb/]]
+* Smoothed-particle hydrodynamics [[pynbody|http://code.google.com/p/pynbody/]]
+* Quantum information [[pyqit|http://qit.sourceforge.net/docs/html/]]
 * [[Python package for physics of seawater|http://www.imr.no/~bjorn/python/seawater/index.html]]
 * [[Tidal analysis|http://sourceforge.net/apps/mediawiki/tappy/index.php?title=HarmonicAnalysis]]
 
