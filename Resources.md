@@ -1,6 +1,6 @@
 #Online tools
 * [[http://www.sciweavers.org/free-online-latex-equation-editor]]
-* [["Detexify2 - LaTeX symbol classifier"|http://detexify.kirelabs.org/classify.html]]
+* [[Detexify2 - LaTeX symbol classifier|http://detexify.kirelabs.org/classify.html]]
 * [[http://www.latexsearch.com/]]
 * [[http://www.physics.thetangentbundle.net/wiki/Main_Page]] Repository of ideas in physics
 *  **[[http://physics.stackexchange.com/]]** Physics Q&A
@@ -33,7 +33,7 @@
 * Stanford has a better one [[http://library.stanford.edu/depts/physics/related/moreresources.html]]
 * Back of the envelope problems by Edward Purcell [[http://www.kzoo.edu/ajp/Purcell/purcell.html]]
 * [List of "open source" physics books](http://physics.stackexchange.com/questions/6157/list-of-freely-available-physics-books)
-* [http://web.mit.edu/uwip/resources.htm](http://web.mit.edu/uwip/resources.htm)
+* [[http://web.mit.edu/uwip/resources.htm]]
 * [mcd's messy but useful website](http://puhep1.princeton.edu/~mcdonald/examples/)
 * [net advance of physics](http://web.mit.edu/redingtn/www/netadv/)
 * [American Journal of Physics resource letters for starters](http://www.kzoo.edu/ajp/letters.html)
