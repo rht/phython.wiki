@@ -1,5 +1,7 @@
 Welcome to the _shut up and calculate!_ wiki! See [[showcase]] for the feature overview of this wiki.
-[[http://d2o7bfz2il9cb7.cloudfront.net/main-qimg-6a74e3efb0ffac9b9dcd3c61754ca7b9.jpg]]
+
+Tightbinding.py
+[[http://www.physics.rutgers.edu/~sinisa/tb/_images/graphene.png]]
 #\(|\)Calculations\(\rangle\)
 ##Current
 * [[Heat Capacity of Molecular Hydrogen]]
