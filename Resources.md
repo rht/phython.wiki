@@ -1,15 +1,14 @@
 #Online tools
 * [[http://www.sciweavers.org/free-online-latex-equation-editor]]
 * [["Detexify2 - LaTeX symbol classifier"|http://detexify.kirelabs.org/classify.html]]
-* _"The Springer LaTeX search lets you search through LaTeX code snippets to find the equation you need."_
-[[http://www.latexsearch.com/]]
-* _"The purpose of this wiki is to be a repository of ideas in physics."_
-[[http://www.physics.thetangentbundle.net/wiki/Main_Page]]
+* [[http://www.latexsearch.com/]]
+* [[http://www.physics.thetangentbundle.net/wiki/Main_Page]] Repository of ideas in physics
 *  **[[http://physics.stackexchange.com/]]** Physics Q&A
 
-#Scientific package
-* check scipy's blah
+#Scientific package used in SUAC
 * Tightbinding.py
+* pynbody
+* pyqit
 * Physics of seawater and its python package [[http://www.imr.no/~bjorn/python/seawater/index.html]] a bunch of formulas
 * Tidal analysis program in python [[http://sourceforge.net/apps/mediawiki/tappy/index.php?title=HarmonicAnalysis]] yet another set of formulas
 
