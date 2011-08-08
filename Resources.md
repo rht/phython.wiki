@@ -1,8 +1,6 @@
 #Online tools
-* _"Online latex equation editor"_
-[[http://www.sciweavers.org/free-online-latex-equation-editor]]
-* _"Detexify2 - LaTeX symbol classifier"_
-[[http://detexify.kirelabs.org/classify.html]]
+* [[http://www.sciweavers.org/free-online-latex-equation-editor]]
+* [["Detexify2 - LaTeX symbol classifier"|http://detexify.kirelabs.org/classify.html]]
 * _"The Springer LaTeX search lets you search through LaTeX code snippets to find the equation you need."_
 [[http://www.latexsearch.com/]]
 * _"The purpose of this wiki is to be a repository of ideas in physics."_
