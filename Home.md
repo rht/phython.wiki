@@ -11,16 +11,19 @@ Welcome to the _shut up and calculate!_ wiki!
 
 Miscellaneous calculations:
 
-* [[Dark matter temperature distribution]]
 * [[Expansion of Solids]]
 * [[Earth rotation]]
-* [[Water droplet]]
 * [[Nutating Wedding Ring]]
 * [[Diodes and their properties]]
 * [[Sound from a Bell]]
 * [[Joule Heating: A toy model]]
 * Phase shift in light scattering = time delay between absorption and re-emission?
 * [[Defect in Solids]]
+
+###Fluid Dynamics
+* [[Dark matter temperature distribution]]
+* [[Water droplet]]
+
 
 #\(|\)Review\(\rangle\)
 
