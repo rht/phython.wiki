@@ -1,4 +1,4 @@
-Welcome to the _shut up and calculate!_ wiki!
+Welcome to the _shut up then calculate!_ wiki!
 
 
 [[http://www.physics.rutgers.edu/~sinisa/tb/_images/graphene.png]]
