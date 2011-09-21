@@ -5,5 +5,5 @@
 consider the similarity of this equation with
 
 ## charged particle under potential V in magnetic field
-\[ \dot{x} = qyB - \partial_x V\]
-\[ \dot{y} = -qxB -\partial_y V \]
+\[ \ddot{x} = q\dot{y}B - \partial_x V\]
+\[ \ddot{y} = -q\dot{x}B -\partial_y V \]
