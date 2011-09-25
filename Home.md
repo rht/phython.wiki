@@ -5,6 +5,7 @@ Welcome to the _shut up then calculate!_ wiki!
 #\(|\)Calculations\(\rangle\)
 ##Current
 * [[Heat Capacity of Molecular Hydrogen]]
+* [[charge in B]]
 
 ##Past
 * _Can you deflect light with a uniform magnetic field?_  Angular momentum couples the motion of three independent axis together. [[Faraday Effect]], [[Faraday Effect II]], Transverse Faraday effect, anyone? aka "optical Hall effect", Child project: Using magnetic field as a refrigerator
