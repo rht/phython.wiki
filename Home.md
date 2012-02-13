@@ -20,6 +20,7 @@ Miscellaneous calculations:
 * [[Joule Heating: A toy model]]
 * Phase shift in light scattering = time delay between absorption and re-emission?
 * [[Defect in Solids]]
+* [[pdeadventure
 
 ###Fluid Dynamics
 * [[Dark matter temperature distribution]]
