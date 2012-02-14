@@ -11,6 +11,7 @@
 * [[pyqit|http://qit.sourceforge.net/docs/html/]] Quantum information 
 * [[Python package for physics of seawater|http://www.imr.no/~bjorn/python/seawater/index.html]]
 * [[Tidal analysis|http://sourceforge.net/apps/mediawiki/tappy/index.php?title=HarmonicAnalysis]]
+* [[http://packages.python.org/Astropysics/]]
 
 [[phytool]]
 
