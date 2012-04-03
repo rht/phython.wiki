@@ -2,6 +2,7 @@ It seems like the heat capacity of molecular hydrogen deviates significantly fro
 prediction of just the center mass energy, harmonic vibrational energy and rotational energy.
 We will try to explain this disparity in the following document.
 
+*bold*
 Important facts: characteristic temperature for rotation (85 K), vibration (6215 K)
 [[http://oi54.tinypic.com/35iyaua.jpg]]
 There are many things that could "go wrong".
