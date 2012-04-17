@@ -1,6 +1,6 @@
 Welcome to the _shut up then calculate!_ wiki!
 
-
+[[http://www.feynmanlectures.info/exercises/forced_pendulum.html]]
 [[http://www.physics.rutgers.edu/~sinisa/tb/_images/graphene.png]]
 #\(|\)Calculations\(\rangle\)
 ##Current
