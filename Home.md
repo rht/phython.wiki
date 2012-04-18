@@ -4,6 +4,7 @@ Welcome to the _shut up then calculate!_ wiki!
 [[http://www.physics.rutgers.edu/~sinisa/tb/_images/graphene.png]]
 #\(|\)Calculations\(\rangle\)
 ##Current
+* [[light vs ionization]]
 * [[Heat Capacity of Molecular Hydrogen]]
 * [[charge in B]]
 
