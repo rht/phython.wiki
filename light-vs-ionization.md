@@ -17,3 +17,5 @@ Okay, enough physics troll. What should happen is that the light is going to ion
 
 
 Uh, actually, it is possible to quantify this effect. If you guys are interested.
+
+blah2 viscosity, plasma
