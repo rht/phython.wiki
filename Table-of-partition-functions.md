@@ -1,4 +1,11 @@
+## Classical ideal gas
+\[ V \left( \frac{2\pi m}{\hbar^2\beta} \right)^{3/2} \]
 ## Classical harmonic oscillator
 
 ## Quantum harmonic oscillator
-\[\frac{\exp{(\beta\omega /2)}}{1 - \exp{(-\beta\omega)}}\]
+\[\frac{\exp{(\beta\omega /2)}}{1 - \exp{(-\beta\omega)}} = \frac1{2\sinh\left(\beta\omega/2\right)}\]
+
+## Solid-gas system
+
+## 1D spin chain
+## 2D spin lattice
