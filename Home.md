@@ -4,6 +4,7 @@ Welcome to the _shut up then calculate!_ wiki!
 [[http://www.physics.rutgers.edu/~sinisa/tb/_images/graphene.png]]
 #\(|\)Calculations\(\rangle\)
 ##Current
+* [[Table of partition functions]]
 * [[thermal energy spectrum of spin gas]] "blackbody"
 * [[exchange interaction in QM]]
 * [[light vs ionization]]
