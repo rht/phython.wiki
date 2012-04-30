@@ -9,3 +9,6 @@
 
 ## 1D spin chain
 ## 2D spin lattice
+
+## Normal liquids
+[[http://jcp.aip.org/resource/1/jcpsa6/v9/i5/p393_s1]]
