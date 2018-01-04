@@ -9,9 +9,7 @@ In the lagrangian formulation of quantum mechanics, the amplitude that a state s
 
 Where $D(X)$ denotes the measure on the path, S denotes the classical action on the path.  The connection to classical mechanics is then manifest. Suppose $\bar{h} \rightarrow 0$.  In that limit, if the classical action term $S(X)$ is not stationary along the given path, varying a little bit the path will cause the phase to switch and exactly cancel our initial path contribution. Therefore, the paths that contribute the most are the ones who have stationary actions.  This approximation,(defined as the saddle point method of method of steepest descent) is a common trick used to evaluate integrals of the form:
 
-\[
-\int e^{-f(x)}dx = \int e^{-f(x_0)- \frac{1}{2} f'(x_0)x^2-...} dx
-\]
+![](https://chart.apis.google.com/chart?cht=tx&chl=\int%20e^{-f(x)}dx%20=%20\int%20e^{-f(x_0)-%20\frac{1}{2}%20f%27(x_0)x^2-...}%20dx)
 
 This integral turns out to be a gaussian integral if we keep only the second order term.
 In the same spirit, we evaluate the path integral by finding the stationary path (instead of just finding $x_0$). Require $\delta S = 0$ reproduces the well know Euler Lagrange equation of Classical Mechanics:
