@@ -5,7 +5,7 @@ We are often asked how to connect quantum mechanics to classical mechanics. One 
 
 In the lagrangian formulation of quantum mechanics, the amplitude that a state starts at \(\ket{\psi_0}\) and ends at \(\ket{\psi_f}\) is:
 
-\[ \int dx_1 dx_2 \int D(X) \psi_0(x_1) \psi_f(x_2) e^{- \frac{iS}{\hbar}} \]
+![f1]
 
 Where $D(X)$ denotes the measure on the path, S denotes the classical action on the path.  The connection to classical mechanics is then manifest. Suppose $\bar{h} \rightarrow 0$.  In that limit, if the classical action term $S(X)$ is not stationary along the given path, varying a little bit the path will cause the phase to switch and exactly cancel our initial path contribution. Therefore, the paths that contribute the most are the ones who have stationary actions.  This approximation,(defined as the saddle point method of method of steepest descent) is a common trick used to evaluate integrals of the form:
 
@@ -110,3 +110,4 @@ But this integral can be approximated using the method of steepest descent!  It 
 
 
 
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\int dx_1 dx_2 \int D(X) \psi_0(x_1) \psi_f(x_2) e^{- \frac{iS}{\hbar}}
